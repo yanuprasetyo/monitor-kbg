@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28T23:16:09.312826+00:00",
-  "total": 965,
+  "updated_at": "2026-11-29T05:15:39.809023+00:00",
+  "total": 967,
   "stats": {
     "tpks": 263,
-    "kekerasan_seksual": 446,
+    "kekerasan_seksual": 447,
     "kbg": 94,
-    "kbgo": 162
+    "kbgo": 163
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -98,6 +98,15 @@
       "description": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbW9Rd1dMTjdKa3dKMG0xVVExMkxVaFJHSjFKMEk0dXVXd1NSV0Yza3ZzeVVBSW9vWUNPNkhDY0xTV2tDQWZkSE8yM056dDZ4LXVYdUZ0OVRKcnZtcDhzMXI1SW9LVmM1TEpsNXJCVkdvMDd4QTVtOWRtcW9DNzkzWm5FclJ0Z09aTzFTeXh3Y2RjQ0tuZ21rMi15V2w5c3RfY0dCOHFiRzh0d2pWbnc?oc=5",
+      "pubDate": "2026-11-27T12:54:00+00:00",
+      "source": "ANTARA News",
+      "description": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "MUI Tegaskan Pelaku Kekerasan Seksual Tak Bisa Berlindung di Balik Nama Pesantren",
@@ -478,20 +487,20 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Mahasiswa USU Sosialisasikan Digital Citizenship dan Pencegahan KBGO di SMAN 4 Medan",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1ZSRDZYanY1RGFSRUFOdTZjMjRwZm1ydTRRdEhSODNsYzJfVzgyemI3RkZaZW12NmhlRWVsTm9nTFpqUnp4aldUN3g3SG9xMENzYlNsYk05YlVYTkZiblhEZnNmY1BXTG9QQk4xRjdMTWtpaTgxVldfZ3RYcHowR3lURmZ6RVAyejdoN01JbTR6VmJIa09lTjVnWnBuQlBwZ3VKVWF4VEhuMjdT?oc=5",
-      "pubDate": "2026-11-20T09:24:06+00:00",
-      "source": "suara usu",
-      "description": "Mahasiswa USU Sosialisasikan Digital Citizenship dan Pencegahan KBGO di SMAN 4 Medan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Cegah Kekerasan Gender di Ruang Digital, Dosen UIN Jakarta Bekali Kreator Muda dengan Literasi Sensitif Gender",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdGZjTHo0V3hoQVFfb1BxaDV1cHJ1YnktX2psUS1TdGZ0YVJIY3J6S1hoWWM1ZEtrRmNEbVU1TVpDT0Vva0tOOXNlN0I1NGRJM0w4cktnUFFLZC0wZlcyanRWUmQ5VGh3aDZUX0pOZlNRUlFFYUJhTlNMZnd1UEotUU9wMzUtZzg5ME1QQUxhb09CNklxbGNIcGVEUEx2SGJkOGdrd29TcnFOanRtU0hFaEtJb2loTVhBV21GYUhRUHlscDgyVU15c1NfZkViUjJRNm5LWmNscDV5UW8?oc=5",
       "pubDate": "2026-11-20T09:01:29+00:00",
       "source": "uinjkt.ac.id",
       "description": "Cegah Kekerasan Gender di Ruang Digital, Dosen UIN Jakarta Bekali Kreator Muda dengan Literasi Sensitif Gender",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Mahasiswa USU Sosialisasikan Digital Citizenship dan Pencegahan KBGO di SMAN 4 Medan",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1ZSRDZYanY1RGFSRUFOdTZjMjRwZm1ydTRRdEhSODNsYzJfVzgyemI3RkZaZW12NmhlRWVsTm9nTFpqUnp4aldUN3g3SG9xMENzYlNsYk05YlVYTkZiblhEZnNmY1BXTG9QQk4xRjdMTWtpaTgxVldfZ3RYcHowR3lURmZ6RVAyejdoN01JbTR6VmJIa09lTjVnWnBuQlBwZ3VKVWF4VEhuMjdT?oc=5",
+      "pubDate": "2026-11-20T08:00:00+00:00",
+      "source": "suara usu",
+      "description": "Mahasiswa USU Sosialisasikan Digital Citizenship dan Pencegahan KBGO di SMAN 4 Medan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -2053,6 +2062,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "Publikasi / Berita",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHlVQjFqS3FJTUh4UWhZVHFxaElGVXFvUlpXVE5jTE5kbThTUlZHX2hWSzAwa0FYQjFzUEpIc3l3a1c0Tkh3SGRZLTl3MWM2M1FUYU5UYmVEV3ZaQ3k4a0pYcVR2R0xobENtd2ZHTXlRd0pqYUltOS0yZWVwZlF3WndDcVZrT3VYUTRVRHBnQWFpMXYtb0U1R0ZNa2VsZ3M?oc=5",
+      "pubDate": "2026-10-02T04:04:40+00:00",
+      "source": "LPSK",
+      "description": "Publikasi / Berita",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Polres Pamekasan Tetapkan Dua Tersangka Kasus Kekerasan Seksual terhadap Penyandang Disabilitas",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYVltZm1Ib0R1N3UtaWttWFFJTUVkU1FJMEttMHNwdmI5SnMwNVJ5MnFzVU1ac212b2NoOFhFb3JFbEVVRDRLNkZhMENxZHZHSlFnRlJXYmtQb3ZEbE5ZTTNMUU1uWS1SOWRpZ0c1bE5vSHo4Vnh2VGN4MU1TVXRyVk5sbGM0Q3BoZ1ZTZXJHcFg3MmRPVjJ6OFRiYnJlUXRZdF83Z0c0RHBxNldlS1BqN3NiaGMxWkdYc3Y0eWl2OXllUkd4RVpiaWtBdjNYVkpUejEwcWoyZVo0UW1fR2hR?oc=5",
       "pubDate": "2026-10-01T11:47:41+00:00",
@@ -2341,6 +2359,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "BBC",
+      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -2357,15 +2384,6 @@
       "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "BBC",
-      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
@@ -6886,15 +6904,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLW5UMzI1czdwOFJua2t5NUNkX0k1VE5rRmFLREJPVzJ1SW5qeWRYSDluMU9QMVpud0hYRHpkeFNpb01jU09rSDJQOVhLSzBiUS1GejhRNEdpSXVLOXFSOGF6UlpPWmRsVlZwV2F5ekFKTC04WVpPOE96Zm5fSnpaQ0FNdTJJMm15TkE0cVI3V1gtdDk4XzRQRlFNNFRlWWtLTzZuWTJValJoY1ptamhjcktha0o3ZmMxeTdNMXd0ZVhjeUtKQnNKLUtyZUg4d053T2dqN2pLSHNCWDdRdjVtRGl3?oc=5",
-      "pubDate": "2026-06-23T07:00:00+00:00",
-      "source": "Komnas Perempuan",
-      "description": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Jumlah Kasus Masih Tinggi, Pemkab Lobar Gandeng Jaringan CSO Tekan Kekerasan Berbasis Gender",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk56RnhkTFRTNVVXWDhHLTdkQlBlRkNULS1QcFU5Q3hDM093M2NGbGR6VE01b2xGNDZXaEtmNUVKb0NPLWlUenVsdmVNMEpGSUV6ZHZ0NnpnUzFkRktKWG1rbjJic1VXNW5EQzI3d242NktTQ0FrUUpHWnRwcFRvVG5xcW9DQld2bTBHOWFXWnJBdDJGd1pYTXBWYktmWTI2WDNMY0JXMDk0YUNDejFXSk1aLXFuRmI4VEdldzJYZHBWdw?oc=5",
       "pubDate": "2026-06-23T07:00:00+00:00",
@@ -6911,6 +6920,15 @@
       "description": "Kasus KBG Mengkhawatirkan, Pemda Masif Cegah Kekerasan Gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLW5UMzI1czdwOFJua2t5NUNkX0k1VE5rRmFLREJPVzJ1SW5qeWRYSDluMU9QMVpud0hYRHpkeFNpb01jU09rSDJQOVhLSzBiUS1GejhRNEdpSXVLOXFSOGF6UlpPWmRsVlZwV2F5ekFKTC04WVpPOE96Zm5fSnpaQ0FNdTJJMm15TkE0cVI3V1gtdDk4XzRQRlFNNFRlWWtLTzZuWTJValJoY1ptamhjcktha0o3ZmMxeTdNMXd0ZVhjeUtKQnNKLUtyZUg4d053T2dqN2pLSHNCWDdRdjVtRGl3?oc=5",
+      "pubDate": "2026-06-23T07:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "LBH Apik Desak Penyekap Wanita di Bandung Juga Dijerat UU TPKS",
