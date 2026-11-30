@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T23:38:29.112279+00:00",
-  "total": 969,
+  "updated_at": "2026-11-30T05:51:58.883259+00:00",
+  "total": 972,
   "stats": {
-    "tpks": 266,
+    "tpks": 267,
     "kekerasan_seksual": 446,
     "kbg": 96,
-    "kbgo": 161
+    "kbgo": 163
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -28,6 +28,24 @@
   ],
   "articles": [
     {
+      "title": "Jenis Kekerasan di Sektor Pendidikan Indonesia 2026, Fisik dan Bullying Tertinggi",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdVliN04tcVBaa29JaWhzSmlFcjhXUS0wbEhfOF8zT1V0OHhKVzdhc3dkU1JJc2RaNGY5X1RWeHNrOFRvQlhRV2hVbzFzSG9FVzAwdFFqdUhkUGVVeUhOLUNxV1EwM2UwMnM1RUpRdWdMY0pTWXJoN1VDcTU5ZlQ1dVRrdDJicTc3aWpNS01VbnBzOTFXbU1na3dTTmo4ZUtVQ05wa1RPamo1NE1WV21UWUZzaHdqZGRPNGMydnhubmFxRDAxTkxwdnVCd3B4Ty15ZjYzZTdvSGg2bzlqdmpZ?oc=5",
+      "pubDate": "2026-11-30T02:30:00+00:00",
+      "source": "Databoks",
+      "description": "Jenis Kekerasan di Sektor Pendidikan Indonesia 2026, Fisik dan Bullying Tertinggi",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjZ1TENtcWVRRmpnR3g0TnBtaGZaa1JUTjR6UHY5dlg2TFh2YkRGSVVmRGpKMnBOWXJNaC1neURGMk45V0ctbGZoNzhXNkdOaTNOUF9EZ1ZWaG5tci0wczAyNWRTOHV4OTg0bkpNMG0yTkhFYzRkMVpramVOZzdpWm5WUXd2cmJrQzJqYTFtdEMwdS1HZTdoZUctWVQ0bllyQS1GaVgyTFh6TU9IbmRFSHlZWFFQbnZ1Rk8wcThSVHhVYWlx?oc=5",
+      "pubDate": "2026-11-30T01:23:09+00:00",
+      "source": "Hukumonline",
+      "description": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
       "title": "Cegah Kekerasan Seksual, Menteri PPPA Dorong Pengawasan Internal Pemda",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVB1LW8wVFFReTB6X2VTV3JvT3NBck8yMVB2VFhTQ2pyb0w1WGkwUHJFUTlsTXZpbHdrb2FlRkZQUHozdlNEcVZtNGFEcVZhWFdRRWcwZEQ0MFdNYW1CZFJlR0RXZHJkSDN1NW4waDVzcHBXZ1NBQlBjVEo0WUIyWEIyZHJHUHpLcGFNWThfTzluQTA4?oc=5",
       "pubDate": "2026-11-29T10:29:56+00:00",
@@ -47,8 +65,8 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
-      "pubDate": "2026-11-28T15:30:46+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHVtZ3k2bi1aT1dzZy1GNzdPQjNBWmJSbHQ4dGpCckVlUlhPTkFBcHZLVzI3dTkzY1ZDUjh6ZWtXaFM0UDJlX3RPUXVGREotSDJjVWNJOGl6bzdza25WTFl4U2ViYzE2UkpWSHg1cThsYWpqWklRUm5scGo4LUV0Z2xzTXJCRDBKaG9keFVoMEppQWFVTFhaQk44UXZiOTFBUUxPZHl1RE5obTMxa0ZyQ3ZzNjVDZ9IBuwFBVV95cUxNWUxNWmJLV19Ibm9Pa2Y4R2I2Qi1EWEFIbHJINl85Snl4M2tzbXJnT0ZKZUtqaldwVkdreGFmYnFZTTlkOEdYVXdCSmlzdG5VZURGeEF6cGNFc1N4dFVfV0N0Mk91X0RaZEhzWm9Wa09UT0lweC1yVF9aY0FGVVJTNHZyTXJhaUpfWXV5QTB4bFBFdm5xb21mc08zLXMzLTlqWHJoZzk4Vmx1dngtT2wxYlhHaGpQUWN1dmw0?oc=5",
+      "pubDate": "2026-11-28T14:15:08+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
       "keyword_id": "kbgo",
@@ -71,6 +89,15 @@
       "description": "Bupati Kupang Tersangka TPKS, DPR Minta Kemendagri Bentuk Satgas Pencegahan Kekerasan Seksual di Lingkungan Pemda",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWtSQ1ZISExSdlFNbUdZcnRWVm5YUG1xNHUxY3RIYW9Rd0VhbXFBTjUzc1kzdnhpaWcwN2pyZ0VkdlYxNWhIN09ES1dHRHJLRVNBTndhMDN0amRweUtqSWZ0amhPbXhjMFFVLVd2TzlSM2xFQk9DTS0xZjFkQktzSWpwU2tWSDI2UmtnRVJZM2N1ZjV6UktDYlYtb29WVHdGLVRrR3M4QUpjWEo4UEhWeElJYWtpWGJBejR1cURB?oc=5",
+      "pubDate": "2026-11-28T08:00:00+00:00",
+      "source": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "description": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Komisi VIII Minta Pelindungan Santri dari Kekerasan Seksual Diperkuat",
@@ -119,7 +146,7 @@
     },
     {
       "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbW9Rd1dMTjdKa3dKMG0xVVExMkxVaFJHSjFKMEk0dXVXd1NSV0Yza3ZzeVVBSW9vWUNPNkhDY0xTV2tDQWZkSE8yM056dDZ4LXVYdUZ0OVRKcnZtcDhzMXI1SW9LVmM1TEpsNXJCVkdvMDd4QTVtOWRtcW9DNzkzWm5FclJ0Z09aTzFTeXh3Y2RjQ0tuZ21rMi15V2w5c3RfY0dCOHFiRzh0d2pWbnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQS13dW4tRlB2ek4tTHVqQXprRU1Mb2VrTEdIMGR5Rk9EWVZQUGp3M0VjTFFQZHA4VFNIdENRbGM3ZF9sdFVyN3pyTnRkU19HRVZfQUNhb2Z1NXhtS3plNHFmLUY5RXNEYjB4d2NGZDZKZDFpaUVQMFNoTjFMYkIwa2J2b2J5TjJ6Yi1TQkNESUIxOWtFQ0lWZm1XQVBpYUszYXQ5MTVacTJNdEnSAbABQVVfeXFMT01wNDNzbW9GaVJfXzVrRGlfUzRlMW5PVEZCX0VoM0NqZGZvZS1lcFJFMm5SNGFma1pMYVJHekxlT0xabHd4ekQ1dUg2MGV2QVJ2TS03OG5HUmYzZWgzemxPOUJDNVVKQmFDMVVZZXNuOTluajd5RGZuRWFiRk5Eb05tX0JjQXZQYWNicWZQZy13ejdCX1hOaFQzUVJDb2lJbUM4VGI3V1oyLXktWlJRelI?oc=5",
       "pubDate": "2026-11-27T12:54:00+00:00",
       "source": "ANTARA News",
       "description": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
@@ -2377,6 +2404,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "uinjkt.ac.id",
+      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -2393,15 +2429,6 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "uinjkt.ac.id",
-      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
@@ -6648,8 +6675,8 @@
       "pubDate": "2026-06-27T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Komnas Perempuan Dorong Percepatan Implementasi UU TPKS Melalui Dialog dengan Media Indonesia",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Polisi: Ahmad Al Misry Berkewarganegaraan Ganda",
@@ -8734,7 +8761,7 @@
       "title": "Website DJKN",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTUtWWw0RXhMbDFNRE5fMTAzbnlXcjRoUV93WDBDeUlkRFo5ZGlWY2ZCc3hHRTMxYWlWbk13QmVLTDFsUUVmWXI3X1RyVEhyTV9GTXlCSGlYa3FmMTloUFloN25VSnFuWlE2dmJDNDliSHNlZ2hZWFRDNVpzUFd5VkQzYjQwek9wQmNmN1M1ajcxRlpJN2tBLWNaeWtNdFdOVXVDTS1xQ3JHQVA4VFIwWVI4ZE8ydnlDdlowQ3RCZw?oc=5",
       "pubDate": "2022-08-16T07:00:00+00:00",
-      "source": "Website DJKN",
+      "source": "DJKN",
       "description": "Website DJKN",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
