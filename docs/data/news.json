@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T18:10:11.610856+00:00",
-  "total": 976,
+  "updated_at": "2026-12-01T13:55:52.737769+00:00",
+  "total": 982,
   "stats": {
-    "tpks": 266,
-    "kekerasan_seksual": 451,
+    "tpks": 268,
+    "kekerasan_seksual": 454,
     "kbg": 94,
-    "kbgo": 165
+    "kbgo": 166
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -27,6 +27,60 @@
     }
   ],
   "articles": [
+    {
+      "title": "Berkas Belum P-21 Sejak Mei, LBH Makassar dan JPP-Sultra Desak Kejari Kendari Tuntaskan Kasus Kekerasan Seksual Anak",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTNGc29ONFlLRlFRSmtDR1Zzd1VqU0NWcU0yYlhCRnZETjRneW5wNTFnU1pmaDB6ZTE0a2k4b3NuSVUwLXcyQzhCT2dlSWtrdFc0dkkxUkdxdFRCLTRfUm1EYjVJRV9ZaUtzdGJrLVdLYS1oS0VtU1dlX2xvemh3eGRIdVJ6SFFxSk56YU9Dam1KMDZRYVJReGMwazFnc3RQT0N0dXJRMnROX0ZFTjA5bGI2dXRGZkUwdi1HNU81VDh3SXd2UTYwYzN1ZHhUWDF6MURFdlBzRQ?oc=5",
+      "pubDate": "2026-12-01T13:03:02+00:00",
+      "source": "bentaratimur.id",
+      "description": "Berkas Belum P-21 Sejak Mei, LBH Makassar dan JPP-Sultra Desak Kejari Kendari Tuntaskan Kasus Kekerasan Seksual Anak",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Bentuk Kekerasan terhadap Anak di Indonesia pada 2025, Seksual Tertinggi",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXEyVUg0akFpTkNfVzBLbUgtNnc1VFR1bUdrRldwQ2FxYUxYM21SdTZhXzRLTGZ6TEdPSFVKTVMwT2FqM2hIQ21pSHZfWGI2SzBkQ0RmMWhBSmhYWEVpNEJ1di1uSDAwWElHRmF6dXV5Q0FvSkhTWUxKajFzZzR4SXpDRzZMbVVnaTFNWGFBNWFmVUN1ajhpMzAtZ084V1I5Z0dQbXVUazZ4YVFuWEhFTGd4bGh0cFJZQ1FCVzQ5RjR1akRSNkNsRmhnWDVGaGNBUTlF?oc=5",
+      "pubDate": "2026-12-01T07:27:00+00:00",
+      "source": "Databoks",
+      "description": "Bentuk Kekerasan terhadap Anak di Indonesia pada 2025, Seksual Tertinggi",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Perempuan Muda Hadapi Ancaman Kekerasan Digital Berbasis AI",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HUmxWazRtWjBUSkVSSlhidHJwSGNjZ2twSmFiT1N4dUZJM0VPVWRvaC1VckVIdlByUk5NLTVzbFhKTHFTQnk5X2xscXMyRWlkVVZFRkNuamt0NmhfX1ktaUx3VUpadGx6UlRqRWduaw?oc=5",
+      "pubDate": "2026-12-01T06:32:45+00:00",
+      "source": "www.suaralandak.co.id",
+      "description": "Perempuan Muda Hadapi Ancaman Kekerasan Digital Berbasis AI",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Ada 16.787 Kasus Kekerasan Anak di Indonesia pada 2025, Jabar Terbanyak",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSmJzM1ZFQ21la00tSmFUbUFVQlFXZXNMSzRZQjNSYW5DbndPMkJVZHBDaVkwX0R3ZlBWOW5BZzFtWUNwRFVTM196eEJJbWZOWTJLUEVfZWkyRkVvSXpkX1IzTjBzNEUtTGgzQU8yMXZseUwtSHpUX21aa1FiTXBzaFllQVA2T1pDMVMxc1Y5NjNabEhKaEhIUkphT1ozZE5YME9MOEttczh6bmxFb3hCRkE1ZlFLeUlTbTlBWVJ5NmRjakRkS0ZUTGtSQjV1MkU4?oc=5",
+      "pubDate": "2026-12-01T06:19:00+00:00",
+      "source": "Databoks",
+      "description": "Ada 16.787 Kasus Kekerasan Anak di Indonesia pada 2025, Jabar Terbanyak",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Sinergi Lintas Sektor, PAI Curup Tengah dan Cahaya Perempuan Bahas Undang-Undang Tindak Pidana Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZy1mU2VoWXJwbWFPZHZ1V0RQcExvUWs1X3VmRVJadjZ5aE80XzZGN1FKdTU5U2p1QnNmMXpqR2hIbENXTzJ5ZWlUN2JLMUVkN19oWF9xN09iVk1fZ0Vqd1BlM1dtUEQyTW9LMTRYY1ViSDh5bW1TWVFVSkx4YjlwLUl6RFNTaG9OdkFSamdqMXlkWThBQmVaUzFyY2VXZERTWGt1YXh0V25Hb3Uxb1BCY0d3MlJ1clhXTUpwUFIySm4xSkIyVHBJVjlWVEZBSGJjZkxDTEU3MEowR19PTV91eVIzSTBIQzRkbUNQSW8yM2tsc3FKcmx0bE5udjFZaFVYMy1qNnVlUmw3Y0xuT3V5NF9UM0d0eTR2TVE?oc=5",
+      "pubDate": "2026-12-01T01:54:01+00:00",
+      "source": "Kemenag Rejang Lebong",
+      "description": "Sinergi Lintas Sektor, PAI Curup Tengah dan Cahaya Perempuan Bahas Undang-Undang Tindak Pidana Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Perlindungan Korban Kekerasan Seksual di Indonesia Masih Rapuh",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pMnBBWDZWdWVXdklxZEdTclJHS2w3b19SbWI5VGZSVHF3TUFpOFN4VEFNS0J1SlIyb2toRVNjcjJoMzZtOV9FTVFzUC1UMTQxWl9v?oc=5",
+      "pubDate": "2026-11-30T13:57:42+00:00",
+      "source": "شبكة تواصل الإخبارية",
+      "description": "Perlindungan Korban Kekerasan Seksual di Indonesia Masih Rapuh",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Perlindungan Korban Kekerasan Seksual di Indonesia Masih Rapuh",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEVnWlJRQ3ZfMV8zLWxDV1o3QXBEbUpGSGRoVFo0eExMWlRNUGFMbWhxc3VIUHZNV3JNMVlta294XzBtUE53eDZEWXVCc0JhbW5ETmNLQmVpUTdZbk1INWRSbUNMNlRRSXJ0SVBYYXVYS2NpdTBDT0NIRWw1SGNTQm1STE80c1dBUzFEMUR0aEkxZmNRQkFF?oc=5",
@@ -101,7 +155,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHVtZ3k2bi1aT1dzZy1GNzdPQjNBWmJSbHQ4dGpCckVlUlhPTkFBcHZLVzI3dTkzY1ZDUjh6ZWtXaFM0UDJlX3RPUXVGREotSDJjVWNJOGl6bzdza25WTFl4U2ViYzE2UkpWSHg1cThsYWpqWklRUm5scGo4LUV0Z2xzTXJCRDBKaG9keFVoMEppQWFVTFhaQk44UXZiOTFBUUxPZHl1RE5obTMxa0ZyQ3ZzNjVDZ9IBuwFBVV95cUxNWUxNWmJLV19Ibm9Pa2Y4R2I2Qi1EWEFIbHJINl85Snl4M2tzbXJnT0ZKZUtqaldwVkdreGFmYnFZTTlkOEdYVXdCSmlzdG5VZURGeEF6cGNFc1N4dFVfV0N0Mk91X0RaZEhzWm9Wa09UT0lweC1yVF9aY0FGVVJTNHZyTXJhaUpfWXV5QTB4bFBFdm5xb21mc08zLXMzLTlqWHJoZzk4Vmx1dngtT2wxYlhHaGpQUWN1dmw0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T14:15:08+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -182,7 +236,7 @@
     },
     {
       "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQS13dW4tRlB2ek4tTHVqQXprRU1Mb2VrTEdIMGR5Rk9EWVZQUGp3M0VjTFFQZHA4VFNIdENRbGM3ZF9sdFVyN3pyTnRkU19HRVZfQUNhb2Z1NXhtS3plNHFmLUY5RXNEYjB4d2NGZDZKZDFpaUVQMFNoTjFMYkIwa2J2b2J5TjJ6Yi1TQkNESUIxOWtFQ0lWZm1XQVBpYUszYXQ5MTVacTJNdEnSAbABQVVfeXFMT01wNDNzbW9GaVJfXzVrRGlfUzRlMW5PVEZCX0VoM0NqZGZvZS1lcFJFMm5SNGFma1pMYVJHekxlT0xabHd4ekQ1dUg2MGV2QVJ2TS03OG5HUmYzZWgzemxPOUJDNVVKQmFDMVVZZXNuOTluajd5RGZuRWFiRk5Eb05tX0JjQXZQYWNicWZQZy13ejdCX1hOaFQzUVJDb2lJbUM4VGI3V1oyLXktWlJRelI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbW9Rd1dMTjdKa3dKMG0xVVExMkxVaFJHSjFKMEk0dXVXd1NSV0Yza3ZzeVVBSW9vWUNPNkhDY0xTV2tDQWZkSE8yM056dDZ4LXVYdUZ0OVRKcnZtcDhzMXI1SW9LVmM1TEpsNXJCVkdvMDd4QTVtOWRtcW9DNzkzWm5FclJ0Z09aTzFTeXh3Y2RjQ0tuZ21rMi15V2w5c3RfY0dCOHFiRzh0d2pWbnfSAbABQVVfeXFMT01wNDNzbW9GaVJfXzVrRGlfUzRlMW5PVEZCX0VoM0NqZGZvZS1lcFJFMm5SNGFma1pMYVJHekxlT0xabHd4ekQ1dUg2MGV2QVJ2TS03OG5HUmYzZWgzemxPOUJDNVVKQmFDMVVZZXNuOTluajd5RGZuRWFiRk5Eb05tX0JjQXZQYWNicWZQZy13ejdCX1hOaFQzUVJDb2lJbUM4VGI3V1oyLXktWlJRelI?oc=5",
       "pubDate": "2026-11-27T12:54:00+00:00",
       "source": "ANTARA News",
       "description": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
@@ -2449,15 +2503,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "BBC",
-      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -2465,6 +2510,15 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "BBC",
+      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
@@ -5806,20 +5860,20 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Perempuan disabilitas tuli di Jakarta jadi korban kekerasan seksual hingga melahirkan anak",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUl9YYjdZTEpUMll4cXhlVllxNHNhbkNzMzhaVmJ3V0pZVlVKU05lc0hmN3Q0UHJBcG9Pd0hWRGVXUHpkSk83ajd2Vmt2dUZDempoS1lsQThLS25pcUZma9IBZkFVX3lxTE1ZdGhlanl3eVhWWVExSVpYR2RYajNBRExKbGJ6UktfSV93b0hFRW1ldGc5c0hXM2gtNWNQM2c4dnhyUlU2eTY0TGM5eWRXVHlJR24tNG9aXzNaWmpQS3VTMEtCeWZkUQ?oc=5",
-      "pubDate": "2026-07-20T07:00:00+00:00",
-      "source": "BBC",
-      "description": "Perempuan disabilitas tuli di Jakarta jadi korban kekerasan seksual hingga melahirkan anak",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Perempuan disabilitas tuli di Jakarta diperkosa hingga hamil dan melahirkan anak – Bagaimana kronologi kasusnya?",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUl9YYjdZTEpUMll4cXhlVllxNHNhbkNzMzhaVmJ3V0pZVlVKU05lc0hmN3Q0UHJBcG9Pd0hWRGVXUHpkSk83ajd2Vmt2dUZDempoS1lsQThLS25pcUZmaw?oc=5",
       "pubDate": "2026-07-20T07:00:00+00:00",
       "source": "BBC",
       "description": "Perempuan disabilitas tuli di Jakarta diperkosa hingga hamil dan melahirkan anak – Bagaimana kronologi kasusnya?",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Perempuan disabilitas tuli di Jakarta jadi korban kekerasan seksual hingga melahirkan anak",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CUl9YYjdZTEpUMll4cXhlVllxNHNhbkNzMzhaVmJ3V0pZVlVKU05lc0hmN3Q0UHJBcG9Pd0hWRGVXUHpkSk83ajd2Vmt2dUZDempoS1lsQThLS25pcUZma9IBZkFVX3lxTE1ZdGhlanl3eVhWWVExSVpYR2RYajNBRExKbGJ6UktfSV93b0hFRW1ldGc5c0hXM2gtNWNQM2c4dnhyUlU2eTY0TGM5eWRXVHlJR24tNG9aXzNaWmpQS3VTMEtCeWZkUQ?oc=5",
+      "pubDate": "2026-07-20T07:00:00+00:00",
+      "source": "BBC",
+      "description": "Perempuan disabilitas tuli di Jakarta jadi korban kekerasan seksual hingga melahirkan anak",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
     },
@@ -6985,6 +7039,15 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLW5UMzI1czdwOFJua2t5NUNkX0k1VE5rRmFLREJPVzJ1SW5qeWRYSDluMU9QMVpud0hYRHpkeFNpb01jU09rSDJQOVhLSzBiUS1GejhRNEdpSXVLOXFSOGF6UlpPWmRsVlZwV2F5ekFKTC04WVpPOE96Zm5fSnpaQ0FNdTJJMm15TkE0cVI3V1gtdDk4XzRQRlFNNFRlWWtLTzZuWTJValJoY1ptamhjcktha0o3ZmMxeTdNMXd0ZVhjeUtKQnNKLUtyZUg4d053T2dqN2pLSHNCWDdRdjVtRGl3?oc=5",
+      "pubDate": "2026-06-23T07:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Jumlah Kasus Masih Tinggi, Pemkab Lobar Gandeng Jaringan CSO Tekan Kekerasan Berbasis Gender",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk56RnhkTFRTNVVXWDhHLTdkQlBlRkNULS1QcFU5Q3hDM093M2NGbGR6VE01b2xGNDZXaEtmNUVKb0NPLWlUenVsdmVNMEpGSUV6ZHZ0NnpnUzFkRktKWG1rbjJic1VXNW5EQzI3d242NktTQ0FrUUpHWnRwcFRvVG5xcW9DQld2bTBHOWFXWnJBdDJGd1pYTXBWYktmWTI2WDNMY0JXMDk0YUNDejFXSk1aLXFuRmI4VEdldzJYZHBWdw?oc=5",
       "pubDate": "2026-06-23T07:00:00+00:00",
@@ -7001,15 +7064,6 @@
       "description": "Kasus KBG Mengkhawatirkan, Pemda Masif Cegah Kekerasan Gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
-      "title": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLW5UMzI1czdwOFJua2t5NUNkX0k1VE5rRmFLREJPVzJ1SW5qeWRYSDluMU9QMVpud0hYRHpkeFNpb01jU09rSDJQOVhLSzBiUS1GejhRNEdpSXVLOXFSOGF6UlpPWmRsVlZwV2F5ekFKTC04WVpPOE96Zm5fSnpaQ0FNdTJJMm15TkE0cVI3V1gtdDk4XzRQRlFNNFRlWWtLTzZuWTJValJoY1ptamhjcktha0o3ZmMxeTdNMXd0ZVhjeUtKQnNKLUtyZUg4d053T2dqN2pLSHNCWDdRdjVtRGl3?oc=5",
-      "pubDate": "2026-06-23T07:00:00+00:00",
-      "source": "Komnas Perempuan",
-      "description": "CATAHU 2025: MENGUATKAN DATA, MENGATASI KERENTANAN, MENDESAK NEGARA BERSIKAP UNTUK KEADILAN KORBAN",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "LBH Apik Desak Penyekap Wanita di Bandung Juga Dijerat UU TPKS",
@@ -7804,15 +7858,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Mengenal Bentuk-Bentuk Pelecehan Seksual Nonfisik",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWx1YzRnTjVua0pEOEQyYjliWjM2YnVmZnVsb1owWmN6a2t1OHRRNUtPZEhEclNjeUFUcTFxTTBySF93SGpYZXZrdS1mQWVJclV1cktEdGN4S0RqOHpUeGJqSU8xS2RtZGhLRFA4ekd2cjNZODV2ME9FeUQ1dkFIZVFuNGRLX3M?oc=5",
-      "pubDate": "2026-04-17T07:00:00+00:00",
-      "source": "Hukumonline",
-      "description": "Mengenal Bentuk-Bentuk Pelecehan Seksual Nonfisik",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "Tak Cukup Satgas, Kampus Perlu Penguatan Kurikulum Anti Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbVFnR2xIa05xNjdCLTF5bGk3SVozamxxckJJUWlGX2JOWXFLdVoyLUVBS1JMRjZBRjJ4YnFsM0hSU19tZ0RlbHo0ZDU3TUM0ZTlYZFo4aExaT2VkRm9qcWcwRVFqSTRneFRyRV9rdUxzTEEzZkd2MFVxdFg4R193eC0wNXFjZmw5NU9nb3h5dlgwY3I3VFpoNWdjQ0QxRGJDbjRqdnBtYl9ieGVKbDJlMmhPNm11TGFUUlJ1Qk1xUjFwV2tmUFE?oc=5",
       "pubDate": "2026-04-17T07:00:00+00:00",
@@ -7820,6 +7865,15 @@
       "description": "Tak Cukup Satgas, Kampus Perlu Penguatan Kurikulum Anti Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Mengenal Bentuk-Bentuk Pelecehan Seksual Nonfisik",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWx1YzRnTjVua0pEOEQyYjliWjM2YnVmZnVsb1owWmN6a2t1OHRRNUtPZEhEclNjeUFUcTFxTTBySF93SGpYZXZrdS1mQWVJclV1cktEdGN4S0RqOHpUeGJqSU8xS2RtZGhLRFA4ekd2cjNZODV2ME9FeUQ1dkFIZVFuNGRLX3M?oc=5",
+      "pubDate": "2026-04-17T07:00:00+00:00",
+      "source": "Hukumonline",
+      "description": "Mengenal Bentuk-Bentuk Pelecehan Seksual Nonfisik",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Lagu 'Erika' di ITB dan pengakuan penyintas kekerasan seksual",
@@ -7912,6 +7966,15 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
+      "title": "UI Bertemu Kementerian PPPA Terkait Penanganan Kasus Pelecehan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1hJM3lIMzluWEJUY0ZBNW53MkptWHJCUV84Ymx4MzQtamNqLTlscWJYVlNCWk1zby1lNml3UnJlTXRUZno0cEw1TXRLWTB2RDBZUGVlUDNVU0x0NWFIYWdTdTJ0bElXZ0dCLUFZQ2w1RzNMNXQ2WFRnYzdLdl9pOEVFeDd0X0tqMWY5V1RhX182ZExwYUc2YjN5bmVVUjljVmZ6R1ktZGtLQ01uR3RoV1RmR1V4a2dwMDFuRVkyU2tRQQ?oc=5",
+      "pubDate": "2026-04-15T07:00:00+00:00",
+      "source": "Hukumonline",
+      "description": "UI Bertemu Kementerian PPPA Terkait Penanganan Kasus Pelecehan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Kasus FHUI Jadi 'Alarm' Sistemik Penegakan UU TPKS di Dunia Pendidikan",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnhPUGF6YzZxVWxwZ1VYSXNNakMzNWZpaDRtVlE0VTZvOFBqTzk5ZHMzUl9JSjA2cVRwV3NNNFUzWWJjSzJ0TGpwTTNfYllGVW5SY3lZNnB3dG0wSzUyWVo0S1JkOFlYMFoyc2pLSnVkOXo5MDNnampDVHpMSXRGUFZXS0ptaGNCM2Qtd2l0dnVCVlA0UWdKem95R2JEWlVjd2otSFlfcS0yTi1qaW5vRWJNZWEwNFFsR25PaHhCaw?oc=5",
       "pubDate": "2026-04-15T07:00:00+00:00",
@@ -7964,15 +8027,6 @@
       "description": "Komnas Perempuan Tegaskan Ruang Digital Tidak Bebas Hukum",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "UI Bertemu Kementerian PPPA Terkait Penanganan Kasus Pelecehan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1hJM3lIMzluWEJUY0ZBNW53MkptWHJCUV84Ymx4MzQtamNqLTlscWJYVlNCWk1zby1lNml3UnJlTXRUZno0cEw1TXRLWTB2RDBZUGVlUDNVU0x0NWFIYWdTdTJ0bElXZ0dCLUFZQ2w1RzNMNXQ2WFRnYzdLdl9pOEVFeDd0X0tqMWY5V1RhX182ZExwYUc2YjN5bmVVUjljVmZ6R1ktZGtLQ01uR3RoV1RmR1V4a2dwMDFuRVkyU2tRQQ?oc=5",
-      "pubDate": "2026-04-15T07:00:00+00:00",
-      "source": "Hukumonline",
-      "description": "UI Bertemu Kementerian PPPA Terkait Penanganan Kasus Pelecehan Seksual",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Komnas Perempuan Soroti Lemahnya Perlindungan dan Pemahaman Risiko Ruang Digital",
