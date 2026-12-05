@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T15:05:42.261793+00:00",
-  "total": 1004,
+  "updated_at": "2026-12-05T23:45:14.337312+00:00",
+  "total": 1006,
   "stats": {
     "tpks": 275,
-    "kekerasan_seksual": 461,
+    "kekerasan_seksual": 463,
     "kbg": 97,
     "kbgo": 171
   },
@@ -28,10 +28,19 @@
   ],
   "articles": [
     {
+      "title": "Eks Pemain Timnas dan PSMS Medan Ditangkap, Dua Kali Masuk Penjara Gegara Kasus Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXY0SjFrWGcyOHFmWi05R0V0R0JWZzhlRTRRVnliNlljODRzRXJEa2RqYkJubnpJYVFrMFFVSFMwTUczbVNwdFpneHNqTkdYRHBxYVZsZVJJTEdLV3ExdW9MbHBndzlWOUNTbktwUUxHbkF3eGpaQV9CSXFtMFNmVFlYME1MLU9HTmlrRS1JejE1dms1bkNTbUd6bEt1X0x6NFh6SEp5bG05cmllOS1Pc0o3bjJwYnZ0ZktJcmUxd3UtUHNE?oc=5",
+      "pubDate": "2026-12-05T15:52:36+00:00",
+      "source": "AFU.id",
+      "description": "Eks Pemain Timnas dan PSMS Medan Ditangkap, Dua Kali Masuk Penjara Gegara Kasus Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Eks Striker Timnas Ditangkap Polisi Soal Dugaan Kekerasan Seksual di Medan - kumparan.com",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjNVay1VWlRMVWI5VnFIa0hSZjh3QWozUUFjRmVOYzZvYVlmNTBJckMxZzB4dnkzOFZJQUN0TTJBX1MyaWlqYnVSVnBvdS1CdkFHYXBnT2ZiMV9XRmo0Tk1jcnpmcU9Vc2VtQU9lakJOZ2dIZUFNVEctRXY3QkxYWG0tXzR0ZncwelJYaVhyemh0NlhMT0Y2eVZhZGtWbUUzNUNaUjVUYnROaHBCc0lNdXoyUTd6NGFrQXdsNdIBxAFBVV95cUxNMGZLRjhfSHVjMlk0a1AxN1ZRV05NbUVqRFNqbE52NmVYbjBWRkQ5RU9SWFdabjA4TVl6MG42dWJRM21RczZSV0o0UTV5SVZkajBjVmlNbzE4cVcwR3VOZVNVODVmN3ZvMlJCZEM4NmptM25mVUhoZ1ZvSkItclptcjA2ZGdwU2h4bVBSSzdMZjNHcUUwM3BaQl8zR0NTMUY5Tk1WMzNsX29LUEpHWk4yY1RWdmpHb1dfYlFEWEN5RG1HRTds?oc=5",
       "pubDate": "2026-12-05T14:00:00+00:00",
-      "source": "kumparan",
+      "source": "Kumparan.com",
       "description": "Eks Striker Timnas Ditangkap Polisi Soal Dugaan Kekerasan Seksual di Medan - kumparan.com",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
@@ -361,15 +370,6 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
-      "title": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1VpNkNwbTFkWGZWU3dLQU80UHgwR0RTYWF0VXdzLWxDNWlyZzFUSk9sZHVLRFYtNi12a0Q0U1ZEaVJvdnU4MlBhWnJlcHA2clhtTXU3ZjUyVGtMejc0Z2lQdHFxNW5qYWEtdGJkWWlpS0o4eDR2d2JTQ2NyT2xHekhYMzkwTTBTXzk2eUY0dlhkS1VPWG5UWjNzOGdISWlRbE42VG41ZXQ1QWhIbDBWVnRnLTRzZw?oc=5",
-      "pubDate": "2026-11-27T13:55:34+00:00",
-      "source": "Komnas Perempuan",
-      "description": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzNUSGxINW9FTkswaDJiVy1EVjlPWXFjZ3diZkFQSzBLY0tTQUNtVGFCRFVnbWJiNjZia0lZNERCZzZJdFd4cGpEZTVRWlpaQ3BUU1pJb3NUeFdxWjlEeXg4RDFsODI0cjlFbGdYRGhFRmJiQVBtUlNHV282ZzFMWFJTT2J1WE1lU1VZ?oc=5",
       "pubDate": "2026-11-27T13:54:55+00:00",
@@ -395,6 +395,15 @@
       "description": "MUI Tegaskan Pelaku Kekerasan Seksual Tak Bisa Berlindung di Balik Nama Pesantren",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1VpNkNwbTFkWGZWU3dLQU80UHgwR0RTYWF0VXdzLWxDNWlyZzFUSk9sZHVLRFYtNi12a0Q0U1ZEaVJvdnU4MlBhWnJlcHA2clhtTXU3ZjUyVGtMejc0Z2lQdHFxNW5qYWEtdGJkWWlpS0o4eDR2d2JTQ2NyT2xHekhYMzkwTTBTXzk2eUY0dlhkS1VPWG5UWjNzOGdISWlRbE42VG41ZXQ1QWhIbDBWVnRnLTRzZw?oc=5",
+      "pubDate": "2026-11-27T08:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Tersangka Kekerasan Seksual, Bupati Kupang Ditahan",
@@ -640,15 +649,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUs2d3FGRDhia3ZLVi1CYjU1ZkphSlRaTlZWRXUzaUNtOXJLTTZrbjExcGVGVUpfVEY3bm9uTGlGSlZQdFNZVGI0MFFKU25jRGhGVjRhNVFNLUE1SnlBbkRqX3pqQVVKQ01hcTUzTDVZOVcyY0hQU0loYWVnOGw3X1ZUV092c0JjSGdNQ2w5a2tHaEwyWUUyeFJaWjFaWjlhemQyYzdiT1U0enBxLUk2eThuemxhUjFkTFAxNExyZkhtall0VkhrZnhfWWhUMlFDNFZpTk9ubGZVYjB1Q3hTOTc5cHl4Mi1nNU41dzczOTk?oc=5",
-      "pubDate": "2026-11-25T11:18:21+00:00",
-      "source": "Ombudsman Republik Indonesia",
-      "description": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY18wdUxZNTBKNHB6UElueEdZNXVrVTdYa3VFS0kzOFFBa1Y4TFBoRkN6REttQXllaTF0cExUZzN3eGpobGo0d2MxMktvdEZvV0QzQW5Rd0hhNmw5Q1M5eGE1VHp2aWpuR25YSEMwejJQNjJ4c2N4ZEVRcktBUUhhREVadjBTM3V1d1FXNWQ2M1p3cEJJX0xzQUUzMjFJSlhGVWlTSktYSG1XNFpyVGktREJxMjFFM2ZjSnZoQXdaanpDM3FhdTFLSg?oc=5",
       "pubDate": "2026-11-25T09:59:01+00:00",
@@ -674,6 +674,15 @@
       "description": "Ombudsman soroti penanganan kasus kekerasan seksual di pesantren",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUs2d3FGRDhia3ZLVi1CYjU1ZkphSlRaTlZWRXUzaUNtOXJLTTZrbjExcGVGVUpfVEY3bm9uTGlGSlZQdFNZVGI0MFFKU25jRGhGVjRhNVFNLUE1SnlBbkRqX3pqQVVKQ01hcTUzTDVZOVcyY0hQU0loYWVnOGw3X1ZUV092c0JjSGdNQ2w5a2tHaEwyWUUyeFJaWjFaWjlhemQyYzdiT1U0enBxLUk2eThuemxhUjFkTFAxNExyZkhtall0VkhrZnhfWWhUMlFDNFZpTk9ubGZVYjB1Q3hTOTc5cHl4Mi1nNU41dzczOTk?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Ombudsman Republik Indonesia",
+      "description": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Ombudsman NTT Soroti Pemenuhan Hak Korban TPKS, Jangan Sampai Korban Dipingpong Antarinstansi",
@@ -821,7 +830,7 @@
     },
     {
       "title": "Cegah Kekerasan Gender di Ruang Digital, Dosen UIN Jakarta Bekali Kreator Muda dengan Literasi Sensitif Gender",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFpWN2F0SVJ5VTdBZ0pJWEFPWFZWQnNORlFMNVNHa1RMVGdsbHV1TUV2emlKSFAzOFRVd1hZdFc1X1RQLThtYXdyNk1KRkw3c21LZ3RsdTF2MU5POGN4SmkwMndWeWZ1OGFjdGdrOUpoVHBUX01PaGdjbDZoNlBqQVVlb3Rud2U2RWs3ZGlMQ2cyMUNseUdhdE9MNnJza1BZRkY1Mnd0NDNNUm9Zc3gwX2x2TjBIVTA4QXgxSktOSTZQR1pxaHd4MDQzUU5OR2pZSHA4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOGhqUGgxV0h6MEVJVzlYV3VZeHNSZUx0MU1PUk1IWE5kRWZmQmNWRGswLTdvdjYtQ3o4YzNScmpDZW5iMDNfc1ZjZDBSNF80bVIzZUNDOXpKRWMxYmRNQU44TlFTUTlzNkNCc1BxdWMxbnI5RWt2aktWNjZBck5OcEFXSnlxcm50ZzNVNUJqR0Ztam9YVnkwbGVzNVktSmZvMWtSQ3l5dTR5UVBQdzlWU194Y1hvVGxNLWV3RUNKa0ZJUk5oY1UzbGZRR3dYUQ?oc=5",
       "pubDate": "2026-11-20T08:00:00+00:00",
       "source": "UIN Jakarta",
       "description": "Cegah Kekerasan Gender di Ruang Digital, Dosen UIN Jakarta Bekali Kreator Muda dengan Literasi Sensitif Gender",
@@ -953,6 +962,15 @@
       "description": "Bela Rakyat: Gus Falah Minta Dugaan Kekerasan Seksual Bupati Kupang Diusut Tuntas Tak Ada Kebal Hukum",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kekerasan Seksual di Lingkungan Pendidikan Terus Terjadi, Ini Datanya | Pusat Data Ekonomi dan Bisnis Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGJUVXhoal8zWUxlNG5NTVROMjZma2ticEpVZEp6Z1dFLTAtVXpGNzRLTE1ZcjVmU1ZyU0xpdl92TVBLVnpBWnVOUFNZRE9XbHNBOWhqRGtqUUZydnU0cHNGOWlYVkF6SHloVWVnQ1VFaHYwakUxbWloQ0RZRGhWeWsyeGY0a2dZYjZ1TllTOGVKMmp4VTFHTVBaYk4tMjZKaWJhTGFLbWhxQmlnT1Btc2hJTTBSQWVMUVhFcENDLW9LM3dGR1EtUTZEdGc2ODFqYWlwUE5lbFduUUJCQUVIQVA5U3Q0dHJM?oc=5",
+      "pubDate": "2026-11-14T08:00:00+00:00",
+      "source": "Databoks",
+      "description": "Kekerasan Seksual di Lingkungan Pendidikan Terus Terjadi, Ini Datanya | Pusat Data Ekonomi dan Bisnis Indonesia",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Polisi Tangani Dugaan Kekerasan Seksual oleh Bupati Kupang",
@@ -2692,15 +2710,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "Universitas Gadjah Mada",
-      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -2708,6 +2717,15 @@
       "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "Universitas Gadjah Mada",
+      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
@@ -2845,20 +2863,20 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
-      "title": "Jurnalis Diminta Kedepankan Perspektif Korban saat Liput Kasus Kekerasan Berbasis Gender",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0M5WEtHMWdpdnZCZDdodWFvUElnYXQ4Umo2Q3dBTWUwSDkzaTduREJfT0FfUWljWVVMdHgzaWNWeUQ4WTBCN1Y4YlRYNTA1RW1ORkkyNmlVV21Yenl6bkZLalR0N29wTlNCNGZnbHZnVFVrRWJ6MDNlWjd4cHFvb3BWRWZMeHJzZEtYR0NDdzd5VnhWRXNIWHQzOEtnUUZyanJFbFlHdWhKbUkxVGt4VVNOSXlYMEo3aW5LVlU4ajJCUC1t0gHDAUFVX3lxTFAwdGZNMFVscG50TVdNU1o0c2xiVEtnQzBtbEJHdElGWE5sclhFNVA0NjBxMlJGNjFqYnNCT3JObnFzZFN4V3NseUVOVGJzX1VWamNQYUJFckNuQy1sUF9UOHN3WlRQRmQ4WWxZNkRkUkstRDVHX3NuVllwNk9sUDVhMVowczVtU0hLV2h0S3RTOFVNNy1xM2ZSMEg0b3VTcVlVWnJfeDhJb0diYTV1Y0FZY1l4WmktS3BWQ3ZkOXNMVnpISQ?oc=5",
-      "pubDate": "2026-09-28T07:00:00+00:00",
-      "source": "iNews.ID",
-      "description": "Jurnalis Diminta Kedepankan Perspektif Korban saat Liput Kasus Kekerasan Berbasis Gender",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Jurnalis Didorong Utamakan Perspektif Korban dalam Pemberitaan KBG",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGJNT1JjVGE0bTJhUU9SaXJTdGxQbGNtZEhrQy03UHRzUWJlb3VqMVU4WXllVUhDVUI2ZHhxblNDOUN4bmgwNllLZXlCSVVOVWp1c19nNmV2VWNCRDhJME1yaks2Tm9MUW80MDljRzdWQjFPOGw3MVZuNENseFZoQ3QteUxlMlVvOVgtYVN2TWpqb0lCM0RBeTZ3Skl6UzQ0bnh3NWJtRlRWRU5EVUE?oc=5",
       "pubDate": "2026-09-28T07:00:00+00:00",
       "source": "jatengpos.co.id",
       "description": "Jurnalis Didorong Utamakan Perspektif Korban dalam Pemberitaan KBG",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Jurnalis Diminta Kedepankan Perspektif Korban saat Liput Kasus Kekerasan Berbasis Gender",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0M5WEtHMWdpdnZCZDdodWFvUElnYXQ4Umo2Q3dBTWUwSDkzaTduREJfT0FfUWljWVVMdHgzaWNWeUQ4WTBCN1Y4YlRYNTA1RW1ORkkyNmlVV21Yenl6bkZLalR0N29wTlNCNGZnbHZnVFVrRWJ6MDNlWjd4cHFvb3BWRWZMeHJzZEtYR0NDdzd5VnhWRXNIWHQzOEtnUUZyanJFbFlHdWhKbUkxVGt4VVNOSXlYMEo3aW5LVlU4ajJCUC1t0gHDAUFVX3lxTFAwdGZNMFVscG50TVdNU1o0c2xiVEtnQzBtbEJHdElGWE5sclhFNVA0NjBxMlJGNjFqYnNCT3JObnFzZFN4V3NseUVOVGJzX1VWamNQYUJFckNuQy1sUF9UOHN3WlRQRmQ4WWxZNkRkUkstRDVHX3NuVllwNk9sUDVhMVowczVtU0hLV2h0S3RTOFVNNy1xM2ZSMEg0b3VTcVlVWnJfeDhJb0diYTV1Y0FZY1l4WmktS3BWQ3ZkOXNMVnpISQ?oc=5",
+      "pubDate": "2026-09-28T07:00:00+00:00",
+      "source": "iNews.ID",
+      "description": "Jurnalis Diminta Kedepankan Perspektif Korban saat Liput Kasus Kekerasan Berbasis Gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
