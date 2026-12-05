@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T00:32:54.285670+00:00",
-  "total": 999,
+  "updated_at": "2026-12-05T15:05:42.261793+00:00",
+  "total": 1004,
   "stats": {
-    "tpks": 273,
-    "kekerasan_seksual": 458,
+    "tpks": 275,
+    "kekerasan_seksual": 461,
     "kbg": 97,
     "kbgo": 171
   },
@@ -27,6 +27,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "Eks Striker Timnas Ditangkap Polisi Soal Dugaan Kekerasan Seksual di Medan - kumparan.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjNVay1VWlRMVWI5VnFIa0hSZjh3QWozUUFjRmVOYzZvYVlmNTBJckMxZzB4dnkzOFZJQUN0TTJBX1MyaWlqYnVSVnBvdS1CdkFHYXBnT2ZiMV9XRmo0Tk1jcnpmcU9Vc2VtQU9lakJOZ2dIZUFNVEctRXY3QkxYWG0tXzR0ZncwelJYaVhyemh0NlhMT0Y2eVZhZGtWbUUzNUNaUjVUYnROaHBCc0lNdXoyUTd6NGFrQXdsNdIBxAFBVV95cUxNMGZLRjhfSHVjMlk0a1AxN1ZRV05NbUVqRFNqbE52NmVYbjBWRkQ5RU9SWFdabjA4TVl6MG42dWJRM21RczZSV0o0UTV5SVZkajBjVmlNbzE4cVcwR3VOZVNVODVmN3ZvMlJCZEM4NmptM25mVUhoZ1ZvSkItclptcjA2ZGdwU2h4bVBSSzdMZjNHcUUwM3BaQl8zR0NTMUY5Tk1WMzNsX29LUEpHWk4yY1RWdmpHb1dfYlFEWEN5RG1HRTds?oc=5",
+      "pubDate": "2026-12-05T14:00:00+00:00",
+      "source": "kumparan",
+      "description": "Eks Striker Timnas Ditangkap Polisi Soal Dugaan Kekerasan Seksual di Medan - kumparan.com",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Eks Pemain Timnas Ditangkap Kasus Kekerasan Seksual di Medan",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWlOc2dlbV9Samt2X0NmQ2xpVFY3NlE0ZHhiYThKQVA4SVhibTZkSjNnd3dKZXNjSHJ5WHptTjFqYlpKVHhycDJlS0VYZWVTZm9QRTdycHBINGREejYtV1U2cEZ0TUFGTEtpbFh6LW5fd082d2lPeXhiZjk3Wnp2WGNSTkRYSWljakJja3VuME1ZT0l3Xy1nLVV6OERKMWZDcXRCUU1MdkpRbjRJa1JWXzU5dU9kSVRE0gG-AUFVX3lxTE5vUlY0cDUxR2ZtVXp2ZkZzak80YjNaSGU2VEFOZ1dPLWRZT1ktVVVHR01NM2JDcHREdG5YUkU3bGZDTm1GQ213ak81TUtkM1V5WktwNzlhMGFjNE1fc2dwVGV0QmVXTVl5bk9SekNDa0puLVhTYVVhTkdjQUVrczBXZ21nZUdVa1R2R3h5c0hpMldHZ29YX0VjdDZCanpjdXh2dzI2ZFdITXM0bWdyNlFYUmZzdF93Vy1mam1VeFE?oc=5",
+      "pubDate": "2026-12-05T11:30:48+00:00",
+      "source": "detikcom",
+      "description": "Eks Pemain Timnas Ditangkap Kasus Kekerasan Seksual di Medan",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Mantan Pemain Timnas Indonesia Ditangkap di Medan, Tersandung Kasus Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3YyWmE0OFJ3bEgxQUQ2U0FSWkxadXd4MlFfNmp2ZlpjeldxUDJhNm1pQV9EVG9mVzc2ekNSS240N25pczJGRnI2Q2FPV3VMekpCZVV3U3dpSk5PSk42NERqXzlQR3AxYU91VW1IbTJEQUlJcG85V3F0YlRRWFZ3a2tKbjZRMEdGOW05SllwbnZlQUcyRC1LQjlJYXhrQ1JaVHZ5TThIU1hZWVIxTUI4VE9xZktlZWpLWFNYVlRFMEZUWTJmNlE?oc=5",
+      "pubDate": "2026-12-05T11:01:00+00:00",
+      "source": "Kompas.com",
+      "description": "Mantan Pemain Timnas Indonesia Ditangkap di Medan, Tersandung Kasus Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Perusahaan Pers Didorong Terapkan SOP Anti-Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa3g5NUNPSHFUYzByNC1Cb2I5YzdlR0xMcU1PWVF6WFVkRGk1Z2xuVjIxdWhTUXhSa3hRX0taTTZxbWk1RnhneDNObFlyV0NDSlU3dVZpNi12bUN1VXdIdlc3aFZVaUI5dFFDSUpDUEFsaXBITkJ4WDZoMnBlUFVvVDh5LTR6Z0hPTVk1VmE3MlJCMXh4UF95UA?oc=5",
@@ -101,7 +128,7 @@
     },
     {
       "title": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa29uSm1tdGpLd1h2aHd2ZjRkSWxGdVE0NUNxNUtVdS1FQjM4dVp1SWZ0WXozYnF3bjBNRWpESUd6NVQ1RTRoUk5rMUtNRkc0RjFFTi1pX05hZ0JjLWlPSTZGTHNGRUtmMXBTVjdocm5LWTZvX005ZjFOcXRjT3dldDhHOURiLU5Nbm1TQWZRMkxFZDlyUlhEczZLamhSeFdMYUZzS2xYcUl1bF9jU1JxSjJ0VjNWMGQzYTRYUHVvekxZeWZvTXpCamRZRzkwS3poNDlSRFJicmJXNm15emRvWkhkZGZucklzVk10cl9BdVlWRE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNczJpZnFmT3BXYlZCNHBPVWpDNVRWYUFpUnpfVk9zcXc5cGRqc2lTUHB5LVJHSUVWMkJ5eG45U0o2VExmMzhybkFZd3JGTldicUtZWmRjS1A5a3pMOGRBbkViT1VrZ3RZQ183bHoxb3FpUWc4R09ZcTdPR2Q0QnB2UGp2WEpPTFZEbldSbGt0NGhoOVJtMVp2R1ZWYlpyNzB2SkptTm92XzRzQzJsMjczSFRDbnBoZFlaNjlVT21sdGdyU3lTWGRZTzFDQllzbWZndlVHNXF1ZmpvWS1pQWdMd0Zqb0c4SmFHQUV1SnIxbVJTZFBh?oc=5",
       "pubDate": "2026-12-02T13:40:00+00:00",
       "source": "Media Hub | POLRI",
       "description": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
@@ -116,6 +143,24 @@
       "description": "Mahkamah Agung Republik Indonesia",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Menyikapi Penafsiran Pasal 6 Huruf C UU TPKS dalam Kasus Dugaan Kekerasan Seksual oleh Bupati Kupang",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWkNCeDRmWGlPbERGVVAwMmZMUV91dWRTYjhTXzRLelBzTGx3OGdoVVZfblJlcmNkdEVlTnVuZzd2TE5wczJ2bDJ3TzNyMEVPWUJaU2t1dmlRUmNjTGJRa3lLTGMwT0Q1UzNibWhLdlJYQUVCangtWm9EU0JVV1JpenE2TlZSczc4RDlSLU1YN3JaT1BIc2xIR1hCS0J2eWs2UzF1UE1EeVRBZmpvb3k1N2hkXzNjMldTbGM1YUJn?oc=5",
+      "pubDate": "2026-12-02T02:54:00+00:00",
+      "source": "Expo NTT",
+      "description": "Menyikapi Penafsiran Pasal 6 Huruf C UU TPKS dalam Kasus Dugaan Kekerasan Seksual oleh Bupati Kupang",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Menanggapi Narasi 'Suka Sama Suka' Dalam Kasus Tindak Pidana Kekerasan Seksual Yang Melibatkan Bupati Kupang",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3RuN1pZUTVmcUdKWC03Tk1INXlHSkRENlpvX0NOaTFuaEp0ajdSNzgxa3JRbHhhYXFSTWRVZDdoRFh0VE1icURQRV9uTlZ6SU9QQndqNWVveW93a0Z4bmtMRHZ0TlU5M05XMGV2bEt0aGFkYlpHOVN2cXZOaHNiNF83QXpEcEdMZFNqdmNnNjgyckxJRk4wZTM2eldIQ3ZyUlU2a0RDX3RCaFRsVjI3Zm5Kd29tUmR4c25SbGVyY3hpRE9GU0E?oc=5",
+      "pubDate": "2026-12-01T22:10:53+00:00",
+      "source": "Expo NTT",
+      "description": "Menanggapi Narasi 'Suka Sama Suka' Dalam Kasus Tindak Pidana Kekerasan Seksual Yang Melibatkan Bupati Kupang",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Berkas Belum P-21 Sejak Mei, LBH Makassar dan JPP-Sultra Desak Kejari Kendari Tuntaskan Kasus Kekerasan Seksual Anak",
@@ -2647,15 +2692,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "BBC",
-      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -2663,6 +2699,15 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "BBC",
+      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
