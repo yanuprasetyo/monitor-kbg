@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T09:35:06.161261+00:00",
-  "total": 1023,
+  "updated_at": "2026-12-08T22:58:43.905270+00:00",
+  "total": 1027,
   "stats": {
-    "tpks": 277,
-    "kekerasan_seksual": 476,
+    "tpks": 279,
+    "kekerasan_seksual": 478,
     "kbg": 97,
     "kbgo": 173
   },
@@ -28,6 +28,33 @@
   ],
   "articles": [
     {
+      "title": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTW5ubnprZmxzYzNyWWRVRWNLOUpVZU9MdDBFOXotQ3RBUVZFLUk5bFJHdXJuZGVEYzNCNHY5a25KQlZ1bnYxXzJPN3pyQlpsVUV5ZlBjYnN3UmVGTzBtVWtYenhWeUtQRDlVcUc3djFTMjNxYm93NXRXMGlxbU1QMUt1SXU2X1Y4Sktodk8wNk1zLVlUSVhpQl9pdEVOVUYtaWZwbHRDNG05T1ZNNHBNZXpWTHpneHNjc29fY2FkNnNuQmExLVJHcEt5T0JDTTZOTGFKbG5qRkc2Y1dxUG93MG5xaFVwcEt5OUUydlByQUhtYmZieHVBQ3JYdWxTRXdHWWlRdzJ2bzFxZ9IBsgFBVV95cUxNRzBkM1VHN3FGRVhTX1ZKVi0xZ3FJWTJ3cll4eXV5dXk2NlFQanBaeUZxcFVZN3dia3RsdW0tTmdTd0tPMzY1dE1QdE5GeWxaZ21ZQXBUTkhJTXVCckdXSGRRODdaRlRhLTNnSXFBLXUtbE94b0d4NEtzZFlHYlpzdDV6RGM3MmEtNHBLYmd0bXNWZ1RTNnVIMkhzZEtxNFR2YnZ2TG1CVTFmY05IVXp3QUd3?oc=5",
+      "pubDate": "2026-12-08T17:16:51+00:00",
+      "source": "ANTARA News",
+      "description": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Stop Menyalahkan Korban",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wdnNMY0hGTXdRN19XWnJvdDdWUUU2cWtEVXFJQVRaVC1wT085bzVaQzhlNGJDNW9jTjQ5Sk56TjQ3N1lCcGZjUjIxU0U2REsyN3FuYlk3WllLODZ5S3RYbldTM211dU1DZ2RHakxNaw?oc=5",
+      "pubDate": "2026-12-08T14:00:57+00:00",
+      "source": "katantt.com",
+      "description": "Stop Menyalahkan Korban",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Polisi Ungkap Modus Eks Pemain Timnas dalam Kasus Dugaan Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDF4Q3VDLVNzQ2J6emh1TFdudXRCU0pQQzZlbnNuM1oyNThZU3ZOS3JlTGFOZ0JFaWpna2VfOWJxeHJUTVkxblBXLTZpbDBDdVFDMUs4NnVFX2gwVFZNX0JIQjBWLXdUTHpCTWJkc3hqcEFsQkdFVV9EMlZZVzFPQzhiaHZxdVI4TkE2dG1kR0d0SkdjWVJobkV5ZUxBTVNicmVjU3lobGpqWlEybUg5MDNqNDNXYlFELWU3a2hHVHVXc3I3aDRTVTE2MNIB0AFBVV95cUxNNFdSNGZNYVYtaGUtR3RFb0kyb0FSODFTSGs2SlpMdWVneGhRQXRIRW1LU1ZsNHZpakZ2cUYtei1ONklzVE52NEd3aDduTEo5dHNNWnNaV2U0eUdRdWNjNDRkTy1qS200Y3ZtYjR4aUhsYTdValZ2LVFHZ1VITGJBTE00dWlSdFBiZWNtdG9UZUh0V3JwSVRTMmxDUHc1dUpYa2pRZ2NONVJXLWdLMWxMMEN1QTlKejRJSlZtUm1WdkxhZEk2SXhWQWFMSVZ1eDNu?oc=5",
+      "pubDate": "2026-12-08T13:20:41+00:00",
+      "source": "detikcom",
+      "description": "Polisi Ungkap Modus Eks Pemain Timnas dalam Kasus Dugaan Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Jangan Biarkan Korban Kekerasan Seksual Anak Diintimidasi, Penyidik Diminta Libatkan KPAI dan LPSK",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3I3aWc3NmFodTVKcFdUNkRGWlZFUlU0THcwSWdMY0VmRmxmLWFWdzBYTEdBX0V1SXZGYUdDRThFVDBBNkRhZXRFQy04SWE4cjFXN3N3WnIycllmdEFlVlFzYUhaaExQeldacVVJdkZzYWhhQUV3Z2QtY2FjMG1Ja0FQVmluWFhXV096YmZwSkVMNFRwWnZsTjhuVFgtMUZJVzMxMlJJTFQzUUVMaWdNNkxWYnYtTEFlWWhwRGdpVDZWbXJSVnFn?oc=5",
       "pubDate": "2026-12-08T06:24:39+00:00",
@@ -44,6 +71,15 @@
       "description": "LBH Desak Polda Lampung Tetapkan Tersangka Kekerasan Seksual Unila",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Profil Andhika Yudistira Lubis ditangkap kasus yang serupa",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BamlVaXhrZ2V5SHNFbUViOUg1NFF2d3RVbnNNeW1VVG1PS3pEdlJneEMtUEZqdEpuQXlDNVV2ay1Lc0N0ZWg3aGllUGx2VmczNkE?oc=5",
+      "pubDate": "2026-12-07T07:15:02+00:00",
+      "source": "Instagram",
+      "description": "Profil Andhika Yudistira Lubis ditangkap kasus yang serupa",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
@@ -3160,20 +3196,20 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
-      "title": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVdYdjFSWkUxOWRYRzMybjlQWWdPOHVaaGplVjQ5LU4wWG9ULTc3UTJDU2FkRS1zQ1ZfQkFUU1dwMG5lUjNxS0lFbXctRnZqM3ZSTGIwbDNucHhQcWRBVkJOYUdubFhyRGdvWTlzT0EyTklSTEF4S1FiTkRSS2FQR0x5dDhrZWlQcmpfN0szWWg5bEpwS2xaZWtWVVlaTUlNdko0NGg5OEdRbmxJcmdMeFByRldxU0w3Z2VxUkE1OXBIVXlGajgwb3l0SjhaMW8xOGdMX2t30gHbAUFVX3lxTE5XTFBxNVNsQVY4N1RwVUNxbGd6VnZaX08zV0JjRXl5YVBWNi03RkV2UWxpRVhpVVZNSkJ4RDBydGlHMTJUTXhMWXM1V3Q0bGxqMHdYMkhJUkVIT3p0dmczZlB2RGt5M3hQUnQxd19UcmE1NUl4eEdUR3U1WjVUa1Z5N1VqWDhqa0w3a0g1THJrVDI5aWhSeERVS0ZrcUpaa1lVZUpGWEFGSkR0Wkd0bW5FQUIwdEVoU3lJWXlZc01rRjI4UFR4ZGVhcE9YVHNpd0lQWmV2MjhTYUZYQQ?oc=5",
-      "pubDate": "2026-09-26T07:00:00+00:00",
-      "source": "Suara Merdeka",
-      "description": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEFoNHBMdkE1T1V4X2RBQllISHZFWUNnRGxWNWgyZFpWWW4zRjhqelpSQ3VJSWRhVnJGajRSUnV4UGpCbFVyVXMzSmFJT0lBaXdudG92SEh1THM5enlqeTJhM3JnNWhRUUVNMFpZQVBwUklKZ1JFSGR1RWdWekVWZWpzMTBZMUtabkhzcVhGZDJ0ODZ0V1VVd3F3?oc=5",
       "pubDate": "2026-09-26T07:00:00+00:00",
       "source": "rasikafm.com",
       "description": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVdYdjFSWkUxOWRYRzMybjlQWWdPOHVaaGplVjQ5LU4wWG9ULTc3UTJDU2FkRS1zQ1ZfQkFUU1dwMG5lUjNxS0lFbXctRnZqM3ZSTGIwbDNucHhQcWRBVkJOYUdubFhyRGdvWTlzT0EyTklSTEF4S1FiTkRSS2FQR0x5dDhrZWlQcmpfN0szWWg5bEpwS2xaZWtWVVlaTUlNdko0NGg5OEdRbmxJcmdMeFByRldxU0w3Z2VxUkE1OXBIVXlGajgwb3l0SjhaMW8xOGdMX2t30gHbAUFVX3lxTE5XTFBxNVNsQVY4N1RwVUNxbGd6VnZaX08zV0JjRXl5YVBWNi03RkV2UWxpRVhpVVZNSkJ4RDBydGlHMTJUTXhMWXM1V3Q0bGxqMHdYMkhJUkVIT3p0dmczZlB2RGt5M3hQUnQxd19UcmE1NUl4eEdUR3U1WjVUa1Z5N1VqWDhqa0w3a0g1THJrVDI5aWhSeERVS0ZrcUpaa1lVZUpGWEFGSkR0Wkd0bW5FQUIwdEVoU3lJWXlZc01rRjI4UFR4ZGVhcE9YVHNpd0lQWmV2MjhTYUZYQQ?oc=5",
+      "pubDate": "2026-09-26T07:00:00+00:00",
+      "source": "Suara Merdeka",
+      "description": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
