@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T22:58:43.905270+00:00",
-  "total": 1027,
+  "updated_at": "2026-12-09T09:15:39.513224+00:00",
+  "total": 1034,
   "stats": {
-    "tpks": 279,
-    "kekerasan_seksual": 478,
-    "kbg": 97,
-    "kbgo": 173
+    "tpks": 282,
+    "kekerasan_seksual": 480,
+    "kbg": 98,
+    "kbgo": 174
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -27,6 +27,51 @@
     }
   ],
   "articles": [
+    {
+      "title": "Korban Pencabulan Eks Timnas Indonesia 2 Orang, Siswi SMP-SMA di Medan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUI3b1BDNmdhV3V6cGR2NXlQQy1mSjFTRlJMdy0zM3RUeHhkaHN5SDdGT01JMmx5bHFObDhueFE4QzZaNzkxUjhoMHdYMVpBelQyYnNkMVNPNmNSWVYtUW0wQXBUS3RBSV9pTW9kSkY0UVlmSlRrZlZtOWFITFNEMW4tNGoySVZBckNOTFlWZ1VxWTQzelRoTzNuMml6MWZfM01tYzlpRXRWR0pqSXRyenJRdEZNRGFrbzQtbWpKcmpjOXls0gHKAUFVX3lxTE1WQWxVeVVLd2N5WVVSVlBxN0ZvcjdicjRuZ0drR1drdmhCaWYyMWJzbU1nVzJOWEJ1NGRBcU9BSmRIRzI3NDZCNUx1Z2s5aklxMXJsQ2V4QWh6RHhNbmc5ekdKeS1yamVDbkNfbjNUdVlEaEd1d2l2eDVVVWVpS3JaRWxJNVd3SFUxXzBXU2NxM1RuM3pEaFJtMzZJejd5RDVZYmRxYlhnWU5xZnFMTzZ4UXdCdnFJS0ppUERvb2xJa0ZrMzFnUDB3U0E?oc=5",
+      "pubDate": "2026-12-09T07:40:26+00:00",
+      "source": "detikcom",
+      "description": "Korban Pencabulan Eks Timnas Indonesia 2 Orang, Siswi SMP-SMA di Medan",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk93TmwwcXRaX0N6ZjNHdEtOdXJyaXFhZUNzU3lERk9LYUFVVTZiZzNrMUdZVWpfeDFhT19UdmhOc2JRSTFINVBlTzZyWjJ1MlpRME14bmlUTnFKdEZuQ3NXX2Raa2tRM09IN01IdXU5WS1QTDZSUzBXNTlMRVNXZGRfS3J0QQ?oc=5",
+      "pubDate": "2026-12-09T06:16:24+00:00",
+      "source": "Kompas.id",
+      "description": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnREJaSTd3RVZIS3JLRVp2eHlndWF5am5weWhVVzNmcEZSRDZjZEQyQXpTcWJUX0k3VFZZcmZhNlp1X202WnVCYXIzZ3Z1empMeWVmQzBpNU9XMmp1ZDhZNjZRR1I5NEdDQlFyM21KcTJVclFlanJBQi13?oc=5",
+      "pubDate": "2026-12-09T03:21:32+00:00",
+      "source": "Prohealth.id",
+      "description": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzRoaVo1ZEwwTDN3SDdRTlh3OEFDT0tlRkh4bkdiM3BxRXZDeVgyOHI5bGJLWUh1V01GUzNVNzdJbWpHTXdGcERqTUlUTjQtcURvR0RkbjVteGtuWEp0dWVCOVNubTRtVFd3SFA2dUpsOEhGdXFnd0dydnFRbWFFLURDeldVb2E4OGRKSjlEVnNWQVZDYjVyb0pHbEo0SGxsT1MzUWd0U1NaOUh1UGd0TWNUcUZxT04zZFFPbnVpak44YVk?oc=5",
+      "pubDate": "2026-12-09T01:58:00+00:00",
+      "source": "The Conversation",
+      "description": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJKdGpOMWEycGZ2bVpYNGVZazhieVF0ZXk0T2Rrb05SZHlnR2I0VEdUVXVXR0RVVEdBa29rdjl3Rjc0NmxRVDJ2alRveWM2a2ozbHg2b2d4X2tZTGlHTEs5eDZjcThpSW9pVHVkLUJzYS1NNzlaMm5Rblgwa18xTktKNGlhSTg4LXRkd1k2WjVJNjk3VVpjRzM1Ty1CdmFDY0hoTllOX2J4dw?oc=5",
+      "pubDate": "2026-12-09T01:55:47+00:00",
+      "source": "Bimakini",
+      "description": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
     {
       "title": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTW5ubnprZmxzYzNyWWRVRWNLOUpVZU9MdDBFOXotQ3RBUVZFLUk5bFJHdXJuZGVEYzNCNHY5a25KQlZ1bnYxXzJPN3pyQlpsVUV5ZlBjYnN3UmVGTzBtVWtYenhWeUtQRDlVcUc3djFTMjNxYm93NXRXMGlxbU1QMUt1SXU2X1Y4Sktodk8wNk1zLVlUSVhpQl9pdEVOVUYtaWZwbHRDNG05T1ZNNHBNZXpWTHpneHNjc29fY2FkNnNuQmExLVJHcEt5T0JDTTZOTGFKbG5qRkc2Y1dxUG93MG5xaFVwcEt5OUUydlByQUhtYmZieHVBQ3JYdWxTRXdHWWlRdzJ2bzFxZ9IBsgFBVV95cUxNRzBkM1VHN3FGRVhTX1ZKVi0xZ3FJWTJ3cll4eXV5dXk2NlFQanBaeUZxcFVZN3dia3RsdW0tTmdTd0tPMzY1dE1QdE5GeWxaZ21ZQXBUTkhJTXVCckdXSGRRODdaRlRhLTNnSXFBLXUtbE94b0d4NEtzZFlHYlpzdDV6RGM3MmEtNHBLYmd0bXNWZ1RTNnVIMkhzZEtxNFR2YnZ2TG1CVTFmY05IVXp3QUd3?oc=5",
@@ -53,6 +98,15 @@
       "description": "Polisi Ungkap Modus Eks Pemain Timnas dalam Kasus Dugaan Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2xDS3p1QzBSUnRtakJTMzBxNk0za3pZY0hhZml0R1M4dFZZQjRIN1pLRmN2SHBZTEp1NGozX1lyeU1WdDRoTWQzSzBrTlN6anFaeG5nS1diYUdTSVE3R0tid3Niamt6QzhzUF9tZG9vVFZtUFVPWjRnT3R1ZGQ0YVNZazl4RnUtTHhsNlk0YnpEdEZWenhKdlZsZldpT1E4ay00amw1UzRYemp1NHlGOGpJZTQ2QVhCZ08tWHFBaGM5UURxeHNNS2cxZ0ZxbkFiMlA5RVFwLUJGSXZYVVR3bVhNOUVBRWdj?oc=5",
+      "pubDate": "2026-12-08T12:55:00+00:00",
+      "source": "Komisi Yudisial",
+      "description": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Jangan Biarkan Korban Kekerasan Seksual Anak Diintimidasi, Penyidik Diminta Libatkan KPAI dan LPSK",
@@ -251,6 +305,15 @@
       "description": "Indonesia Darurat Kekerasan Anak, Parta Soroti Pendidikan Moral dan Pengaruh Medsos",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Kemkomdigi Ketatkan Pengawasan Platform Digital untuk Tangani Kekerasan Berbasis Gender Online",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHlmXzI1OGQ0T1RabkNvRTFrdVM1SnVqem42by1GcUtUMEJKQjhKbUwxQVpmU1ZwLXJkVmhlQ29mNVJBZjJjNmNBbnlwQTZnY0E2dzVXVXF2NllnZHlVMkViSDNqNDRLYjlWX2tMSlVJZDdSaWdEVGZQRUVrcGNVNTJqQXBidGp6b1ZTOFZwdWhFRzRzMWZLNGs2a0pRZXBkc0lGR1ZFOURua3VCaXAtUHBiaXV4UU5VS0kwdU10WjliLXZNUmtWNjdOdXpxWEVP?oc=5",
+      "pubDate": "2026-12-03T17:37:41+00:00",
+      "source": "Tribratanews",
+      "description": "Kemkomdigi Ketatkan Pengawasan Platform Digital untuk Tangani Kekerasan Berbasis Gender Online",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Kekerasan Anak Terus Berulang di Kalbar, JPPI Catat 934 Kasus di Lingkungan Pendidikan se-Indonesia",
@@ -7219,20 +7282,20 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
-      "title": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdFk0WkE3TFc3MXJranZaSzJac2FyTTZJZ0pyMWpGd3F0Zmoyc092ZUtxcWFfVHZ6ZHVIMDB6ZENxeGxCMFlNdXhkR1hNTUhoZGNEdzlGMkxqWHFUNGl2SjRwY2xEQzFyVTMwTDdyUDdGWk1PcjRIajJUUG42X0dFY3c3M24zcEkwaUZJRVlqZkotMzdtOVJmN09HMW9qT3FFalFoTUhfend2cmpJSXQ2cHNMV3NlTktfNk1tVVhrUVQtR2dYd0xnVFNPeTUyV3M4T2c?oc=5",
-      "pubDate": "2026-06-26T07:00:00+00:00",
-      "source": "Bimakini",
-      "description": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUUZTUFRqMXZkUzZVWjZNR2Z3aWdDNEdrbXFrcHc4WVlxTGJDeEpRdTB4d1BCQWt3V0xfc0o3N0tnVG5KWnJzMi11UEc5WkpyMUJ4Um1yc2drWGJMXzZlN0l2LUd1YUJWY1NqZjNQNmlDMlRXVWVIcV95UWt3YkpacVVFanZITjF3TDhOS0htNDFCTmVadEZRVTVmWHZXQjBGQ0F6VjJ0eE43VHpvT3EyS1NwZmFreVU2c1pKVnQ1cHBlTnpNeWJUTVk4Zk5oTXBDb1RqTUhxdXlHWHp6eGNzZmpXT0ZTTWlOdGtXVWFvZUdEdElHRzJTMkpyYkRHdGNRaHNRa3Vyb29JREVWS19GclI5Nm14bEpWU3k3MHVn?oc=5",
       "pubDate": "2026-06-26T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdFk0WkE3TFc3MXJranZaSzJac2FyTTZJZ0pyMWpGd3F0Zmoyc092ZUtxcWFfVHZ6ZHVIMDB6ZENxeGxCMFlNdXhkR1hNTUhoZGNEdzlGMkxqWHFUNGl2SjRwY2xEQzFyVTMwTDdyUDdGWk1PcjRIajJUUG42X0dFY3c3M24zcEkwaUZJRVlqZkotMzdtOVJmN09HMW9qT3FFalFoTUhfend2cmpJSXQ2cHNMV3NlTktfNk1tVVhrUVQtR2dYd0xnVFNPeTUyV3M4T2c?oc=5",
+      "pubDate": "2026-06-26T07:00:00+00:00",
+      "source": "Bimakini",
+      "description": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
