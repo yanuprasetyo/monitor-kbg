@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T09:15:39.513224+00:00",
-  "total": 1034,
+  "updated_at": "2026-12-10T02:14:47.051222+00:00",
+  "total": 1037,
   "stats": {
-    "tpks": 282,
+    "tpks": 284,
     "kekerasan_seksual": 480,
-    "kbg": 98,
+    "kbg": 99,
     "kbgo": 174
   },
   "new_this_fetch": 60,
@@ -27,6 +27,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "5 Tahun UU TPKS, Kasus Kekerasan Terhadap Perempuan Masih Tinggi",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13SjRrRGJPbDZzVEZMZEF0aWR6eVhpV0RsZlhSQjFmY3RBSThQRHVOcGpOaUxDR3JyOFk4RUt2bEkzZHF5ekx3aWZRMXlpRHNlVDg0?oc=5",
+      "pubDate": "2026-12-09T22:48:46+00:00",
+      "source": "شبكة تواصل الإخبارية",
+      "description": "5 Tahun UU TPKS, Kasus Kekerasan Terhadap Perempuan Masih Tinggi",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kunker ke Kota Tangerang, Komisi X DPR RI Apresiasi Program Pencegahan Kekerasan Seksual di Dunia Pendidikan",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSGc0cWRjdURWZlpaeFpVUmRCdlZyX2lrZ3ZxaFRwZzhTbnFYZzI1cUEzVTZpYnIzSU5OUXBDUTRnNFh5MjlIVktWR1d6Q0tWOThCdm5vOUI0TG4zSjA1aHVRa2FiVnk3WHdhcGRJZTVrOTAxdU5ERFJjRDBud3JMSnVGTlpTaGtsWFF2dmxIbWxPWkx5TThoaTFjbjR4WElTa1dTVUNzTWdKSjVIS2pkSlloMWRNOXFTNWpTNFdLZE9sc3F1MVYyOW81OA?oc=5",
+      "pubDate": "2026-12-09T11:55:00+00:00",
+      "source": "WartaBanten.id",
+      "description": "Kunker ke Kota Tangerang, Komisi X DPR RI Apresiasi Program Pencegahan Kekerasan Seksual di Dunia Pendidikan",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Korban Pencabulan Eks Timnas Indonesia 2 Orang, Siswi SMP-SMA di Medan",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUI3b1BDNmdhV3V6cGR2NXlQQy1mSjFTRlJMdy0zM3RUeHhkaHN5SDdGT01JMmx5bHFObDhueFE4QzZaNzkxUjhoMHdYMVpBelQyYnNkMVNPNmNSWVYtUW0wQXBUS3RBSV9pTW9kSkY0UVlmSlRrZlZtOWFITFNEMW4tNGoySVZBckNOTFlWZ1VxWTQzelRoTzNuMml6MWZfM01tYzlpRXRWR0pqSXRyenJRdEZNRGFrbzQtbWpKcmpjOXls0gHKAUFVX3lxTE1WQWxVeVVLd2N5WVVSVlBxN0ZvcjdicjRuZ0drR1drdmhCaWYyMWJzbU1nVzJOWEJ1NGRBcU9BSmRIRzI3NDZCNUx1Z2s5aklxMXJsQ2V4QWh6RHhNbmc5ekdKeS1yamVDbkNfbjNUdVlEaEd1d2l2eDVVVWVpS3JaRWxJNVd3SFUxXzBXU2NxM1RuM3pEaFJtMzZJejd5RDVZYmRxYlhnWU5xZnFMTzZ4UXdCdnFJS0ppUERvb2xJa0ZrMzFnUDB3U0E?oc=5",
@@ -74,8 +92,8 @@
     },
     {
       "title": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTW5ubnprZmxzYzNyWWRVRWNLOUpVZU9MdDBFOXotQ3RBUVZFLUk5bFJHdXJuZGVEYzNCNHY5a25KQlZ1bnYxXzJPN3pyQlpsVUV5ZlBjYnN3UmVGTzBtVWtYenhWeUtQRDlVcUc3djFTMjNxYm93NXRXMGlxbU1QMUt1SXU2X1Y4Sktodk8wNk1zLVlUSVhpQl9pdEVOVUYtaWZwbHRDNG05T1ZNNHBNZXpWTHpneHNjc29fY2FkNnNuQmExLVJHcEt5T0JDTTZOTGFKbG5qRkc2Y1dxUG93MG5xaFVwcEt5OUUydlByQUhtYmZieHVBQ3JYdWxTRXdHWWlRdzJ2bzFxZ9IBsgFBVV95cUxNRzBkM1VHN3FGRVhTX1ZKVi0xZ3FJWTJ3cll4eXV5dXk2NlFQanBaeUZxcFVZN3dia3RsdW0tTmdTd0tPMzY1dE1QdE5GeWxaZ21ZQXBUTkhJTXVCckdXSGRRODdaRlRhLTNnSXFBLXUtbE94b0d4NEtzZFlHYlpzdDV6RGM3MmEtNHBLYmd0bXNWZ1RTNnVIMkhzZEtxNFR2YnZ2TG1CVTFmY05IVXp3QUd3?oc=5",
-      "pubDate": "2026-12-08T17:16:51+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFEza0oxRVhpcGxFVnk4X01ad2tTdS1SVU94RVFod0xUSFc0WWJOYUtoSV9VQXZ0eUlhQ1FZa1QtNEt6ZURSMWFOay04Z0NfTnFvM2VZZXlqN1MwWWpFdFhyNnIyaHV3aDJka2dQRExaaVdhNDBIRkJUcEJaWmNNQ3IyWVE0REhjWm4zbHFIa2R4TTdNZEt1anNzd2lxdm91QURHSm1pcjlvLXBQYUxnUNIBtgFBVV95cUxPNU9tRnNGeGowNGlIMVZkMk9hTzRnQ2hkNnBaNlE3ZGM2SzBjeUJycDhLWXBVZFBxQWFrM3hQOXI4WHdOQkhBcFBrSG44M0RsaVVNaWxkZkkyNHQzaDN6NlR0WlBCOW9SdmtGVWNxSzEyYURzYVNGalNoUnJhWDZrSkRvNzc1dU5vQ1B3RFVKb1ZURnVfd29LMmlpOXVXMGZpbU9qZEMxdkhHa1h4Qlp3Umw2Q3hIQQ?oc=5",
+      "pubDate": "2026-12-08T23:20:36+00:00",
       "source": "ANTARA News",
       "description": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
       "keyword_id": "tpks",
@@ -541,20 +559,20 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWtSQ1ZISExSdlFNbUdZcnRWVm5YUG1xNHUxY3RIYW9Rd0VhbXFBTjUzc1kzdnhpaWcwN2pyZ0VkdlYxNWhIN09ES1dHRHJLRVNBTndhMDN0amRweUtqSWZ0amhPbXhjMFFVLVd2TzlSM2xFQk9DTS0xZjFkQktzSWpwU2tWSDI2UmtnRVJZM2N1ZjV6UktDYlYtb29WVHdGLVRrR3M4QUpjWEo4UEhWeElJYWtpWGJBejR1cURB?oc=5",
-      "pubDate": "2026-11-28T08:00:00+00:00",
-      "source": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
-      "description": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWtSQ1ZISExSdlFNbUdZcnRWVm5YUG1xNHUxY3RIYW9Rd0VhbXFBTjUzc1kzdnhpaWcwN2pyZ0VkdlYxNWhIN09ES1dHRHJLRVNBTndhMDN0amRweUtqSWZ0amhPbXhjMFFVLVd2TzlSM2xFQk9DTS0xZjFkQktzSWpwU2tWSDI2UmtnRVJZM2N1ZjV6UktDYlYtb29WVHdGLVRrR3M4QUpjWEo4UEhWeElJYWtpWGJBejR1cURB?oc=5",
+      "pubDate": "2026-11-28T08:00:00+00:00",
+      "source": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+      "description": "Kemenko PMK dan Komnas Perempuan Dorong Penguatan Layanan Terpadu Penanganan KBGO di Wilayah Kepulauan | Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -4166,6 +4184,15 @@
       "description": "Hilang dalam Kebijakan Pembangunan: Refleksi dan Masukan Komnas Perempuan tentang Peta Jalan Rancangan Pembangunan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Membangun tempat kerja yang lebih aman: Sektor alas kaki Indonesia berkomitmen untuk mencegah kekerasan dan pelecehan berbasis gender",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGF0MHI0UFJudmFMODZIcXBtRUdTQnBvRGUwbnJJUnRoMFh5X29INERoaTE5Z000Y1R5UG5lM3g3WkZ0QUNvSDhhLWVxN1cydWVxYl9jQjFBVUpUT1l5LXZ4MkNxOWpWNVpkU2dEeE5Yc3pNN0VIenN5THlGeDRPbnBwUW93cE9najlVWGtic2xNUVhUNDBELTJxR3k1RUhfWnU2Mg?oc=5",
+      "pubDate": "2026-09-07T02:38:50+00:00",
+      "source": "International Labour Organization",
+      "description": "Membangun tempat kerja yang lebih aman: Sektor alas kaki Indonesia berkomitmen untuk mencegah kekerasan dan pelecehan berbasis gender",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Dugaan Kekerasan Seksual pada 13 Anak di Sumba Barat, DPR RI Umbu Rudi Kabunang: LPSK Segera Turun Dampingi Korban",
@@ -8322,8 +8349,8 @@
       "pubDate": "2026-04-17T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Modul Akademi Penghapusan Kekerasan Seksual",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Tak Cukup Satgas, Kampus Perlu Penguatan Kurikulum Anti Kekerasan Seksual",
