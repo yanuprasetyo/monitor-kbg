@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T02:14:47.051222+00:00",
-  "total": 1037,
+  "updated_at": "2026-12-10T21:52:42.101255+00:00",
+  "total": 1042,
   "stats": {
-    "tpks": 284,
-    "kekerasan_seksual": 480,
+    "tpks": 286,
+    "kekerasan_seksual": 483,
     "kbg": 99,
     "kbgo": 174
   },
@@ -27,6 +27,42 @@
     }
   ],
   "articles": [
+    {
+      "title": "Miris PH Korban Kekerasan Seksual di PT Epson sebut Pelaku Masih Bekerja dan Terima Gaji",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlRRVDdDR2VDNkVOQXI1VUhSTlUyQ0xyWkhjVUxBNkpyd1AtV1dQMUJvYlFMeTBZVmx6SmpaV1RUbFoxM0kwc2tkSy1od0l0dVFaYWozWlpNQTlWTFRMOGhMY1R6dk1FLWRWNmlmQU95ZmJaSnJDd19ySjdIRENwOUMyZXFJUGpBTjNoalhlSjI?oc=5",
+      "pubDate": "2026-12-10T12:38:00+00:00",
+      "source": "https://www.trawlmediaindonesia.id/",
+      "description": "Miris PH Korban Kekerasan Seksual di PT Epson sebut Pelaku Masih Bekerja dan Terima Gaji",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Organisasi Buruh dan Aktivis Perempuan Mendesak Tuntaskan Kasus Kekerasan Seksual di Kawasan Industri Cikarang",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdTNhbzF3dkZ4a1NjOGJ6Nm5oaFptMlZGbnROUjBiVUV4cTYzTXZXSFhlMkxMaFpnX0FTOWttc2gzOUhGby1TU1lPWG84c3BYMnhHS2phX2tzZmZOb0N5bEprLTI3ZGxBSE1Gb0RVUXI3RnlZcnpFR2RIUzBNNUN3YVVaTnp4QUlmR0lxeVhCZmNCODRSTVFOTjQxQ2dxb25FMkR2QzFrODlLMWNLUmJySXVoZUpWc0hzc2xSV0ZUQmhNU2xxU1dhZDln?oc=5",
+      "pubDate": "2026-12-10T11:30:10+00:00",
+      "source": "Aktual.com",
+      "description": "Organisasi Buruh dan Aktivis Perempuan Mendesak Tuntaskan Kasus Kekerasan Seksual di Kawasan Industri Cikarang",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Dialog Komnas Perempuan dan KP2MI: Penguatan Pelindungan melalui Pencegahan dan Penanganan Kekerasan Seksual dalam Ekosistem Migrasi Kerja",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPTkNsSUUzTXJkN285MkdGeWpZVDBib3lrOEx5d2FkcVl6ajRfWnFnNmw0THRfNFYyT2VnSzBvMnN5T2tBQUlFaEltN05FOHNra2dzdVprV01kQW1xaFI5UXZuZTRYYUhLcFk0b2hDLVlHMGlXSXd5MWJfakM4SDJjMVE5QTV5VmlkdmlJVy1VNEVNU0RBWkRvd2RiOTczYlZZWnhlRE5VcktNUmtjcnpIRDVTS3RBS3JQQ0JQTEN6MnRKTjBvNEhRSDBTbjhNUTU3aXRNaWh0U0w0cTJMSTRvejBhOVZrSUt2eGRmZHlvVVpjdnBBLV92bmEtSlloVkpVLTJ6aFk4R3h3THh4ellCSndlSTVlWXFwV2c?oc=5",
+      "pubDate": "2026-12-10T09:08:35+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Dialog Komnas Perempuan dan KP2MI: Penguatan Pelindungan melalui Pencegahan dan Penanganan Kekerasan Seksual dalam Ekosistem Migrasi Kerja",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Perkuat Perlindungan Perempuan, Komnas Perempuan Bertemu Bupati Sumenep",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFVYVENoMVhCQTRWbzh1UFBMdjNqSVVTRXcyMFBJVHFGV2xMWEsxZ0xOZkVNQjdZdmhZQVRyS2Q5R3lzeXdscTI1WmM0dk1HUjhsYnp6Q1F4NFg1WHIzWHhsdnBfQUd0SzhhczBudVRERE1mSXJ1TnEtcUJfeThxLVlQMWNWeG80azdIQVV1T25WRURoc0xFeUNMY2RaSzBsWUNyQVI2c2FKTDliMXVrU0tnMXFNRkJrTUJOYWFTSVc?oc=5",
+      "pubDate": "2026-12-10T03:12:46+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Perkuat Perlindungan Perempuan, Komnas Perempuan Bertemu Bupati Sumenep",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
     {
       "title": "5 Tahun UU TPKS, Kasus Kekerasan Terhadap Perempuan Masih Tinggi",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13SjRrRGJPbDZzVEZMZEF0aWR6eVhpV0RsZlhSQjFmY3RBSThQRHVOcGpOaUxDR3JyOFk4RUt2bEkzZHF5ekx3aWZRMXlpRHNlVDg0?oc=5",
@@ -56,7 +92,7 @@
     },
     {
       "title": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk93TmwwcXRaX0N6ZjNHdEtOdXJyaXFhZUNzU3lERk9LYUFVVTZiZzNrMUdZVWpfeDFhT19UdmhOc2JRSTFINVBlTzZyWjJ1MlpRME14bmlUTnFKdEZuQ3NXX2Raa2tRM09IN01IdXU5WS1QTDZSUzBXNTlMRVNXZGRfS3J0QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xOVlOeXJ0SDZwOHZCdXVQWmZFOC1xNXFSbWJxRUROclJFYzl4V0VVcWw1STNHOVIwaU9MeFhJOWNWajhLejg3UXd6TVJieXVQWUE?oc=5",
       "pubDate": "2026-12-09T06:16:24+00:00",
       "source": "Kompas.id",
       "description": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
@@ -118,8 +154,17 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "Pemenuhan Hak Korban Kekerasan Seksual Butuh Langkah Progresif",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTENjVlJNdHFqYnUxZGpubU51bkVBZ0xJLXUyYkhYYzZQSEJpb1JWNl9Ja3pFUTlXMVBRZ2VwRkJMbUZzRW1rclJmdHJHX3hvWjRDWkJYdzdjcEJhUHVmV2FhV2hRWUZfR0xBM0xiRm1qcFNJTlV4dkhFVzNBZTlFN3NHQ3BNYVRZNmpfb2ZITVJvalloSS1qcHdMd3FfU0xiRm5FRUpDdXd6SHdIWC1EMWZBZUV0bmRnc2RyX05nMA?oc=5",
+      "pubDate": "2026-12-08T13:15:00+00:00",
+      "source": "Komisi Yudisial",
+      "description": "Pemenuhan Hak Korban Kekerasan Seksual Butuh Langkah Progresif",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2xDS3p1QzBSUnRtakJTMzBxNk0za3pZY0hhZml0R1M4dFZZQjRIN1pLRmN2SHBZTEp1NGozX1lyeU1WdDRoTWQzSzBrTlN6anFaeG5nS1diYUdTSVE3R0tid3Niamt6QzhzUF9tZG9vVFZtUFVPWjRnT3R1ZGQ0YVNZazl4RnUtTHhsNlk0YnpEdEZWenhKdlZsZldpT1E4ay00amw1UzRYemp1NHlGOGpJZTQ2QVhCZ08tWHFBaGM5UURxeHNNS2cxZ0ZxbkFiMlA5RVFwLUJGSXZYVVR3bVhNOUVBRWdj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmVfRkxBTjEzQ0hOMDdfa0RWVk53TnpIU2M0VTcxYzJjSG9NZkpIX0N4SG01enVWd1QxRVRrdEVaYVlReUNrZFFLcHB1a203ejUwMi03VXkwcjl2bXc5dDdHUUozam5HSFpKUHdzQ1UyX3VVN25PM1ZGV1lINmp5cG9uaW1RWmZGb3ZsRWN3RmdYTTlZbDI4RGpGR1hZOEhwQkVWZjlsOTlCbHNBMnN6aHBGQ0dlTGZ1ZXFLbnlQbGlkM2haSU82NHRIOG1pa3REZkJzVkRlc2ZXYk1IdlQ3ZW9iRQ?oc=5",
       "pubDate": "2026-12-08T12:55:00+00:00",
       "source": "Komisi Yudisial",
       "description": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
