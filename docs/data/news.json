@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T21:52:42.101255+00:00",
-  "total": 1042,
+  "updated_at": "2026-12-11T13:22:22.617952+00:00",
+  "total": 1044,
   "stats": {
-    "tpks": 286,
-    "kekerasan_seksual": 483,
+    "tpks": 287,
+    "kekerasan_seksual": 484,
     "kbg": 99,
     "kbgo": 174
   },
@@ -105,6 +105,15 @@
       "pubDate": "2026-12-09T03:21:32+00:00",
       "source": "Prohealth.id",
       "description": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "KY Harap Peradilan Ramah Korban TPKS Jadi Standar Baku",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHM1NmpwQ21iUWhJTVVLcmdXTjk2dDduZEpmZjdkeFZYbTE4YUFCUnpxaDB3aDBVM21jRlZWdGR0R2wzUThMZl81RXNYQXA5NE03RG9NNy1yTHNoeDQ2dzRNSnY0MlB1QUZWVGw0Nkk0SFltUUZxakRCRWowTlg1a1pyNDRqNG1DMHVaQXFxZ19MOGE1T2JLVkRzcUFlRVdlUVpjN1laTTZ3QVlSVGc?oc=5",
+      "pubDate": "2026-12-09T02:54:00+00:00",
+      "source": "Validnews",
+      "description": "KY Harap Peradilan Ramah Korban TPKS Jadi Standar Baku",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -1061,6 +1070,15 @@
       "description": "KY Tegaskan Komitmen Kawal Pemenuhan Hak Korban dalam Persidangan TPKS",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Ketimpangan Relasi Kuasa dalam Tindak Pidana Kekerasan Seksual: Tantangan Pembuktian dan Strategi Penyidikan Berperspektif Korban oleh Polri | Tribrata News Polda Jambi",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTU5wdTVibWhQTnR6b0J0MXhqdWpaVDEtclVJOURoRlZtOEExQ3YxQU00U0xjWlZ3cGt1WlE4dTVQOEMzZ1Q0eGZhekk0TWxxRFZHalQxcVphUjZnQVpCUVF2VnB5dW9GenhIeVNtNnBRR29mVU9HSTV0cWdYeEc2SGwxZnNvUDhXNGpPdHFkUlpUYkhrbmZubWxDbHplWUFWRG5hWG14UUgtNDJ5cC1kelNGRUdYZ3RVaVRoLVlDWHZUWFVFWUxZZjBXVkgyRTJJUXd1NnJTV0FRZTlhd05yZ0QxTUpJdklBTjUyRGQxUHNuZnB6MXVqZzBINnh5RFFkNm1RVnNvVWF1NmVUQU5RRm43OA?oc=5",
+      "pubDate": "2026-11-24T08:00:00+00:00",
+      "source": "Tribrata News Polda Jambi",
+      "description": "Ketimpangan Relasi Kuasa dalam Tindak Pidana Kekerasan Seksual: Tantangan Pembuktian dan Strategi Penyidikan Berperspektif Korban oleh Polri | Tribrata News Polda Jambi",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Perlindungan Perempuan Jadi Prioritas, Pemerintah Perluas Layanan dan Perkuat UU TPKS",
@@ -3025,15 +3043,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "Universitas Gadjah Mada",
-      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -3041,6 +3050,15 @@
       "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "Universitas Gadjah Mada",
+      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
