@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T13:22:22.617952+00:00",
-  "total": 1044,
+  "updated_at": "2026-12-12T09:05:56.631817+00:00",
+  "total": 1046,
   "stats": {
-    "tpks": 287,
-    "kekerasan_seksual": 484,
+    "tpks": 288,
+    "kekerasan_seksual": 485,
     "kbg": 99,
     "kbgo": 174
   },
@@ -28,6 +28,15 @@
   ],
   "articles": [
     {
+      "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcy1NQjl6dTlvSWJrNEhmRnRoWWQzYkI3aldvSktHWm1VaENvdmNyWEthb3gyMWZQcVZQeXVYM2MzaFlMd0ZtVzVfY18wVU9hbS1FeDVpUGs4YTJ3Q0NobUN2a1Y1VGRyQktGcnJnRXJiN2dZX2w4VmxIMUhKT1lldlpkY3lGa01hUDdjU0Zsb19JaFZvUHZ2dUR4ZHMxUjZ0Mm04?oc=5",
+      "pubDate": "2026-12-11T13:56:30+00:00",
+      "source": "jurnalpolisi.co.id",
+      "description": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Miris PH Korban Kekerasan Seksual di PT Epson sebut Pelaku Masih Bekerja dan Terima Gaji",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlRRVDdDR2VDNkVOQXI1VUhSTlUyQ0xyWkhjVUxBNkpyd1AtV1dQMUJvYlFMeTBZVmx6SmpaV1RUbFoxM0kwc2tkSy1od0l0dVFaYWozWlpNQTlWTFRMOGhMY1R6dk1FLWRWNmlmQU95ZmJaSnJDd19ySjdIRENwOUMyZXFJUGpBTjNoalhlSjI?oc=5",
       "pubDate": "2026-12-10T12:38:00+00:00",
@@ -42,6 +51,15 @@
       "pubDate": "2026-12-10T11:30:10+00:00",
       "source": "Aktual.com",
       "description": "Organisasi Buruh dan Aktivis Perempuan Mendesak Tuntaskan Kasus Kekerasan Seksual di Kawasan Industri Cikarang",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Aktivis Perempuan Desak Kasus Dugaan Kekerasan Seksual di Cikarang Diusut Tuntas, Dua Korban Telah Melapor",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR21PTFhTQTVvNzNHN0t4MkNTcEJXS3JfdnlzRmtidHUwNVJIUlRpaG1YRF9haEdCV1pweFhBMFdhLU1aMXBWbUVWMUF1TUtJeWt3Y2ZhTlRSUC1SaU1vNGltaUNERGhMUkxyS191WUxuX2NVZlJjdFhyaTQ2X1dMNU02bS1fYk4yY00tWEFhNFc4YkYtd1c1bTMzWlJZMjZ6amZ1emVHNWlkbVRpbzh3TDcwUUI4X1JQSlcwY0hTQUk1blE?oc=5",
+      "pubDate": "2026-12-10T11:04:04+00:00",
+      "source": "Kabar6.com",
+      "description": "Aktivis Perempuan Desak Kasus Dugaan Kekerasan Seksual di Cikarang Diusut Tuntas, Dua Korban Telah Melapor",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
     },
@@ -568,15 +586,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjZ1TENtcWVRRmpnR3g0TnBtaGZaa1JUTjR6UHY5dlg2TFh2YkRGSVVmRGpKMnBOWXJNaC1neURGMk45V0ctbGZoNzhXNkdOaTNOUF9EZ1ZWaG5tci0wczAyNWRTOHV4OTg0bkpNMG0yTkhFYzRkMVpramVOZzdpWm5WUXd2cmJrQzJqYTFtdEMwdS1HZTdoZUctWVQ0bllyQS1GaVgyTFh6TU9IbmRFSHlZWFFQbnZ1Rk8wcThSVHhVYWlx?oc=5",
-      "pubDate": "2026-11-30T01:23:09+00:00",
-      "source": "Hukumonline",
-      "description": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Cegah Kekerasan Seksual, Menteri PPPA Dorong Pengawasan Internal Pemda",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVB1LW8wVFFReTB6X2VTV3JvT3NBck8yMVB2VFhTQ2pyb0w1WGkwUHJFUTlsTXZpbHdrb2FlRkZQUHozdlNEcVZtNGFEcVZhWFdRRWcwZEQ0MFdNYW1CZFJlR0RXZHJkSDN1NW4waDVzcHBXZ1NBQlBjVEo0WUIyWEIyZHJHUHpLcGFNWThfTzluQTA4?oc=5",
       "pubDate": "2026-11-29T10:29:56+00:00",
@@ -584,6 +593,15 @@
       "description": "Cegah Kekerasan Seksual, Menteri PPPA Dorong Pengawasan Internal Pemda",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjZ1TENtcWVRRmpnR3g0TnBtaGZaa1JUTjR6UHY5dlg2TFh2YkRGSVVmRGpKMnBOWXJNaC1neURGMk45V0ctbGZoNzhXNkdOaTNOUF9EZ1ZWaG5tci0wczAyNWRTOHV4OTg0bkpNMG0yTkhFYzRkMVpramVOZzdpWm5WUXd2cmJrQzJqYTFtdEMwdS1HZTdoZUctWVQ0bllyQS1GaVgyTFh6TU9IbmRFSHlZWFFQbnZ1Rk8wcThSVHhVYWlx?oc=5",
+      "pubDate": "2026-11-29T08:00:00+00:00",
+      "source": "Hukumonline",
+      "description": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Menteri PPPA Dorong Satgas Pencegahan Kekerasan Seksual di Pemda",
@@ -983,7 +1001,7 @@
     },
     {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUs2d3FGRDhia3ZLVi1CYjU1ZkphSlRaTlZWRXUzaUNtOXJLTTZrbjExcGVGVUpfVEY3bm9uTGlGSlZQdFNZVGI0MFFKU25jRGhGVjRhNVFNLUE1SnlBbkRqX3pqQVVKQ01hcTUzTDVZOVcyY0hQU0loYWVnOGw3X1ZUV092c0JjSGdNQ2w5a2tHaEwyWUUyeFJaWjFaWjlhemQyYzdiT1U0enBxLUk2eThuemxhUjFkTFAxNExyZkhtall0VkhrZnhfWWhUMlFDNFZpTk9ubGZVYjB1Q3hTOTc5cHl4Mi1nNU41dzczOTk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSHNXWFFRTWhMbzljMU9jMUhiQkFraFVjUmlNNElOX05LR3p6bi0zaEVubm95TXJHYnpSbXBXbG1Oa3hWb1dacXZQek5pOVp5NTFGUHJ5X2tqZmxfXzZndVlZb3paSXNsNGtMeUdUempyN055QnhmOHdhS0tTV0pkWmV2cnJtVHNzTWVsMFN2cjhtT1ZoRWEyUnp3S3dUUXg2OWJwd0E3eU1IZXR2V2hzTU5wUWc2WUxyS2UwSXVmbW8zWkE0Q1N3ODhIU0tYa3dZWFRGMlVuRHNUbU9wS2ZHLTYxTkFqQ1JabGY2b0U5RFlzYWpZb055cUw5ak5YMGM?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
       "source": "Ombudsman Republik Indonesia",
       "description": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
@@ -1077,8 +1095,8 @@
       "pubDate": "2026-11-24T08:00:00+00:00",
       "source": "Tribrata News Polda Jambi",
       "description": "Ketimpangan Relasi Kuasa dalam Tindak Pidana Kekerasan Seksual: Tantangan Pembuktian dan Strategi Penyidikan Berperspektif Korban oleh Polri | Tribrata News Polda Jambi",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Perlindungan Perempuan Jadi Prioritas, Pemerintah Perluas Layanan dan Perkuat UU TPKS",
@@ -1369,6 +1387,15 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "Bagaimana Peran Media Meliput Kekerasan Berbasis Gender?",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEFoa2wxOVVXRm5VbVJvQ241bnBCZUZhYW1lb3hRZGlkVUtLTEpqY2Y5SklaZTc5QS1kcXFldWRQNktCeGFVN1pBYXRuZThDTmlscnFuSm9FOHhwYzBIWmZLMXVXNGVfUmpHMFRuQUhwN0MtTGlaU0twSFB1Vmp3WC1HRQ?oc=5",
+      "pubDate": "2026-11-11T08:00:00+00:00",
+      "source": "Mubadalah.id",
+      "description": "Bagaimana Peran Media Meliput Kekerasan Berbasis Gender?",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
       "title": "Kasus Kekerasan Seksual di Dunia Lari, Ketum KONI Tegaskan Lingkungan Atlet Harus Aman",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3RPVlVaZGhxdXdLbFFYYWMxejhpdVFwQ29scTBFb0x2SXI4VFRFeVFxT2ppb202LUQ2QlJoRzAzRTBET0hjeHo4b0JkTVl3akRjdEdsNllYcFYydlMzNGRRbHFlUmI2SllwdHNSWk5kTkdIeVZBYUQwXzFMZzYtams0MDJiMXZvQW5tdjNKWDhPWFl3cnFOVDBkQmk1dU1mU0dYSzdvd1czOGYyTmJsbTFFemxfOGfSAbABQVVfeXFMTVA0dmM4UFBhZ29EYWt4S3I5MURzTGJmcDRxTVllSHFzQXhjeUFuVERYY0tuOUNJTG03VVdpQXQtTjVuYUN0cUZsclFYai11ZjNsdUFsdkQ1N1YyTUVfbVNLS3RpXzAtRFN1UlJsMVJSa2xOOHhYTXczZVFkVzcxVGdtMlFGM21fM3R0c3M3SWpoYlhSLXE4N3hCSlNqYkpnMGk5dWtuUEFVN1lVZlpQZ2s?oc=5",
       "pubDate": "2026-11-11T03:45:00+00:00",
@@ -1376,15 +1403,6 @@
       "description": "Kasus Kekerasan Seksual di Dunia Lari, Ketum KONI Tegaskan Lingkungan Atlet Harus Aman",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
-    },
-    {
-      "title": "Bagaimana Peran Media Meliput Kekerasan Berbasis Gender?",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEFoa2wxOVVXRm5VbVJvQ241bnBCZUZhYW1lb3hRZGlkVUtLTEpqY2Y5SklaZTc5QS1kcXFldWRQNktCeGFVN1pBYXRuZThDTmlscnFuSm9FOHhwYzBIWmZLMXVXNGVfUmpHMFRuQUhwN0MtTGlaU0twSFB1Vmp3WC1HRQ?oc=5",
-      "pubDate": "2026-11-11T01:00:22+00:00",
-      "source": "Mubadalah.id",
-      "description": "Bagaimana Peran Media Meliput Kekerasan Berbasis Gender?",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Kampus Bukan Ruang Aman?",
@@ -3043,15 +3061,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "BBC",
-      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -3059,6 +3068,15 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "BBC",
+      "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
