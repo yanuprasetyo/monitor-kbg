@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T09:05:56.631817+00:00",
-  "total": 1046,
+  "updated_at": "2026-12-13T03:48:28.721065+00:00",
+  "total": 1048,
   "stats": {
-    "tpks": 288,
+    "tpks": 289,
     "kekerasan_seksual": 485,
     "kbg": 99,
-    "kbgo": 174
+    "kbgo": 175
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -87,6 +87,15 @@
       "pubDate": "2026-12-09T22:48:46+00:00",
       "source": "شبكة تواصل الإخبارية",
       "description": "5 Tahun UU TPKS, Kasus Kekerasan Terhadap Perempuan Masih Tinggi",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "5 Tahun UU TPKS, Kasus Kekerasan Perempuan Masih Tinggi",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakJUdFN0R3hseTlCYkpYX2Ntel92Y09aY3BkQkpFRlc3bXF3ZXZ0YU1kTTJzamphdzdIQjdZN0g4RjMwdmp0Q1VPcWpKSnR4djdpN1d0c0JaZWtEX0YxUHpBRUNyaGFfWVpBUGR6a0ZUeGV0MHhIS2lCMHhpWlc0OVE3a3AwWW1qOGdQanZuQXhlb240a3pQVW9oZzlPZ9IBlgFBVV95cUxQaVp0OFk2ZGNJTkxnYWFMZVJTSHQwaW90dUhkek5CdmM1RzJSY2YxRzB3b3RRU3FGaThrZV9wMFM0R0N1SGVhN3ZGcEN1NTJJM3k3WTdvaHB0RE5maTBBQlYycExLMm1ETVZVQTZwTTdIRHNvcnJ1LTByck9MczB0M0x6VGpheTBrcV9xQmRQZGZ6ck96eEE?oc=5",
+      "pubDate": "2026-12-09T22:47:42+00:00",
+      "source": "Liputan6.com",
+      "description": "5 Tahun UU TPKS, Kasus Kekerasan Perempuan Masih Tinggi",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -703,15 +712,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbW9Rd1dMTjdKa3dKMG0xVVExMkxVaFJHSjFKMEk0dXVXd1NSV0Yza3ZzeVVBSW9vWUNPNkhDY0xTV2tDQWZkSE8yM056dDZ4LXVYdUZ0OVRKcnZtcDhzMXI1SW9LVmM1TEpsNXJCVkdvMDd4QTVtOWRtcW9DNzkzWm5FclJ0Z09aTzFTeXh3Y2RjQ0tuZ21rMi15V2w5c3RfY0dCOHFiRzh0d2pWbnfSAbABQVVfeXFMT01wNDNzbW9GaVJfXzVrRGlfUzRlMW5PVEZCX0VoM0NqZGZvZS1lcFJFMm5SNGFma1pMYVJHekxlT0xabHd4ekQ1dUg2MGV2QVJ2TS03OG5HUmYzZWgzemxPOUJDNVVKQmFDMVVZZXNuOTluajd5RGZuRWFiRk5Eb05tX0JjQXZQYWNicWZQZy13ejdCX1hOaFQzUVJDb2lJbUM4VGI3V1oyLXktWlJRelI?oc=5",
-      "pubDate": "2026-11-27T12:54:00+00:00",
-      "source": "ANTARA News",
-      "description": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "MUI Tegaskan Pelaku Kekerasan Seksual Tak Bisa Berlindung di Balik Nama Pesantren",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzQxTmVMaHBvNkpTREJabEpyWU81U0s0TkY3N0lUT2FLbWxIOV9wbEJwUldpSzVBRzlBa2RjZEwzYmR3NV8yMFE4aFdVdWtlcG0zRmtyWmNYeTM5ZmN1Yjg2NkRoNTRKNXlpeXhVZjFTRGpkTDIyMlNxQWJPZnZwa1BGR2xocnRrZnloQ0N6SXVVenhFUHA5NWdneXZpclR5UzF0MnJoUEdUWFl3bmVJbGx6b9IBuAFBVV95cUxPN1dCZE92U0l3RFVKTDAwTW42X2FzRTV6SW93M3VYYjlKSlVVdzlVeXNHSWNQcFpTQURNVVdQSkt6TjBwZnU1dEVfNE4yS2ZNUnZVNHZLWkdnc2dzRW1NLXdua0s2ZnN5cTNOQTd1TTBmNnR5UkZ0QnhhQzhiN3R6VVlzVFNuS05tamI4RHpqS0phUjZlVXU1SzQxbmRucTdFODU0V1UydXJsVUIzMlQ5N2J1YVBGOVhj?oc=5",
       "pubDate": "2026-11-27T11:30:01+00:00",
@@ -726,6 +726,15 @@
       "pubDate": "2026-11-27T08:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbW9Rd1dMTjdKa3dKMG0xVVExMkxVaFJHSjFKMEk0dXVXd1NSV0Yza3ZzeVVBSW9vWUNPNkhDY0xTV2tDQWZkSE8yM056dDZ4LXVYdUZ0OVRKcnZtcDhzMXI1SW9LVmM1TEpsNXJCVkdvMDd4QTVtOWRtcW9DNzkzWm5FclJ0Z09aTzFTeXh3Y2RjQ0tuZ21rMi15V2w5c3RfY0dCOHFiRzh0d2pWbnfSAbABQVVfeXFMT01wNDNzbW9GaVJfXzVrRGlfUzRlMW5PVEZCX0VoM0NqZGZvZS1lcFJFMm5SNGFma1pMYVJHekxlT0xabHd4ekQ1dUg2MGV2QVJ2TS03OG5HUmYzZWgzemxPOUJDNVVKQmFDMVVZZXNuOTluajd5RGZuRWFiRk5Eb05tX0JjQXZQYWNicWZQZy13ejdCX1hOaFQzUVJDb2lJbUM4VGI3V1oyLXktWlJRelI?oc=5",
+      "pubDate": "2026-11-27T08:00:00+00:00",
+      "source": "ANTARA News",
+      "description": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -973,15 +982,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY18wdUxZNTBKNHB6UElueEdZNXVrVTdYa3VFS0kzOFFBa1Y4TFBoRkN6REttQXllaTF0cExUZzN3eGpobGo0d2MxMktvdEZvV0QzQW5Rd0hhNmw5Q1M5eGE1VHp2aWpuR25YSEMwejJQNjJ4c2N4ZEVRcktBUUhhREVadjBTM3V1d1FXNWQ2M1p3cEJJX0xzQUUzMjFJSlhGVWlTSktYSG1XNFpyVGktREJxMjFFM2ZjSnZoQXdaanpDM3FhdTFLSg?oc=5",
-      "pubDate": "2026-11-25T09:59:01+00:00",
-      "source": "ANTARA News Jateng",
-      "description": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Ombudsman Sebut Indonesia Darurat Kekerasan Seksual Pesantren",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWZzc0JoS0JIaWhTQy1fT2FFVHZHdDc4Q0p6UU1LbTNNWFBUZjV2UlI4ZXMxdDNNN09WSDB6U0JfNHVaSHJCVmY3eFVYOGFrRm1CdXAtYkF6bGMwSG4yYTdXczI4cHNBTjNweDV3RWlUWUpRRFlmSnJHVko4WHJ1cmFHdGVubXBNbnVR?oc=5",
       "pubDate": "2026-11-25T09:24:00+00:00",
@@ -1007,6 +1007,15 @@
       "description": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY18wdUxZNTBKNHB6UElueEdZNXVrVTdYa3VFS0kzOFFBa1Y4TFBoRkN6REttQXllaTF0cExUZzN3eGpobGo0d2MxMktvdEZvV0QzQW5Rd0hhNmw5Q1M5eGE1VHp2aWpuR25YSEMwejJQNjJ4c2N4ZEVRcktBUUhhREVadjBTM3V1d1FXNWQ2M1p3cEJJX0xzQUUzMjFJSlhGVWlTSktYSG1XNFpyVGktREJxMjFFM2ZjSnZoQXdaanpDM3FhdTFLSg?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "ANTARA News Jateng",
+      "description": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Ombudsman NTT Soroti Pemenuhan Hak Korban TPKS, Jangan Sampai Korban Dipingpong Antarinstansi",
@@ -2872,6 +2881,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "10 Mahasiswa UGM Dinonaktifkan Buntut dugaan Kasus Kekerasan Berbasis Gender",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmlHTmpmbEdZc3JVb0g0VVZfbzZBZy16QS1fTGFOdFNIeFB5ajNIcG1XM1JxbzlaTzFKZVFzT2t4OGd6WjF5X1BkWnpQOVZyeDVodzVBYktyejJVeEtoRndMTkVvRlNVRzNtSUtfSjlEZTB4VmJibkZYaWhSNDk1NThNREZxZFFmblVJbHJHRGdsa0U1ank0NHFiaXJoLXBNSUk00gGrAUFVX3lxTE02TXRVQW5Xd2RwVUpBZGN6Qy1INzVybUNwby1wRl9Lak1JTmt3VEVCMVV6bjhXcGF6a21nOEJvbnI0OVJFUFd0ZzljWm1rN2NjU1V0enRmNHcyV24zTktGTHJuLVRCU25DLVZfS3VEWkFsdUcwWmxvanYyd241ckFMWFpBX1drWS1xT0EwVjR6OG5LTDliR3BnTnJaaExUUmp3bGk5eXRYX3pVVQ?oc=5",
+      "pubDate": "2026-09-30T07:00:00+00:00",
+      "source": "Inilah Jogja",
+      "description": "10 Mahasiswa UGM Dinonaktifkan Buntut dugaan Kasus Kekerasan Berbasis Gender",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
       "title": "Dugaan Percakapan Bermuatan Cabul di Grup Chat Libatkan Sejumlah Mahasiswa UGM - kumparan.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTRXSHRIaklId25VVUlPeTJOMjVHVGlYNWhPclNrbXBsUFY2MF9VRWZ0dVljODMtdEZNaUhod01XOEdGUFBNZE1XM2hTNHJxMDdUMmhobjZpZTM1S0dPUW1Gd0tlZGZLTUdGMjRpM2Qtdk5FbmdXR1otU2xUTy0xckpwazZUdlJ6LUZGRUlERTYtTDJDbW1lU1FSYkRvaGhVaFB3MDdKcnh3MHo0YzZ5Vy1PZmx0SEs0QlRCMlp3N3VuUdIBygFBVV95cUxONXNQdkkwRzcwR3c2ZUU5TlZ6ZFdtTU9HVDNfTjk2cmVuTWtUVmtZeXZ3X3FHdmo1MFdBYUVnRFlNSVBKTVNEbUV2S0llNzRPRVNHY08zTC1xSXVKcGxlcVpFX1o0ZUQzMjczR3RLX3hTUXp2eEpwS1FwSWVwZC1Bb2Q2a3RxNlJ5YkJ5WWJBdER0TjMydDUwc21tb2U5azJlbVZ2YURxeTlVbm9ZRUdHSF81aU9wY1pwcDZEUzQ0N0xBelhZMXd3QWxB?oc=5",
       "pubDate": "2026-09-30T07:00:00+00:00",
@@ -3061,15 +3079,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "Universitas Gadjah Mada",
-      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -3077,6 +3086,15 @@
       "description": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFLOWxoNUdzR1lIZ1o4eFYzTEVBN2stR1ByUW13M0ttUXJsUDRGaUtibTFJMGlPLTJnWWZQaEhoZlZhSG12cnBnaFU0LWh0XzhkNUJqaFBPZ0paTFlZSk5EdDN3eDVqSEVWWU1FVVVlbXhnUUxnRUtqUm5lWG0xVEtQY0NZSzU5ZmRxbVpnRGJMYzlDNklUaTYzaDA?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "Universitas Gadjah Mada",
+      "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
