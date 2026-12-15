@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T12:06:38.006665+00:00",
+  "updated_at": "2026-12-15T13:39:01.615448+00:00",
   "total": 1054,
   "stats": {
-    "tpks": 290,
-    "kekerasan_seksual": 487,
+    "tpks": 289,
+    "kekerasan_seksual": 488,
     "kbg": 99,
     "kbgo": 178
   },
@@ -56,7 +56,7 @@
     },
     {
       "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlBWSlV4UnZqRGhBa0l2UjJDM1BGT3MySllBZ3htT3VhaGhVcm93Q1NnZGsxdlpiNVQ3LTV4WXVwck1JQ1RBRHZveGZHNDlRbVctaGRRMFJPZW9qSGI4bmZjX1BtSGZkbHQxTjRmVGdTTTQ4Zk92RjhqZk9MNmpvRGJ5Y1R3LS0zRU9WRWxpcy04UDJ6T0FTTGdXSE00VGdjcEJHM9IBqgFBVV95cUxNOU4ydXBnNGQwVGZhbTltX2ZLc1l3YXNtSm43dm5HVEZfZFNkUV9nNDFUMURETkNYOHpxWEVGUm5FekV0OHZFZVkzS0FGcE1Tbmplamgwc2FjcXB6YjhrRk1YX1NrTjUyMGU4NlExOTlSVjZteFRuOFNWUVlHZmtUMDFKdHN0Y3ROeWYxalF1dGJCSFFMdHNjMC1SNzRmZFFhbGZDZlV3eFdaZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWdzbWxsUS12M2VSTGxPR2JBNDZGVUVzcnhDcTVGQXYzZkdodnQxbXBidWZEYjcwT2pONGtYZlVSSE51b1U2bzM3X0ZqUF9Ncm9pUkU3d05qZUliX3pndVhkb3BYSnJHVkR6YXJkQ1RoMldGQ1VySHFOTi1BdGhrWkhMcVk1RkxKWGhwR01YZUQ0SmJUR0tobThrWld6M2FZNWN5c3NPeUY5OWhHUmNuMzFuZVltRHdlWE10VGxVOV81TFHSAaoBQVVfeXFMTTlOMnVwZzRkMFRmYW05bV9mS3NZd2FzbUpuN3ZuR1RGX2RTZFFfZzQxVDFERE5DWDh6cVhFRlJuRXpFdDh2RWVZM0tBRnBNU25qZWpoMHNhY3FwemI4a0ZNWF9Ta041MjBlODZRMTk5UlY2bXhUbjhTVlFZR2ZrVDAxSnRzdGN0TnlmMWpRdXRiQkhRTHRzYzAtUjc0ZmRRYWxmQ2ZVd3hXWmc?oc=5",
       "pubDate": "2026-12-14T00:13:56+00:00",
       "source": "ANTARA News",
       "description": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan",
@@ -3277,20 +3277,20 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTRObFdKckRRVTJDYnFQRmZCWXJmWXEza190aGYzTEV5UVhtOTRpSUZPUnZHZFc3ZUpmVzIwR0EyUjJpQUVVTlhFQWVKU3hqaXoxaDh0UTJzdC03R000UjNHc244SXMxSnVJd0VYU01WT0h5TXlMaHMwV01zYkFEM1VldEtPMGpuM3hJTVp3QlBCYnMwczJYWDZfMXZjUHpHMFdsaWNmdkVMR1dQTnhOdE5GMF8zYk1Xa3VqTw?oc=5",
-      "pubDate": "2026-09-28T07:00:00+00:00",
-      "source": "jatengpos.co.id",
-      "description": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Jurnalis Didorong Utamakan Perspektif Korban dalam Pemberitaan KBG",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGJNT1JjVGE0bTJhUU9SaXJTdGxQbGNtZEhrQy03UHRzUWJlb3VqMVU4WXllVUhDVUI2ZHhxblNDOUN4bmgwNllLZXlCSVVOVWp1c19nNmV2VWNCRDhJME1yaks2Tm9MUW80MDljRzdWQjFPOGw3MVZuNENseFZoQ3QteUxlMlVvOVgtYVN2TWpqb0lCM0RBeTZ3Skl6UzQ0bnh3NWJtRlRWRU5EVUE?oc=5",
       "pubDate": "2026-09-28T07:00:00+00:00",
       "source": "jatengpos.co.id",
       "description": "Jurnalis Didorong Utamakan Perspektif Korban dalam Pemberitaan KBG",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTRObFdKckRRVTJDYnFQRmZCWXJmWXEza190aGYzTEV5UVhtOTRpSUZPUnZHZFc3ZUpmVzIwR0EyUjJpQUVVTlhFQWVKU3hqaXoxaDh0UTJzdC03R000UjNHc244SXMxSnVJd0VYU01WT0h5TXlMaHMwV01zYkFEM1VldEtPMGpuM3hJTVp3QlBCYnMwczJYWDZfMXZjUHpHMFdsaWNmdkVMR1dQTnhOdE5GMF8zYk1Xa3VqTw?oc=5",
+      "pubDate": "2026-09-28T07:00:00+00:00",
+      "source": "jatengpos.co.id",
+      "description": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
@@ -3430,20 +3430,20 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
-      "title": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEFoNHBMdkE1T1V4X2RBQllISHZFWUNnRGxWNWgyZFpWWW4zRjhqelpSQ3VJSWRhVnJGajRSUnV4UGpCbFVyVXMzSmFJT0lBaXdudG92SEh1THM5enlqeTJhM3JnNWhRUUVNMFpZQVBwUklKZ1JFSGR1RWdWekVWZWpzMTBZMUtabkhzcVhGZDJ0ODZ0V1VVd3F3?oc=5",
-      "pubDate": "2026-09-26T07:00:00+00:00",
-      "source": "rasikafm.com",
-      "description": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVdYdjFSWkUxOWRYRzMybjlQWWdPOHVaaGplVjQ5LU4wWG9ULTc3UTJDU2FkRS1zQ1ZfQkFUU1dwMG5lUjNxS0lFbXctRnZqM3ZSTGIwbDNucHhQcWRBVkJOYUdubFhyRGdvWTlzT0EyTklSTEF4S1FiTkRSS2FQR0x5dDhrZWlQcmpfN0szWWg5bEpwS2xaZWtWVVlaTUlNdko0NGg5OEdRbmxJcmdMeFByRldxU0w3Z2VxUkE1OXBIVXlGajgwb3l0SjhaMW8xOGdMX2t30gHbAUFVX3lxTE5XTFBxNVNsQVY4N1RwVUNxbGd6VnZaX08zV0JjRXl5YVBWNi03RkV2UWxpRVhpVVZNSkJ4RDBydGlHMTJUTXhMWXM1V3Q0bGxqMHdYMkhJUkVIT3p0dmczZlB2RGt5M3hQUnQxd19UcmE1NUl4eEdUR3U1WjVUa1Z5N1VqWDhqa0w3a0g1THJrVDI5aWhSeERVS0ZrcUpaa1lVZUpGWEFGSkR0Wkd0bW5FQUIwdEVoU3lJWXlZc01rRjI4UFR4ZGVhcE9YVHNpd0lQWmV2MjhTYUZYQQ?oc=5",
       "pubDate": "2026-09-26T07:00:00+00:00",
       "source": "Suara Merdeka",
       "description": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEFoNHBMdkE1T1V4X2RBQllISHZFWUNnRGxWNWgyZFpWWW4zRjhqelpSQ3VJSWRhVnJGajRSUnV4UGpCbFVyVXMzSmFJT0lBaXdudG92SEh1THM5enlqeTJhM3JnNWhRUUVNMFpZQVBwUklKZ1JFSGR1RWdWekVWZWpzMTBZMUtabkhzcVhGZDJ0ODZ0V1VVd3F3?oc=5",
+      "pubDate": "2026-09-26T07:00:00+00:00",
+      "source": "rasikafm.com",
+      "description": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
@@ -3565,15 +3565,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Stop Reviktimisasi Korban Kekerasan Seksual oleh Aparat Penegak Hukum: Propam Polresta Kendari Harus Tindak Personelnya",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODBFalJpeHFKcFB4N1JKZTE4R19jd0ZUc2xCb0M5aGhuUUZWU3k5N0h4WnVZMl9kNW5ETjMwcUZlQXR5OVJyTmJyOFJ1RGgxNjczZzZtVXRZWkl3dU5BNkNqNTRMM0ZvU0k0WTk0WU1zZXUya0tSaVpzTFJNVVdXc2ZJWjFsQm5Zc1NOQ2JIMjBWVWVVWU1HUS12Z0gzdE14Tno0WHJ6RG1yN21WVS1tOUxR?oc=5",
-      "pubDate": "2026-09-24T07:00:00+00:00",
-      "source": "Institute For Criminal Justice Reform",
-      "description": "Stop Reviktimisasi Korban Kekerasan Seksual oleh Aparat Penegak Hukum: Propam Polresta Kendari Harus Tindak Personelnya",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "Pimpinan pesantren diduga lakukan kekerasan seksual, ratusan santri Ponpes Abul Barokat Wannafahat NTB dijemput orang tuanya – 'Kami khawatir karena anak saya perempuan'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Gdnl5TmVEWFdGWkpBZS1LYk1KSXFiOWZkNXZmUm9sUWRJTHpORncxNWxLVmVDSDRBbGpaYldNeGx1UERONWtBOVlZcC1SOWJucHNSUEdkZlVrRGsxYlJHQ3Rn0gFnQVVfeXFMUFlVa2MtcHFyZkFSSzA5SFFENEtaekxMZFZnZXdPQ1JwY25QYW85bnJBYlNsbktmLTE1RzNlSmNzV0UtNWNZVWZhbTc5ZEM3U00wUmNFOG83dVNCTDlkeW9VU1MzdGRVVQ?oc=5",
       "pubDate": "2026-09-24T07:00:00+00:00",
@@ -3581,6 +3572,15 @@
       "description": "Pimpinan pesantren diduga lakukan kekerasan seksual, ratusan santri Ponpes Abul Barokat Wannafahat NTB dijemput orang tuanya – 'Kami khawatir karena anak saya perempuan'",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Stop Reviktimisasi Korban Kekerasan Seksual oleh Aparat Penegak Hukum: Propam Polresta Kendari Harus Tindak Personelnya",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODBFalJpeHFKcFB4N1JKZTE4R19jd0ZUc2xCb0M5aGhuUUZWU3k5N0h4WnVZMl9kNW5ETjMwcUZlQXR5OVJyTmJyOFJ1RGgxNjczZzZtVXRZWkl3dU5BNkNqNTRMM0ZvU0k0WTk0WU1zZXUya0tSaVpzTFJNVVdXc2ZJWjFsQm5Zc1NOQ2JIMjBWVWVVWU1HUS12Z0gzdE14Tno0WHJ6RG1yN21WVS1tOUxR?oc=5",
+      "pubDate": "2026-09-24T07:00:00+00:00",
+      "source": "Institute For Criminal Justice Reform",
+      "description": "Stop Reviktimisasi Korban Kekerasan Seksual oleh Aparat Penegak Hukum: Propam Polresta Kendari Harus Tindak Personelnya",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Rieke: Kawal Korban Kekerasan Seksual DPR Bukan Intervensi Proses Hukum",
@@ -3826,15 +3826,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
-      "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "ANTARA News",
-      "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkotaGlDVlRKVEVmcUw4NTVJaHdGakFGcFZHcjZ0ektNTHN0eDBJb3pJSHVzUFhsMjIwMmZMRXFPWGtkV3Juay1DR293MVpJaTZZa2ZyQlhNcGVLSXV4eWcwWEpqVHpHTlZPSzNKQnpBN3NiYVRrRTF4djNEdmZqd0xlVVB0YkwxeUZ0YW1teEFaa1RxUkZ3TG5nR2pOX3BrNVZIUGgweURSLTRORGc?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
@@ -3842,6 +3833,15 @@
       "description": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
+      "pubDate": "2026-09-21T07:00:00+00:00",
+      "source": "ANTARA News",
+      "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Anak kiai Jombang yang dihukum penjara, diam-diam bebas lebih awal, temuan BBC",
@@ -8502,8 +8502,8 @@
       "pubDate": "2026-04-17T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Modul Akademi Penghapusan Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Tak Cukup Satgas, Kampus Perlu Penguatan Kurikulum Anti Kekerasan Seksual",
