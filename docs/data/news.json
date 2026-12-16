@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T08:19:37.087907+00:00",
-  "total": 1060,
+  "updated_at": "2026-12-16T20:42:52.744111+00:00",
+  "total": 1069,
   "stats": {
-    "tpks": 289,
-    "kekerasan_seksual": 494,
+    "tpks": 292,
+    "kekerasan_seksual": 499,
     "kbg": 99,
-    "kbgo": 178
+    "kbgo": 179
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -27,6 +27,69 @@
     }
   ],
   "articles": [
+    {
+      "title": "Darurat Kekerasan Seksual di Indonesia: Sudahkah Hukum Benar-Benar Berpihak",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkhrZU13SllXSWlEbHFta1poVTNxQm95N3FmeGpnY0IyM205dzNqem9kenhJLTF1Vlh2QlA3dE1FQXh0bWw4NEZTOGEzYVo2RmxYNVVUYkRJbHNBQ1VyMWtqVEI5Y2MwXy1kNy1jZVh5WVNXSnEwdS05NW5MY1otcFQ5RnNuVkpSM09yZllTWV8xUk9yQlZUaUFESU9qODdsXzNQRTNKNGRPcXR0SDYybUtyV3dfalByR1RZaG5BcnhNWS1UbHRTWnktRU5BTDg2STNEd2JiZF9mVGxUVnFaRnV6Wng?oc=5",
+      "pubDate": "2026-12-16T16:27:12+00:00",
+      "source": "Kompasiana.com",
+      "description": "Darurat Kekerasan Seksual di Indonesia: Sudahkah Hukum Benar-Benar Berpihak",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Isu Buruh Perempuan: Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDdSM2RpTDgyU1NhUmxGdGNLZ3RuN0tMM2d0bUFSMFQyS3BJWlJXdi13SW8wR2lhYVRZNkpsLXl3V05iWUlMamxuR2lKZUVtM2FoOUVlbEE2SmVHRmxDT19XLXRzcGwxV0pReEJ6RVVpQnVYT2xnVWZockRreS1WZjBYd1lsbGIxdEVidGxER1d6NDc0VHpFeXFsdUVYVnA4TTF4WWxqeERRZw?oc=5",
+      "pubDate": "2026-12-16T15:30:32+00:00",
+      "source": "Kompasiana.com",
+      "description": "Isu Buruh Perempuan: Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Membentengi Remaja dari Jerat Kekerasan Seksual Daring Sejak Bangku Sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmp1WVdRVUhDTDRBaDVGeHlJaTNDQk03ckZFTnp3MDEtMjkxMzBNcHd0Vk55WWc4ZDNIZzVBZUk4Q01fTWdHZG14dW54YXpDaENtaWpGUGVFdGF4Y0dwV2pmRjdPbjlrRHJycjFzSll4NTYwVmNyYzFycC1neHpheW11TWFqN0pWWlE?oc=5",
+      "pubDate": "2026-12-16T14:04:16+00:00",
+      "source": "JurnalPost",
+      "description": "Membentengi Remaja dari Jerat Kekerasan Seksual Daring Sejak Bangku Sekolah",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Pelecehan Verbal Terhadap PerempuanDalam Perspektif Hak Aasasi Manusia Halaman 1",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWp3Vy1pRlhtRUVYUGE5dE1XeTRKQnN6STJ4NERGWkpyZ3FWQXFFOTZvRmhlZGRIZ29NM3d4cVBRcW9QbHBhV3NEZmRFWVNsRGt2ZmN5MjR3WW5oT1JMTzFjdE1NRGZKUVNmRlUtYVp0LVNITEozNDFpWW83VVRFTkhtS0hycUd4Y3V2cDRzaTZwZHZQbTVadXZwRkpucDNkdVd5aTZ1Q1dkWlE4QzZoSk0zbGRrbHpQWnYwWTR1Ukx0WV9DMTFaWGZTRV8yNlhNbGVZ?oc=5",
+      "pubDate": "2026-12-16T10:21:44+00:00",
+      "source": "Kompasiana.com",
+      "description": "Pelecehan Verbal Terhadap PerempuanDalam Perspektif Hak Aasasi Manusia Halaman 1",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "KP2MI Pulangkan 2 Anak PMI Korban Kekerasan Seksual di Malaysia, Pastikan Rehabilitasi hingga Reintegrasi",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYkhWZjhjLUk4RkRNVHE1aE8zcGJ6NU00V1NWNWdjZlp0OUo0NFVyRUZ2T1B4d0R2eEpLd1pTQlNvSXpGbW92UXNKLWZWWTVzSnNNQ0E0aTU2cGxOeVAwWUhvTWtMekRWOUxCR2lad0h4TmI2VFVCRzd1Q3dBcUVvSFFZY0lWWEdWMjdKaWNpX1RLVW5FWUhOb3A3UzFRSVRtY0JYZVFheElILWJZc29IbzZFazVPYkpTekNXYzR6a3VfQmswNGI4NVNIUmx3MUFw?oc=5",
+      "pubDate": "2026-12-16T09:16:09+00:00",
+      "source": "mantranews",
+      "description": "KP2MI Pulangkan 2 Anak PMI Korban Kekerasan Seksual di Malaysia, Pastikan Rehabilitasi hingga Reintegrasi",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Menteri Mukhtarudin Kawal Pemulangan 2 Anak PMI Korban Kekerasan di Malaysia, Jamin Perlindungan Negara",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOEVmOVh2UnZ3cU52ejNaTE1uS0U4bVhuXzlrT1ZoSmwwTlNTRi1TcWdTTjFTUXNzZXlBeTVoZE5IRDB6cUpZcWFETWptX1J3VmtlUDJQdTRsd1czOXM0S3g4RTZsVVZlSjFzN2JaVlNra2VDY2FaM1dndl9zdE1zTmxRTmRfSkFyTW1EMDlKbFVxcjEtWlJCdmRNcGFDa2F0N0ltNlk5TkllVVR0NXljQllMd18tdGJYb1pwTVVZRUJudUl4QzdtRURmVUdwUQ?oc=5",
+      "pubDate": "2026-12-16T09:12:19+00:00",
+      "source": "Harian Muria",
+      "description": "Menteri Mukhtarudin Kawal Pemulangan 2 Anak PMI Korban Kekerasan di Malaysia, Jamin Perlindungan Negara",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Pulangkan 2 Anak PMI Korban Kekerasan Seksual di Malaysia, Menteri Mukhtarudin Jamin Pendampingan Berkelanjutan",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcTMtQXlhcW9IQWc4Qm5CTXR5dGsxQkdkVXk0LTh0ckJ1YVFPZTUxR3QyOE1mYzJnMGNwbTVjaFBHUjBWWGxqSUlCU1Z0NTBmWHpsYjJsX1RMdkRkZkhlQTBJaVl5dDBMWlRoTmhTRnNhTE0zRFlCTTBVeVB2T1pUbzl0ako4UDBTNkpPNkhQY1RmX0kxM0R3Vm92VW5XNFFzbGtZVXJETDRBRUhIVi1XQVo4Z0ZXblNaLTRqX1ZZbVRsaldHZ3ZEQkZRM1c2dw?oc=5",
+      "pubDate": "2026-12-16T08:54:47+00:00",
+      "source": "Lingkar TV",
+      "description": "Pulangkan 2 Anak PMI Korban Kekerasan Seksual di Malaysia, Menteri Mukhtarudin Jamin Pendampingan Berkelanjutan",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Kasus Kekerasan Seksual, Mantan Pelatih Timnas Panjat Tebing Hendra Basir Divonis 12 Tahun Penjara",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFZmT0l1cVRtcDBXVndBVjNFemRNWXY0cVo5NDJFS1RpMmdSMG9nRnVZRXdWVWZzb2NVeHltZ0NCOXFLbWx4bjgwclhnOXpvVUZqcHdKZ3I5VzFsc2ktNFU4bUcta3hBdDhvMjV5Yzc2OTJ2c3RJdm45MmR5NzJwQklLRUlPdGs5eW8zU2dCbmg1NmE4aFpHY1kxeHVpZXRIbjQwYlNtbE45dVBaVDU1NUZwbmdWZTRMQmZGTkZNSGtlVGVYREYwM0c2a1pSbGpHOUE4NA?oc=5",
@@ -107,6 +170,15 @@
       "description": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Pemberi Kerja Wajib Terapkan Kebijakan Tanpa Toleransi Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzFGZHlkZHczY0QxZkN1MUNYNmZjMVlLV043QW5IU0M3cVozaE1qcmFHZXpmSmlUeDF2eUNDazYySFZQbFprdTAxQ2xnQk95a3lieVF1WWJzUi0zaUxXRXlkbXd3MHRsaFV0ZzRaWVB2WVFLdjM5YVNsMHpYcXNSLXhtR0RKSnhJN3o1RGZJZFp6dG41Z3g5QWl6R3IyUUg0U1hoVzBlMnhzUVk1S0M1QUZCS3JsQQ?oc=5",
+      "pubDate": "2026-12-13T07:46:00+00:00",
+      "source": "RiauEditor.com",
+      "description": "Pemberi Kerja Wajib Terapkan Kebijakan Tanpa Toleransi Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Pelaku Kekerasan Anak di Mojokerto Didominasi Orang Terdekat",
@@ -213,8 +285,8 @@
       "pubDate": "2026-12-09T06:16:24+00:00",
       "source": "Kompas.id",
       "description": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
@@ -543,7 +615,7 @@
     {
       "title": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFExdTVLVUZDRjctUk1SS3MyS1kwU1JHVkI2c3Y3THAwWHVOTmZQcG83MExWUi1rOVVnSENsUEpBdDFwd0k0NlNxaEExSXpXclNJYS1GNkZxMXdJQkZKMnplaGgwMllEU0pmZEF3M2NGX2RUcXR1Vi01d0hQR2hJQzRVY0F3UkpoQnB6VU1MRWo4MnlSaElPUHZDZVgyOTJhVmI5aHItWFEwR2pJcE5rNGQzV0VQcVl3UUdRbGVULU83c3N0bnZXSzE1YjBUOEJiYzJpaU9pLVE2c2NQYXBKZnFR?oc=5",
-      "pubDate": "2026-12-02T13:40:00+00:00",
+      "pubDate": "2026-12-03T05:02:24+00:00",
       "source": "Media Hub | POLRI",
       "description": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
       "keyword_id": "tpks",
@@ -570,7 +642,7 @@
     {
       "title": "Menyikapi Penafsiran Pasal 6 Huruf C UU TPKS dalam Kasus Dugaan Kekerasan Seksual oleh Bupati Kupang",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWkNCeDRmWGlPbERGVVAwMmZMUV91dWRTYjhTXzRLelBzTGx3OGdoVVZfblJlcmNkdEVlTnVuZzd2TE5wczJ2bDJ3TzNyMEVPWUJaU2t1dmlRUmNjTGJRa3lLTGMwT0Q1UzNibWhLdlJYQUVCangtWm9EU0JVV1JpenE2TlZSczc4RDlSLU1YN3JaT1BIc2xIR1hCS0J2eWs2UzF1UE1EeVRBZmpvb3k1N2hkXzNjMldTbGM1YUJn?oc=5",
-      "pubDate": "2026-12-02T02:54:00+00:00",
+      "pubDate": "2026-12-02T08:00:00+00:00",
       "source": "Expo NTT",
       "description": "Menyikapi Penafsiran Pasal 6 Huruf C UU TPKS dalam Kasus Dugaan Kekerasan Seksual oleh Bupati Kupang",
       "keyword_id": "tpks",
@@ -793,11 +865,11 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzNUSGxINW9FTkswaDJiVy1EVjlPWXFjZ3diZkFQSzBLY0tTQUNtVGFCRFVnbWJiNjZia0lZNERCZzZJdFd4cGpEZTVRWlpaQ3BUU1pJb3NUeFdxWjlEeXg4RDFsODI0cjlFbGdYRGhFRmJiQVBtUlNHV282ZzFMWFJTT2J1WE1lU1VZ?oc=5",
-      "pubDate": "2026-11-27T13:54:55+00:00",
-      "source": "Magdalene.co",
-      "description": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
+      "title": "Empat Tahun UU TPKS, Implementasi Masih Perlu Diperkuat",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRktyTGZHWWJlcHFtaXU4VmdsbDhWY2R0MnhZakFKbE5TTlNsdEdBaU1NZS1GYzZ3N0lFSTEtb0tFR2xWU0RGVXFIZTJCNWE0enRwTEE4d255SHFBUDVqQ2NfVlowR0JiWUxmaERYZDVxWWs3ZThsVXdlekNaLVg5RWpLSTZZZzJGM1VPQmtOa2tCMVZaUmoxYS1rdjAycHNMSHc?oc=5",
+      "pubDate": "2026-11-28T02:45:00+00:00",
+      "source": "republika.co.id",
+      "description": "Empat Tahun UU TPKS, Implementasi Masih Perlu Diperkuat",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -809,6 +881,15 @@
       "description": "MUI Tegaskan Pelaku Kekerasan Seksual Tak Bisa Berlindung di Balik Nama Pesantren",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzNUSGxINW9FTkswaDJiVy1EVjlPWXFjZ3diZkFQSzBLY0tTQUNtVGFCRFVnbWJiNjZia0lZNERCZzZJdFd4cGpEZTVRWlpaQ3BUU1pJb3NUeFdxWjlEeXg4RDFsODI0cjlFbGdYRGhFRmJiQVBtUlNHV282ZzFMWFJTT2J1WE1lU1VZ?oc=5",
+      "pubDate": "2026-11-27T08:00:00+00:00",
+      "source": "Magdalene.co",
+      "description": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
@@ -1203,8 +1284,8 @@
       "pubDate": "2026-11-24T08:00:00+00:00",
       "source": "Tribrata News Polda Jambi",
       "description": "Ketimpangan Relasi Kuasa dalam Tindak Pidana Kekerasan Seksual: Tantangan Pembuktian dan Strategi Penyidikan Berperspektif Korban oleh Polri | Tribrata News Polda Jambi",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Perlindungan Perempuan Jadi Prioritas, Pemerintah Perluas Layanan dan Perkuat UU TPKS",
