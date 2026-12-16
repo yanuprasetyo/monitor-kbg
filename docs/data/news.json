@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T13:39:01.615448+00:00",
-  "total": 1054,
+  "updated_at": "2026-12-16T08:19:37.087907+00:00",
+  "total": 1060,
   "stats": {
     "tpks": 289,
-    "kekerasan_seksual": 488,
+    "kekerasan_seksual": 494,
     "kbg": 99,
     "kbgo": 178
   },
@@ -28,11 +28,56 @@
   ],
   "articles": [
     {
-      "title": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "title": "Kasus Kekerasan Seksual, Mantan Pelatih Timnas Panjat Tebing Hendra Basir Divonis 12 Tahun Penjara",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFZmT0l1cVRtcDBXVndBVjNFemRNWXY0cVo5NDJFS1RpMmdSMG9nRnVZRXdWVWZzb2NVeHltZ0NCOXFLbWx4bjgwclhnOXpvVUZqcHdKZ3I5VzFsc2ktNFU4bUcta3hBdDhvMjV5Yzc2OTJ2c3RJdm45MmR5NzJwQklLRUlPdGs5eW8zU2dCbmg1NmE4aFpHY1kxeHVpZXRIbjQwYlNtbE45dVBaVDU1NUZwbmdWZTRMQmZGTkZNSGtlVGVYREYwM0c2a1pSbGpHOUE4NA?oc=5",
+      "pubDate": "2026-12-16T06:02:00+00:00",
+      "source": "REQnews.com",
+      "description": "Kasus Kekerasan Seksual, Mantan Pelatih Timnas Panjat Tebing Hendra Basir Divonis 12 Tahun Penjara",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Erick Thohir Sebut Mantan Pelatih Panjat Tebing Divonis 12 Tahun Penjara dalam Kasus Pelecehan Atlet",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN0hfcmtoZ0ZMckRxMmNlREI3c3ZDbVNyVENKVzluc2dUVS1lUjZaSUxfdDQ1OXBKSUZNZ3RfNmlOTEFpWmZ5bDFpanJKOGg4V1pXQXNjNE5UTnUtZ3d1cU5lRU5yZmYybWJBRlg3Q3otdU5LRWhQWHlVU0N3TUNzYTRXSHc2WnI0SmhXb1lSRERjZEM4OUFUUFJnY0FRLUx1aUo4OHplaGdYTnJTU29JbzItMTNBbkVJWkQtR19IYWc1WlJJOUlERExMek4wMFJTdUlLNXBKUkJNQ1Q0cW5oMmZablhkZGYtYmfSAe8BQVVfeXFMTnoyR05JMmRYZWNOMHZ4eDlkLV9sdV9Sbi1XYUFrSGdoU3h0alpXMm5BcVlRbGVnSUNhNHlDQmZOV0xFTkpEamczcnFGWjhpQ0pNMVlFUVdQOVdkbDA5UmpTczZFN09NSkM0NkwxNmhZUkxVWmxSTEVXazctRmJoRjRtNUxpUHFhUTJQa3dxY0tMV0FSWmp3X0xLbWwyT3VBWEc4eTJwS1lpN1pmZDZCNVV5QzZyOGl4dUVpU29RTDhrazl3VlVqWDRoYV9EaTA3eERVVUFXb1hkcmRPZTI2ODE4clBhTFFrbl9XU1JWV0E?oc=5",
+      "pubDate": "2026-12-15T17:53:37+00:00",
+      "source": "Pontianak Post",
+      "description": "Erick Thohir Sebut Mantan Pelatih Panjat Tebing Divonis 12 Tahun Penjara dalam Kasus Pelecehan Atlet",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Pelatih Panjat Tebing Timnas Divonis 12 Tahun Penjara Kasus Pelecehan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQktHVmk2TUVTdTl5QjNkbFpuTm4ydnVobVpaOVA3ZG1Dd2JEWndrZEdKdUpTbG9iYzVBWnFlWHNmdk42U09MT1AwbWhSYkdzZFpJNHJGQmZ1UnREdHBFWmppZ0xMTzdtT3FibFdSQUdYNFI5cHZDR1E0VzJaTm5YcDFVN2J6TnF2YWtGYXI0VHNiR3BpX3Vqa1dFS3htUlk1dEdzbVA0NnZySmxDUDd4dG9ZczU3VkN1M2c?oc=5",
+      "pubDate": "2026-12-15T15:00:00+00:00",
+      "source": "borneonews",
+      "description": "Pelatih Panjat Tebing Timnas Divonis 12 Tahun Penjara Kasus Pelecehan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Kasus Pelecehan Seksual Atlet, Eks Pelatih Timnas Panjat Tebing Hendra Basir Dipenjara 12 Tahun - GenPI.co",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenZVLWtIYVlsenRBc3VNd2FDbFJWazBKLVRlQ2lUUnpVeThUSDhyZVJoNTg0d2N5TmlGbTg5c09rdS10Q3FGQVBrVldhQ0dYU3d2NV9BZ196ZTZ1dTM4VDhZOXlOLW5NaVJnWTJmdXlDc0pUTE8yaGloS2FRU2lSQzJFeE9OenVBY19xdi1TQ2NPZ0xyZ2dXcmFUeUozcGNDTjNJbk85aGNjbHVsUFMtMWZhNE5rV3g1Q2lZeVdIb3JmRktvM0lKcNIBzgFBVV95cUxOay1Icmd5eXBUTS1pcHphS2hIT2d2YV9YV1RSUm5mcGlJNFVVYVVwc1NKeDJXRUtoOVF4UHBUUGc2ZUhzaFR5b09KaXpjaE1Qdmx0RVM2MnVRck4tbGJDeDZGemJ0M2M5dy1DSElPaWtXVVRySHdzcU9nd2lqbUd4VFg5ZlZ6UFhmRTJCOTJ2ak13eEM1dlI3cm5nZFVUVjFTc3Z2UEptQ3NUQ3ZFU1JsbDZpWmQ3SElEd1M3a0l6WjVfNzV1eHBPUGVmem9Zdw?oc=5",
+      "pubDate": "2026-12-15T11:59:00+00:00",
+      "source": "GenPI.co",
+      "description": "Kasus Pelecehan Seksual Atlet, Eks Pelatih Timnas Panjat Tebing Hendra Basir Dipenjara 12 Tahun - GenPI.co",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "UMJ Tegaskan Peran Konseling sebagai Kunci Pemulihan Korban Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNjhhQlJ1YTdWc2t3b3Q5YW1mOG5KMmsxcWt1ejdEUFdrTVV4QnF3ZWtfUXFCQmZxam5MUWU5VkpQeVhuNnhWOU52cTdNNkdGMVFxNThobklCN1V2VG5MQ3RFU29ndWNJbThFbndGYzJSYWIxSldvR2N3dU1HZXNzeUR4X21ab0sxTUtYb1NrVVN4dndmRnRFcmhuSm45YjA3ZkR5RWpweFFGTk1VTXNJVA?oc=5",
+      "pubDate": "2026-12-15T02:34:00+00:00",
+      "source": "jatimupdate.id",
+      "description": "UMJ Tegaskan Peran Konseling sebagai Kunci Pemulihan Korban Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHcycWFRMGloZGs0M3lodWVqNTFPSjgwWkRBSDZuYk92T0hEUWY1RllIWlV0d055dHRpZllFdG1IQXlsMDRwclZMbi01RldGRS1Tb1B3TVMzdkJSeU51UGFkYVpDc3lkcDNEb1FiVUpORllhVkxlMXlsdHRhREhtLUtSWkMtNUZ5?oc=5",
       "pubDate": "2026-12-14T04:08:05+00:00",
       "source": "Magdalene.co",
-      "description": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "description": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -168,8 +213,8 @@
       "pubDate": "2026-12-09T06:16:24+00:00",
       "source": "Kompas.id",
       "description": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
@@ -298,15 +343,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd25mTVA3TE96bFlzVlBhYnUwWllOYTd5dnZtRG9ZWUo3M1VxaWUyN0F4QlBfVVdITXVCNHlzRlh2TG1CRzZTQkFtOWxrQ1kwakRwSlpzY2V6X2pLWkVFSElfZy1mdVowVnNKU0xTR19IWkpPM2d0MEJRbkJFWERKSEFQOWFFTlhZTTZIb1RaMld0SjJscEVZd1pEcXJPTVIyZTJHSmhKR2E0ZEJocU9JVXR3?oc=5",
-      "pubDate": "2026-12-07T02:00:17+00:00",
-      "source": "Website Resmi Kota Bandung",
-      "description": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "Mantan Pemain Timnas Indonesia dan Eks Striker PSMS Medan Ditangkap, Diduga Terlibat Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdG5DSnllb0dvM0hFa09LSVV1WkZLN0xnVzJ2bVlCdXJxQml4dEFCRFpuUkpJcFJiT2QyUUdna2FXaVJGSVd0eEtzRTdGeHBjb0JiR0xNNVFtNTB2QnZaWnBidXZHZGwxemp1TE1yNmJIeTBra2s0NUp6ZjVVT2hqX1hiVEpHV1ZuR1N6d2dJd2MzNllmTnhFeWdXaEJqNkN3Tk9lZTJ3bmhway1DR1U3aUdGT1VHRHAzVXd4V2NaXzRKc1NYc25n?oc=5",
       "pubDate": "2026-12-06T12:35:09+00:00",
@@ -330,6 +366,15 @@
       "pubDate": "2026-12-06T11:32:49+00:00",
       "source": "detikcom",
       "description": "Profil Andika Yudhistira, Eks Timnas yang Ditangkap Kasus Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd25mTVA3TE96bFlzVlBhYnUwWllOYTd5dnZtRG9ZWUo3M1VxaWUyN0F4QlBfVVdITXVCNHlzRlh2TG1CRzZTQkFtOWxrQ1kwakRwSlpzY2V6X2pLWkVFSElfZy1mdVowVnNKU0xTR19IWkpPM2d0MEJRbkJFWERKSEFQOWFFTlhZTTZIb1RaMld0SjJscEVZd1pEcXJPTVIyZTJHSmhKR2E0ZEJocU9JVXR3?oc=5",
+      "pubDate": "2026-12-06T08:00:00+00:00",
+      "source": "Website Resmi Kota Bandung",
+      "description": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
     },
@@ -578,8 +623,8 @@
     },
     {
       "title": "Sinergi Lintas Sektor, PAI Curup Tengah dan Cahaya Perempuan Bahas Undang-Undang Tindak Pidana Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZy1mU2VoWXJwbWFPZHZ1V0RQcExvUWs1X3VmRVJadjZ5aE80XzZGN1FKdTU5U2p1QnNmMXpqR2hIbENXTzJ5ZWlUN2JLMUVkN19oWF9xN09iVk1fZ0Vqd1BlM1dtUEQyTW9LMTRYY1ViSDh5bW1TWVFVSkx4YjlwLUl6RFNTaG9OdkFSamdqMXlkWThBQmVaUzFyY2VXZERTWGt1YXh0V25Hb3Uxb1BCY0d3MlJ1clhXTUpwUFIySm4xSkIyVHBJVjlWVEZBSGJjZkxDTEU3MEowR19PTV91eVIzSTBIQzRkbUNQSW8yM2tsc3FKcmx0bE5udjFZaFVYMy1qNnVlUmw3Y0xuT3V5NF9UM0d0eTR2TVE?oc=5",
-      "pubDate": "2026-12-01T01:54:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQjA1bWktbnJ1OTRTRHRha0xvX1V2ZVRFX2pyMUo5aEdTVk5MWGllZ2Uwdk9zdXJqY3BhWHFyTHpoZlMxVWFjSllOTkI1WERLeHRuZVd2RG1rNVZzVkM0aS1oelRZZzg3aGNqYV9kOVlvaks2VjJuano5OXptSXUzVlhEQ0xnamo1MndPS2Q3YlNwZ2QtRHJYS0o3OHAzVmRZb25yekdnaEtiRzd4VWRwMVhfZlRkeTBDNDBuNDhVaHU3V0lJdmswc29NNmIzV2tMSXdOSHpQOVAycUZQd3VuM05mV2RBQzBjeDVaWGNhS1hueENm?oc=5",
+      "pubDate": "2026-12-01T01:59:04+00:00",
       "source": "Kemenag Rejang Lebong",
       "description": "Sinergi Lintas Sektor, PAI Curup Tengah dan Cahaya Perempuan Bahas Undang-Undang Tindak Pidana Kekerasan Seksual",
       "keyword_id": "tpks",
@@ -645,6 +690,15 @@
       "pubDate": "2026-11-29T10:29:56+00:00",
       "source": "Kosadata",
       "description": "Cegah Kekerasan Seksual, Menteri PPPA Dorong Pengawasan Internal Pemda",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFI5R2g2THVUcnNMY3JhRGJraGxpeGRybGVOajBiWml4dnFrUUZIOUtWR2pFekRoeVpabURXVmN4M3F0RHd3Z1FuYWZ2TTJlOVIyVUJBQTB2cEZ2S0Q5SkZMZUhCbFJ3UzEtdi01SFc1OXYwUEhjeWhkVnZNWHR2Q0tBMFZ3XzFCeDZDbmdDeTZkZVYyU2Q1QVZSMFk3UmFyODBueENqVlRtcDNyaTd0ZDF2UTlZbGloNGNoaVRaeEVVRVc2MnRSQkpR?oc=5",
+      "pubDate": "2026-11-29T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -3430,20 +3484,20 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
-      "title": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVdYdjFSWkUxOWRYRzMybjlQWWdPOHVaaGplVjQ5LU4wWG9ULTc3UTJDU2FkRS1zQ1ZfQkFUU1dwMG5lUjNxS0lFbXctRnZqM3ZSTGIwbDNucHhQcWRBVkJOYUdubFhyRGdvWTlzT0EyTklSTEF4S1FiTkRSS2FQR0x5dDhrZWlQcmpfN0szWWg5bEpwS2xaZWtWVVlaTUlNdko0NGg5OEdRbmxJcmdMeFByRldxU0w3Z2VxUkE1OXBIVXlGajgwb3l0SjhaMW8xOGdMX2t30gHbAUFVX3lxTE5XTFBxNVNsQVY4N1RwVUNxbGd6VnZaX08zV0JjRXl5YVBWNi03RkV2UWxpRVhpVVZNSkJ4RDBydGlHMTJUTXhMWXM1V3Q0bGxqMHdYMkhJUkVIT3p0dmczZlB2RGt5M3hQUnQxd19UcmE1NUl4eEdUR3U1WjVUa1Z5N1VqWDhqa0w3a0g1THJrVDI5aWhSeERVS0ZrcUpaa1lVZUpGWEFGSkR0Wkd0bW5FQUIwdEVoU3lJWXlZc01rRjI4UFR4ZGVhcE9YVHNpd0lQWmV2MjhTYUZYQQ?oc=5",
-      "pubDate": "2026-09-26T07:00:00+00:00",
-      "source": "Suara Merdeka",
-      "description": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEFoNHBMdkE1T1V4X2RBQllISHZFWUNnRGxWNWgyZFpWWW4zRjhqelpSQ3VJSWRhVnJGajRSUnV4UGpCbFVyVXMzSmFJT0lBaXdudG92SEh1THM5enlqeTJhM3JnNWhRUUVNMFpZQVBwUklKZ1JFSGR1RWdWekVWZWpzMTBZMUtabkhzcVhGZDJ0ODZ0V1VVd3F3?oc=5",
       "pubDate": "2026-09-26T07:00:00+00:00",
       "source": "rasikafm.com",
       "description": "OPSI ajak Jurnalis Wilayah USA Gelar Pelatihan Perspektif Pencegahan KBG",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVdYdjFSWkUxOWRYRzMybjlQWWdPOHVaaGplVjQ5LU4wWG9ULTc3UTJDU2FkRS1zQ1ZfQkFUU1dwMG5lUjNxS0lFbXctRnZqM3ZSTGIwbDNucHhQcWRBVkJOYUdubFhyRGdvWTlzT0EyTklSTEF4S1FiTkRSS2FQR0x5dDhrZWlQcmpfN0szWWg5bEpwS2xaZWtWVVlaTUlNdko0NGg5OEdRbmxJcmdMeFByRldxU0w3Z2VxUkE1OXBIVXlGajgwb3l0SjhaMW8xOGdMX2t30gHbAUFVX3lxTE5XTFBxNVNsQVY4N1RwVUNxbGd6VnZaX08zV0JjRXl5YVBWNi03RkV2UWxpRVhpVVZNSkJ4RDBydGlHMTJUTXhMWXM1V3Q0bGxqMHdYMkhJUkVIT3p0dmczZlB2RGt5M3hQUnQxd19UcmE1NUl4eEdUR3U1WjVUa1Z5N1VqWDhqa0w3a0g1THJrVDI5aWhSeERVS0ZrcUpaa1lVZUpGWEFGSkR0Wkd0bW5FQUIwdEVoU3lJWXlZc01rRjI4UFR4ZGVhcE9YVHNpd0lQWmV2MjhTYUZYQQ?oc=5",
+      "pubDate": "2026-09-26T07:00:00+00:00",
+      "source": "Suara Merdeka",
+      "description": "Jurnalis Diminta Tak Sekadar Mengejar Berita, Peliputan KBG Harus Berperspektif Korban - Suara Merdeka",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
@@ -3826,15 +3880,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkotaGlDVlRKVEVmcUw4NTVJaHdGakFGcFZHcjZ0ektNTHN0eDBJb3pJSHVzUFhsMjIwMmZMRXFPWGtkV3Juay1DR293MVpJaTZZa2ZyQlhNcGVLSXV4eWcwWEpqVHpHTlZPSzNKQnpBN3NiYVRrRTF4djNEdmZqd0xlVVB0YkwxeUZ0YW1teEFaa1RxUkZ3TG5nR2pOX3BrNVZIUGgweURSLTRORGc?oc=5",
-      "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "Komnas Perempuan",
-      "description": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
@@ -3842,6 +3887,15 @@
       "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkotaGlDVlRKVEVmcUw4NTVJaHdGakFGcFZHcjZ0ektNTHN0eDBJb3pJSHVzUFhsMjIwMmZMRXFPWGtkV3Juay1DR293MVpJaTZZa2ZyQlhNcGVLSXV4eWcwWEpqVHpHTlZPSzNKQnpBN3NiYVRrRTF4djNEdmZqd0xlVVB0YkwxeUZ0YW1teEFaa1RxUkZ3TG5nR2pOX3BrNVZIUGgweURSLTRORGc?oc=5",
+      "pubDate": "2026-09-21T07:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Anak kiai Jombang yang dihukum penjara, diam-diam bebas lebih awal, temuan BBC",
@@ -7462,20 +7516,20 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
-      "title": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUUZTUFRqMXZkUzZVWjZNR2Z3aWdDNEdrbXFrcHc4WVlxTGJDeEpRdTB4d1BCQWt3V0xfc0o3N0tnVG5KWnJzMi11UEc5WkpyMUJ4Um1yc2drWGJMXzZlN0l2LUd1YUJWY1NqZjNQNmlDMlRXVWVIcV95UWt3YkpacVVFanZITjF3TDhOS0htNDFCTmVadEZRVTVmWHZXQjBGQ0F6VjJ0eE43VHpvT3EyS1NwZmFreVU2c1pKVnQ1cHBlTnpNeWJUTVk4Zk5oTXBDb1RqTUhxdXlHWHp6eGNzZmpXT0ZTTWlOdGtXVWFvZUdEdElHRzJTMkpyYkRHdGNRaHNRa3Vyb29JREVWS19GclI5Nm14bEpWU3k3MHVn?oc=5",
-      "pubDate": "2026-06-26T07:00:00+00:00",
-      "source": "Komnas Perempuan",
-      "description": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdFk0WkE3TFc3MXJranZaSzJac2FyTTZJZ0pyMWpGd3F0Zmoyc092ZUtxcWFfVHZ6ZHVIMDB6ZENxeGxCMFlNdXhkR1hNTUhoZGNEdzlGMkxqWHFUNGl2SjRwY2xEQzFyVTMwTDdyUDdGWk1PcjRIajJUUG42X0dFY3c3M24zcEkwaUZJRVlqZkotMzdtOVJmN09HMW9qT3FFalFoTUhfend2cmpJSXQ2cHNMV3NlTktfNk1tVVhrUVQtR2dYd0xnVFNPeTUyV3M4T2c?oc=5",
       "pubDate": "2026-06-26T07:00:00+00:00",
       "source": "Bimakini",
       "description": "Kasus Kekerasan Berbasis Gender Meningkat dan TPPO di NTB Tertinggi, Penanganan Harus Terapkan Pendekatan GEDSI",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUUZTUFRqMXZkUzZVWjZNR2Z3aWdDNEdrbXFrcHc4WVlxTGJDeEpRdTB4d1BCQWt3V0xfc0o3N0tnVG5KWnJzMi11UEc5WkpyMUJ4Um1yc2drWGJMXzZlN0l2LUd1YUJWY1NqZjNQNmlDMlRXVWVIcV95UWt3YkpacVVFanZITjF3TDhOS0htNDFCTmVadEZRVTVmWHZXQjBGQ0F6VjJ0eE43VHpvT3EyS1NwZmFreVU2c1pKVnQ1cHBlTnpNeWJUTVk4Zk5oTXBDb1RqTUhxdXlHWHp6eGNzZmpXT0ZTTWlOdGtXVWFvZUdEdElHRzJTMkpyYkRHdGNRaHNRa3Vyb29JREVWS19GclI5Nm14bEpWU3k3MHVn?oc=5",
+      "pubDate": "2026-06-26T07:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Komnas Perempuan Jajaki Kolaborasi dengan Institut KAPAL Perempuan dan Yayasan Plan International Indonesia dalam Program Voice for Equality",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
     },
