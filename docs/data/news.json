@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T12:15:47.878335+00:00",
-  "total": 1069,
+  "updated_at": "2026-12-17T21:43:58.575628+00:00",
+  "total": 1071,
   "stats": {
     "tpks": 292,
-    "kekerasan_seksual": 499,
-    "kbg": 101,
-    "kbgo": 177
+    "kekerasan_seksual": 500,
+    "kbg": 100,
+    "kbgo": 179
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -27,6 +27,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Stop Kekerasan Seksual di Tempat Kerja! Pekerja Berhak Atas Lingkungan Kerja yang Aman dan Bermartabat",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeUpmRzREdHRpWDVBRnZ5Z05handYX2JNcFNEQUxmd24tY3dFSVNOeldkLUF6VWt0a0Uxa29XUjNvTlJUOV9XbHBubmRxekNmYkh2MUdOWXlObjRacTQ2dWc5eE9BUXRZMUhGdnJ1VWNucnJFbDg0UURBbnU0dHJJbnlaNXVwSi1FdFFEQ2hyek5nMzZoczJ5b1VHbVU5dS1ZLW05a0RKbmVYMXZmWjBST2VVRFFldjFReng2U1o0NXhERmRLUzRFRVJTd1dPU29RRnpuZi1B?oc=5",
+      "pubDate": "2026-12-17T14:29:40+00:00",
+      "source": "OBROLANBISNIS.com",
+      "description": "Stop Kekerasan Seksual di Tempat Kerja! Pekerja Berhak Atas Lingkungan Kerja yang Aman dan Bermartabat",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Cegah Bullying dan Kekerasan Digital, SMP Wachid Hasjim 9 Sedati Sidoarjo Bekali Siswa Bahaya KBGO",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUm10VDhuZWI0ckZjcVdmS2NyVlJKRTZRZTJtWGdHUzZicHhvd3JQdm16TEtrYi1yS2luc2gzSjduWllSSzgyRXBRM2pOOFJYU281cFdVaGd5eXlVVEhVSkN2RG5POHpLUmdEaWRjY2tJMlkySVZkckdrNy1sNERwMjFQVGVGbXd3M2Y5UFVpUW51bEw1b0Vrc01SNnNYVDFmMm44a1BSSWdZcndVZ25QYmNFWkxhSUJ3Rkl2SU5aRG5OeWhnN0IxVTdyMXBtSG56YlFtZ1lnbmlzSVF1MmdHamNsNmxYZE9P0gHuAUFVX3lxTE9yZHN6RG1TdmhMSzB2cGNxZi1MSUNQUkFhbS1pdFpHWnBqcWg0VU96MWpBOXdRbko5cThHcVBDRW1HaVVaQXhlRFh5RHJiZWtSdmtuNkt5elM4SVFROF9tWGhVRWM3NG52NWpjZXVtanFqNk1yR0lMSjdKWnhsa2QwRmswd3RsVlRqMUIzQmhZQ1BUNXZ2czJzeFlOWGhRdjQ1bFcwYlFnZjZ0eGRualJjbWFReU9DcUdPTmFpbGJFSkFuRWFvcTRBOVpwOFZmY2tJaVU1Y2pzN2NVRm43MGxFcVhoYmVuSC1WTXl3UFE?oc=5",
+      "pubDate": "2026-12-17T12:08:05+00:00",
+      "source": "Radar Sidoarjo",
+      "description": "Cegah Bullying dan Kekerasan Digital, SMP Wachid Hasjim 9 Sedati Sidoarjo Bekali Siswa Bahaya KBGO",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
     {
       "title": "Darurat Kekerasan Seksual di Indonesia: Sudahkah Hukum Benar-Benar Berpihak",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkhrZU13SllXSWlEbHFta1poVTNxQm95N3FmeGpnY0IyM205dzNqem9kenhJLTF1Vlh2QlA3dE1FQXh0bWw4NEZTOGEzYVo2RmxYNVVUYkRJbHNBQ1VyMWtqVEI5Y2MwXy1kNy1jZVh5WVNXSnEwdS05NW5MY1otcFQ5RnNuVkpSM09yZllTWV8xUk9yQlZUaUFESU9qODdsXzNQRTNKNGRPcXR0SDYybUtyV3dfalByR1RZaG5BcnhNWS1UbHRTWnktRU5BTDg2STNEd2JiZF9mVGxUVnFaRnV6Wng?oc=5",
@@ -821,7 +839,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -883,15 +901,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzNUSGxINW9FTkswaDJiVy1EVjlPWXFjZ3diZkFQSzBLY0tTQUNtVGFCRFVnbWJiNjZia0lZNERCZzZJdFd4cGpEZTVRWlpaQ3BUU1pJb3NUeFdxWjlEeXg4RDFsODI0cjlFbGdYRGhFRmJiQVBtUlNHV282ZzFMWFJTT2J1WE1lU1VZ?oc=5",
-      "pubDate": "2026-11-27T08:00:00+00:00",
-      "source": "Magdalene.co",
-      "description": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1VpNkNwbTFkWGZWU3dLQU80UHgwR0RTYWF0VXdzLWxDNWlyZzFUSk9sZHVLRFYtNi12a0Q0U1ZEaVJvdnU4MlBhWnJlcHA2clhtTXU3ZjUyVGtMejc0Z2lQdHFxNW5qYWEtdGJkWWlpS0o4eDR2d2JTQ2NyT2xHekhYMzkwTTBTXzk2eUY0dlhkS1VPWG5UWjNzOGdISWlRbE42VG41ZXQ1QWhIbDBWVnRnLTRzZw?oc=5",
       "pubDate": "2026-11-27T08:00:00+00:00",
@@ -899,6 +908,15 @@
       "description": "Peluncuran Kajian Situasi Penanganan KBGO di Wilayah Kepulauan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzNUSGxINW9FTkswaDJiVy1EVjlPWXFjZ3diZkFQSzBLY0tTQUNtVGFCRFVnbWJiNjZia0lZNERCZzZJdFd4cGpEZTVRWlpaQ3BUU1pJb3NUeFdxWjlEeXg4RDFsODI0cjlFbGdYRGhFRmJiQVBtUlNHV282ZzFMWFJTT2J1WE1lU1VZ?oc=5",
+      "pubDate": "2026-11-27T08:00:00+00:00",
+      "source": "Magdalene.co",
+      "description": "Urgensi Aturan Turunan UU TPKS Bagi Perlindungan Korban",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Komnas: Perempuan korban kekerasan di kepulauan sulit akses keadilan",
@@ -2175,8 +2193,8 @@
       "pubDate": "2026-10-22T07:00:00+00:00",
       "source": "Kemen PPPA",
       "description": "Percepat Pemulihan Pascabencana di Sumatra dan Aceh, Kemen PPPA Perkuat Perlindungan Perempuan dan Anak",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Menjemput Indonesia Emas 2045: Menjaga Ruang Aman Pesantren",
@@ -3964,7 +3982,7 @@
       "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "ANTARA News",
+      "source": "ANTARA News kalbar",
       "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
@@ -7539,8 +7557,8 @@
       "pubDate": "2026-06-27T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Komnas Perempuan Dorong Percepatan Implementasi UU TPKS Melalui Dialog dengan Media Indonesia",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Polisi: Ahmad Al Misry Berkewarganegaraan Ganda",
