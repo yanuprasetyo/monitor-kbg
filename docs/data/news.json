@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T21:43:58.575628+00:00",
-  "total": 1071,
+  "updated_at": "2026-12-18T03:43:46.263907+00:00",
+  "total": 1074,
   "stats": {
-    "tpks": 292,
+    "tpks": 294,
     "kekerasan_seksual": 500,
     "kbg": 100,
-    "kbgo": 179
+    "kbgo": 180
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -37,6 +37,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Pernyataan Pers Menteri Koordinator Bidang Politik dan Keamanan, Jenderal TNI (Purn) Prof. Dudung Abdurachman, Kekerasan Seksual terhadap Anak Tidak Bisa Diselesaikan dengan Damai",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeGVvYXNwOGtpYkp2Ti1tOC1nV1YyUjlkTEl1c3NxTHNVdVlVQXBVTGtkMV9feW9UeERsX0sxMGg4V2ZZcE03YVJzek9FUU45VXNmaFR3VUs0YW9XaHhRZU9WTnB6SDBpSkJJbWRub2FfVlZVR2U4WWNnRC1WdklkT3RRbms2Ti1RQ2t3RXk1YVNXM1JLT3FoTTFZRzVDdVlnc3J3S3ZJVk8yTjFQOTA5X2t5cHBiSldNQnBwc2poQTFTT196Y0Y1a1VuREZWUWZ4TTBsSVFCTko2UnR1OWh3ODV6V2puVUVpeVd1dVhTTkFxWngtdnZJcXhPalZRM3lLTDZzcU1WbHNTYV9lUi1mdWhKY2JFbHZsUkd0am9uNTNKRzda?oc=5",
+      "pubDate": "2026-12-17T14:28:21+00:00",
+      "source": "Bela Rakyat",
+      "description": "Pernyataan Pers Menteri Koordinator Bidang Politik dan Keamanan, Jenderal TNI (Purn) Prof. Dudung Abdurachman, Kekerasan Seksual terhadap Anak Tidak Bisa Diselesaikan dengan Damai",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Cegah Bullying dan Kekerasan Digital, SMP Wachid Hasjim 9 Sedati Sidoarjo Bekali Siswa Bahaya KBGO",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUm10VDhuZWI0ckZjcVdmS2NyVlJKRTZRZTJtWGdHUzZicHhvd3JQdm16TEtrYi1yS2luc2gzSjduWllSSzgyRXBRM2pOOFJYU281cFdVaGd5eXlVVEhVSkN2RG5POHpLUmdEaWRjY2tJMlkySVZkckdrNy1sNERwMjFQVGVGbXd3M2Y5UFVpUW51bEw1b0Vrc01SNnNYVDFmMm44a1BSSWdZcndVZ25QYmNFWkxhSUJ3Rkl2SU5aRG5OeWhnN0IxVTdyMXBtSG56YlFtZ1lnbmlzSVF1MmdHamNsNmxYZE9P0gHuAUFVX3lxTE9yZHN6RG1TdmhMSzB2cGNxZi1MSUNQUkFhbS1pdFpHWnBqcWg0VU96MWpBOXdRbko5cThHcVBDRW1HaVVaQXhlRFh5RHJiZWtSdmtuNkt5elM4SVFROF9tWGhVRWM3NG52NWpjZXVtanFqNk1yR0lMSjdKWnhsa2QwRmswd3RsVlRqMUIzQmhZQ1BUNXZ2czJzeFlOWGhRdjQ1bFcwYlFnZjZ0eGRualJjbWFReU9DcUdPTmFpbGJFSkFuRWFvcTRBOVpwOFZmY2tJaVU1Y2pzN2NVRm43MGxFcVhoYmVuSC1WTXl3UFE?oc=5",
       "pubDate": "2026-12-17T12:08:05+00:00",
@@ -44,6 +53,15 @@
       "description": "Cegah Bullying dan Kekerasan Digital, SMP Wachid Hasjim 9 Sedati Sidoarjo Bekali Siswa Bahaya KBGO",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Menko Polkam Tegaskan Kekerasan Seksual Anak Tak Bisa Didamaikan",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2VNRmpQQi0tME5kenhMcUctNmVuWWJaRjlWSVgwZUhmYm9WeDBhek1xZG9QMjNMN3lnMGNlZHhhbHM5NkxWanlCaG5qRFFRQlNmdHUwY3ZLeHE1X0VmUkQ3RzhKcUJnLUNtVUFfM0hLSDEyOFdUVVo4YXBLNzhQcVNyOWp3bERsYmRxS0cwSlNTUmMxWjJQYmg0Zw?oc=5",
+      "pubDate": "2026-12-17T10:36:00+00:00",
+      "source": "Menpan",
+      "description": "Menko Polkam Tegaskan Kekerasan Seksual Anak Tak Bisa Didamaikan",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Darurat Kekerasan Seksual di Indonesia: Sudahkah Hukum Benar-Benar Berpihak",
@@ -179,6 +197,15 @@
       "description": "Perkuat UU Pelindungan Ketenagakerjaan 2026, Kemnaker Wajibkan Perusahaan Terapkan Zero Tolerance Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan - ANTARA News Kalimantan Timur",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlBWSlV4UnZqRGhBa0l2UjJDM1BGT3MySllBZ3htT3VhaGhVcm93Q1NnZGsxdlpiNVQ3LTV4WXVwck1JQ1RBRHZveGZHNDlRbVctaGRRMFJPZW9qSGI4bmZjX1BtSGZkbHQxTjRmVGdTTTQ4Zk92RjhqZk9MNmpvRGJ5Y1R3LS0zRU9WRWxpcy04UDJ6T0FTTGdXSE00VGdjcEJHM9IBqgFBVV95cUxNOU4ydXBnNGQwVGZhbTltX2ZLc1l3YXNtSm43dm5HVEZfZFNkUV9nNDFUMURETkNYOHpxWEVGUm5FekV0OHZFZVkzS0FGcE1Tbmplamgwc2FjcXB6YjhrRk1YX1NrTjUyMGU4NlExOTlSVjZteFRuOFNWUVlHZmtUMDFKdHN0Y3ROeWYxalF1dGJCSFFMdHNjMC1SNzRmZFFhbGZDZlV3eFdaZw?oc=5",
+      "pubDate": "2026-12-14T00:13:56+00:00",
+      "source": "Berita Terkini Kalimantan Timur",
+      "description": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan ANTARA News Kalimantan Timur",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan",
@@ -839,7 +866,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -1189,6 +1216,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSHNXWFFRTWhMbzljMU9jMUhiQkFraFVjUmlNNElOX05LR3p6bi0zaEVubm95TXJHYnpSbXBXbG1Oa3hWb1dacXZQek5pOVp5NTFGUHJ5X2tqZmxfXzZndVlZb3paSXNsNGtMeUdUempyN055QnhmOHdhS0tTV0pkWmV2cnJtVHNzTWVsMFN2cjhtT1ZoRWEyUnp3S3dUUXg2OWJwd0E3eU1IZXR2V2hzTU5wUWc2WUxyS2UwSXVmbW8zWkE0Q1N3ODhIU0tYa3dZWFRGMlVuRHNUbU9wS2ZHLTYxTkFqQ1JabGY2b0U5RFlzYWpZb055cUw5ak5YMGM?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
@@ -1221,15 +1257,6 @@
       "pubDate": "2026-11-25T08:00:00+00:00",
       "source": "Ombudsman Republik Indonesia",
       "description": "Ombudsman NTT Soroti Pemenuhan Hak Korban TPKS, Jangan Sampai Korban Dipingpong Antarinstansi",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
-      "pubDate": "2026-11-25T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
