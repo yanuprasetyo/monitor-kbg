@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T16:26:54.060470+00:00",
-  "total": 1078,
+  "updated_at": "2026-12-19T20:49:44.052791+00:00",
+  "total": 1079,
   "stats": {
     "tpks": 296,
-    "kekerasan_seksual": 501,
+    "kekerasan_seksual": 502,
     "kbg": 100,
     "kbgo": 181
   },
@@ -27,6 +27,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Dugaan Kekerasan Seksual Oknum Guru SMP di Pangandaran Ditangani Polres, Masih Tahap Penyelidikan",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSjlXa09EbTNUT0RUSC1LbVJQRmg2SXlqNDMwTy0tZDMwSk93dUl1UWQxcFRnMkpZTC1UUV9YYTBSYTR5X2g1N0FvMWl4azIwc3FlLXM0VHBrNzRDYlViRHJqdnNmQmoxZ3NyUUJWbnZpbmxqLU9YYkZ3T3FJMGlkODdiRlN3TDBmM2h0MWRkRGpjSTVIcGQ4Z09oeEs5V2kyTExyeEtLSEhlOTVacnlkS20telV1R1BUeWtxRURSQTZwdXZQRnNVSGFMRno3UkFCYm1hcmJMMTV2bGFGSjhQOQ?oc=5",
+      "pubDate": "2026-12-19T15:48:00+00:00",
+      "source": "TIMES Indonesia",
+      "description": "Dugaan Kekerasan Seksual Oknum Guru SMP di Pangandaran Ditangani Polres, Masih Tahap Penyelidikan",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Kekerasan terhadap Pekerja Migran Perempuan Melonjak, 1.744 Kasus Dilaporkan pada 2025",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWlhTllwNkd2SWwyNWlQLU1tUHI3ZFBfY21mMHJJaXVvQTlQUldsanhTdXhObkJISjRxU3pNWmsxZVlPUGJYQ0Zuby1URkJEbTR6ZXpqRWNyTGxUUndGc3A1QW1ZbVNqcVJQVm5ERUptNHRSaWNHLUt0SW5mRTRiN1Y3THBpRjhMRFdwVTNOQWlhWXNES0wzLXpMQ3d3cDNBRkdwbjBfR3RpX3R3ZnFZSW1NcjRjY3JJ?oc=5",
@@ -208,11 +217,11 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "title": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHcycWFRMGloZGs0M3lodWVqNTFPSjgwWkRBSDZuYk92T0hEUWY1RllIWlV0d055dHRpZllFdG1IQXlsMDRwclZMbi01RldGRS1Tb1B3TVMzdkJSeU51UGFkYVpDc3lkcDNEb1FiVUpORllhVkxlMXlsdHRhREhtLUtSWkMtNUZ5?oc=5",
       "pubDate": "2026-12-14T04:08:05+00:00",
       "source": "Magdalene.co",
-      "description": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "description": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -713,7 +722,7 @@
     },
     {
       "title": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFExdTVLVUZDRjctUk1SS3MyS1kwU1JHVkI2c3Y3THAwWHVOTmZQcG83MExWUi1rOVVnSENsUEpBdDFwd0k0NlNxaEExSXpXclNJYS1GNkZxMXdJQkZKMnplaGgwMllEU0pmZEF3M2NGX2RUcXR1Vi01d0hQR2hJQzRVY0F3UkpoQnB6VU1MRWo4MnlSaElPUHZDZVgyOTJhVmI5aHItWFEwR2pJcE5rNGQzV0VQcVl3UUdRbGVULU83c3N0bnZXSzE1YjBUOEJiYzJpaU9pLVE2c2NQYXBKZnFR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPX2NMdUxHSmVYX3JnajJjbTVzOFpjV29FZXBKckRKdFNGam1jcnlaX1dVRTJlUTVENHR6N3NQVUEwckZxMnMyeUNYMFJ5bE5jWTUtcmRjV2xkNHJ5TExVZHFJVkdIVmVPRFVyZkdudWN4MmxZeU1IM25VUU1ORW1YVWFZTW9oMlNEWXNnNEtaTXc2amNTMFJveEtaREFQT3hCVzNNVnhqV0hjZEdGbV8wMHQ4WlJmYjlYREFIdW1TRGhLaDhPdzBOWFIzekdvVFJHME54U3RlNlZhc3V5a0NLYVhZd1RiRjRsMGMyS2d5eHN5Y0xF?oc=5",
       "pubDate": "2026-12-02T08:00:00+00:00",
       "source": "Media Hub | POLRI",
       "description": "Polda NTT Tetapkan Dua Tersangka Baru Kasus Dugaan Kekerasan Seksual di Rumah Jabatan Bupati Kupang",
@@ -750,7 +759,7 @@
     {
       "title": "Bentuk Kekerasan terhadap Anak di Indonesia pada 2025, Seksual Tertinggi",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXEyVUg0akFpTkNfVzBLbUgtNnc1VFR1bUdrRldwQ2FxYUxYM21SdTZhXzRLTGZ6TEdPSFVKTVMwT2FqM2hIQ21pSHZfWGI2SzBkQ0RmMWhBSmhYWEVpNEJ1di1uSDAwWElHRmF6dXV5Q0FvSkhTWUxKajFzZzR4SXpDRzZMbVVnaTFNWGFBNWFmVUN1ajhpMzAtZ084V1I5Z0dQbXVUazZ4YVFuWEhFTGd4bGh0cFJZQ1FCVzQ5RjR1akRSNkNsRmhnWDVGaGNBUTlF?oc=5",
-      "pubDate": "2026-12-01T07:27:00+00:00",
+      "pubDate": "2026-12-01T08:00:00+00:00",
       "source": "Databoks",
       "description": "Bentuk Kekerasan terhadap Anak di Indonesia pada 2025, Seksual Tertinggi",
       "keyword_id": "kekerasan_seksual",
@@ -838,15 +847,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFI5R2g2THVUcnNMY3JhRGJraGxpeGRybGVOajBiWml4dnFrUUZIOUtWR2pFekRoeVpabURXVmN4M3F0RHd3Z1FuYWZ2TTJlOVIyVUJBQTB2cEZ2S0Q5SkZMZUhCbFJ3UzEtdi01SFc1OXYwUEhjeWhkVnZNWHR2Q0tBMFZ3XzFCeDZDbmdDeTZkZVYyU2Q1QVZSMFk3UmFyODBueENqVlRtcDNyaTd0ZDF2UTlZbGloNGNoaVRaeEVVRVc2MnRSQkpR?oc=5",
-      "pubDate": "2026-11-29T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjZ1TENtcWVRRmpnR3g0TnBtaGZaa1JUTjR6UHY5dlg2TFh2YkRGSVVmRGpKMnBOWXJNaC1neURGMk45V0ctbGZoNzhXNkdOaTNOUF9EZ1ZWaG5tci0wczAyNWRTOHV4OTg0bkpNMG0yTkhFYzRkMVpramVOZzdpWm5WUXd2cmJrQzJqYTFtdEMwdS1HZTdoZUctWVQ0bllyQS1GaVgyTFh6TU9IbmRFSHlZWFFQbnZ1Rk8wcThSVHhVYWlx?oc=5",
       "pubDate": "2026-11-29T08:00:00+00:00",
@@ -854,6 +854,15 @@
       "description": "Komnas Perempuan Kritik Penanganan Kekerasan Gender di Wilayah Kepulauan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFI5R2g2THVUcnNMY3JhRGJraGxpeGRybGVOajBiWml4dnFrUUZIOUtWR2pFekRoeVpabURXVmN4M3F0RHd3Z1FuYWZ2TTJlOVIyVUJBQTB2cEZ2S0Q5SkZMZUhCbFJ3UzEtdi01SFc1OXYwUEhjeWhkVnZNWHR2Q0tBMFZ3XzFCeDZDbmdDeTZkZVYyU2Q1QVZSMFk3UmFyODBueENqVlRtcDNyaTd0ZDF2UTlZbGloNGNoaVRaeEVVRVc2MnRSQkpR?oc=5",
+      "pubDate": "2026-11-29T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Menteri PPPA: Pengawasan Internal Pemda Harus Diperkuat untuk Cegah Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Menteri PPPA Dorong Satgas Pencegahan Kekerasan Seksual di Pemda",
@@ -4045,7 +4054,7 @@
       "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "ANTARA News kalbar",
+      "source": "ANTARA News",
       "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
