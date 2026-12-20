@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T11:31:17.207633+00:00",
-  "total": 1079,
+  "updated_at": "2026-12-20T16:43:27.951428+00:00",
+  "total": 1082,
   "stats": {
     "tpks": 296,
-    "kekerasan_seksual": 502,
-    "kbg": 100,
-    "kbgo": 181
+    "kekerasan_seksual": 503,
+    "kbg": 101,
+    "kbgo": 182
   },
-  "new_this_fetch": 30,
+  "new_this_fetch": 60,
   "keywords": [
     {
       "id": "tpks",
@@ -28,8 +28,17 @@
   ],
   "articles": [
     {
+      "title": "Konflik Agraria Tingkatkan Kerentanan Perempuan, Eva Bande Soroti Dampaknya",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUVLTF9iWEpyc2JvM3QyNklpLTdENkNSbjBKSmhsc0E1X2d6TGZ0ZW90Ylg0b2lETVJhWmxSa0xOWFpLX0pJLUJ4QVBvbldnSDV3UmtlMWFMamRtTmpGUGgyQzdKeHB5RThSVkxsUnlzdko1SWhPX2FlczREbE9Sa19jQ21tYU5NQUFvS044a3FlemVWZjNxR0FvZHg?oc=5",
+      "pubDate": "2026-12-20T02:40:53+00:00",
+      "source": "TrueStory",
+      "description": "Konflik Agraria Tingkatkan Kerentanan Perempuan, Eva Bande Soroti Dampaknya",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
       "title": "Dugaan Kekerasan Seksual Oknum Guru SMP di Pangandaran Ditangani Polres, Masih Tahap Penyelidikan",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX0xwVlR3cS1pbkh2UEdhS0VoSzNBNmo4RUh5OWRwUnlhQVhsR3ExczdfWkZZTXZVb3hLYXRQR0JoZ1dQY0wxV2tFYVhuZWd0LUZNRm5YZkxYLS1EV1hkWlIyMDhuNTZYcVpIQWtnQnlLU3U4c1gtQ1hWOTdMZ2I0QnlOVmg3dE9QVm1tRjRvMWlMb1ZmUmNpZkpubUlJV0hpTjI2OHhnTlJmVW1FRE9QdVBDSEpHdGF5cWV1WlVjQjdPUzZBcndUVFVIOGpucE1YeXIySW5RdGRBUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSjlXa09EbTNUT0RUSC1LbVJQRmg2SXlqNDMwTy0tZDMwSk93dUl1UWQxcFRnMkpZTC1UUV9YYTBSYTR5X2g1N0FvMWl4azIwc3FlLXM0VHBrNzRDYlViRHJqdnNmQmoxZ3NyUUJWbnZpbmxqLU9YYkZ3T3FJMGlkODdiRlN3TDBmM2h0MWRkRGpjSTVIcGQ4Z09oeEs5V2kyTExyeEtLSEhlOTVacnlkS20telV1R1BUeWtxRURSQTZwdXZQRnNVSGFMRno3UkFCYm1hcmJMMTV2bGFGSjhQOQ?oc=5",
       "pubDate": "2026-12-19T15:48:00+00:00",
       "source": "TIMES Indonesia",
       "description": "Dugaan Kekerasan Seksual Oknum Guru SMP di Pangandaran Ditangani Polres, Masih Tahap Penyelidikan",
@@ -217,11 +226,11 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Fakta KBGO di Wilayah Kepulauan Indonesia",
+      "title": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHcycWFRMGloZGs0M3lodWVqNTFPSjgwWkRBSDZuYk92T0hEUWY1RllIWlV0d055dHRpZllFdG1IQXlsMDRwclZMbi01RldGRS1Tb1B3TVMzdkJSeU51UGFkYVpDc3lkcDNEb1FiVUpORllhVkxlMXlsdHRhREhtLUtSWkMtNUZ5?oc=5",
       "pubDate": "2026-12-14T04:08:05+00:00",
       "source": "Magdalene.co",
-      "description": "Fakta KBGO di Wilayah Kepulauan Indonesia",
+      "description": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -503,6 +512,15 @@
       "description": "Komunitas Edan Sepur Bandung Kampanyekan Transportasi Publik Aman dan Bebas Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Kekerasan Gender di Ruang Digital, Sejauh Mana Hukum Melindungi Perempuan?",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemR6ZmZlb2s1bEVoZk5XSUNKVWg2cDN4elRvYWtkWVhaRTNyQzZlUDcwVDh5Zng4NkhhMkxaYU83SjUzUkRKQUtEMThzRUNrVnRnV2MyQW9wRjhpSDBlVkVyb3ZMMzRQbWl2WTVia1JkazZDWEF0SDFReGp1amljZlQ3aV9JSEJyX2VSdVg4cUhfeHRJSUFyLVdGeUhMc0FpMkF6dTJKMWZRcTU2T0pZVFRfMFZFdTd6dG5xQm80RktQemNWQVM4UFh5MHZCVGtOQ2NTQ0ctQjZlR2Vzak1sT2ZEMVk5YW8?oc=5",
+      "pubDate": "2026-12-07T01:02:56+00:00",
+      "source": "Kompasiana.com",
+      "description": "Kekerasan Gender di Ruang Digital, Sejauh Mana Hukum Melindungi Perempuan?",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Mantan Pemain Timnas Indonesia dan Eks Striker PSMS Medan Ditangkap, Diduga Terlibat Kekerasan Seksual",
@@ -2872,6 +2890,15 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "Berita",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTZCOEZZRnAtSk4zLW5rZlJ3aE1icl94N0pEUVNDUi1QQ0ppMnRCSzRaUG53a3lDeUhoYWhNSVNvTzdVcFJPOTR0d1NReU1MR21jNF95bW5obmF5STA2NzhuMVFlcXljS0NQTU9nUHhibjBCeEFGRmdFOWc5R21nalotWlgwSUY0Yk9GaXF6Mi0yMGtpZmE4?oc=5",
+      "pubDate": "2026-10-05T07:00:00+00:00",
+      "source": "KPI Pusat",
+      "description": "Berita",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "5 bentuk kekerasan gender online, dari doxxing hingga sextortion",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGQta3lVQXM4UUhQLWhXSkZvQVdXbWNLWmZ2QnFrSXBocW56SzRXX1dWal9LdkoxMW9ONmYyc0FqVXBCNEtGbElRNkRUY1hodjVYYnFtbkZPdGlxMTF5U2tCcUpjd1FLaTFZNzNCYzFoWmhSUXBnSTIzSWtpMk5vR3V4Tzh4eGE3RGpBX0wzOFVMbWUxeEFPV2dab1JJUVB3NGJTQWhoR2XSAasBQVVfeXFMTUVMNTVpZXBpaTVOU2xjaWZCM1VHZjdfUERYeUNXSTBZSEtXSEo5M2J6dmpkdmU5XzlXbHZiQmhxSUVwLTBrR1VVVXBGSWZVVHpCcFgwQU0zY1J5bTh0aFZXWlkwSTloSHVjUzZmUFI5Q3M1MUh6b2tlU2o5b04zY0ljeW9jMmtvOVBrWVp3d2tJTzhtWkdWSFBDZUFjMFRmSTdJRW1LTGxlWkxV?oc=5",
       "pubDate": "2026-10-05T07:00:00+00:00",
@@ -4051,15 +4078,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
-      "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "ANTARA News",
-      "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkotaGlDVlRKVEVmcUw4NTVJaHdGakFGcFZHcjZ0ektNTHN0eDBJb3pJSHVzUFhsMjIwMmZMRXFPWGtkV3Juay1DR293MVpJaTZZa2ZyQlhNcGVLSXV4eWcwWEpqVHpHTlZPSzNKQnpBN3NiYVRrRTF4djNEdmZqd0xlVVB0YkwxeUZ0YW1teEFaa1RxUkZ3TG5nR2pOX3BrNVZIUGgweURSLTRORGc?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
@@ -4067,6 +4085,15 @@
       "description": "Soroti Lapisan Hambatan Korban KBGO di Wilayah Kepulauan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
+      "pubDate": "2026-09-21T07:00:00+00:00",
+      "source": "ANTARA News",
+      "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Anak kiai Jombang yang dihukum penjara, diam-diam bebas lebih awal, temuan BBC",
