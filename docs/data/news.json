@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T03:44:12.201577+00:00",
-  "total": 1082,
+  "updated_at": "2026-12-21T14:02:54.792367+00:00",
+  "total": 1085,
   "stats": {
-    "tpks": 294,
-    "kekerasan_seksual": 505,
+    "tpks": 298,
+    "kekerasan_seksual": 504,
     "kbg": 101,
     "kbgo": 182
   },
-  "new_this_fetch": 45,
+  "new_this_fetch": 60,
   "keywords": [
     {
       "id": "tpks",
@@ -27,6 +27,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "Jalan Berliku Korban Kekerasan Seksual di Tempat Kerja Bandung",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObi1fNENfQ21Nb0UwNmZSNEtyWEk5UjR6bnhLQWRVNTRvYng2eWQ4NnBPQnBtaDJVVm01dGJHR1hOTVZ5MnJ6NXBkaXROU3Vxc0Zva0xiNnA4bzgwTVpXMkJBdUFneTNrQy1OekpMMnpYb2JLbEJJWTd5eXRzaVM3MWVYdENCNlBtUkJSbXBCTjNFbmE3bnVPNU9mc1lJVkpfM1JRNFdOem9SZVMtME5TNklsZ2FLb1F3S2NKd2ZQS1Rqdw?oc=5",
+      "pubDate": "2026-12-21T06:05:44+00:00",
+      "source": "Teras.id",
+      "description": "Jalan Berliku Korban Kekerasan Seksual di Tempat Kerja Bandung",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Mengapa UU TPKS Belum Jadi Ruang Aman bagi Pekerja",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHBtU0RHd2Fjc1dCMkd1SE1hVzAycDI5dmxlU29iLURlVFhHd0RVVFN6dFJaNlZON3F2QksxbG9YckROTklBUnpJMkNrN2Q2bG5ITy1GUlRubFBISTlTaldHaWxiRnlSdjZaX00tdkpNWlNfUWpuSXI5bTROR3E1aS1UOGJESGp2VW1VVEZIczMyNlBSM2oyU2hGcll0RXJnTFRmeC1aejlsQXdENThBdm53?oc=5",
+      "pubDate": "2026-12-21T02:02:52+00:00",
+      "source": "Teras.id",
+      "description": "Mengapa UU TPKS Belum Jadi Ruang Aman bagi Pekerja",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
+      "pubDate": "2026-12-20T14:30:00+00:00",
+      "source": "Tribratanews",
+      "description": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
     {
       "title": "Konflik Agraria Tingkatkan Kerentanan Perempuan, Eva Bande Soroti Dampaknya",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUVLTF9iWEpyc2JvM3QyNklpLTdENkNSbjBKSmhsc0E1X2d6TGZ0ZW90Ylg0b2lETVJhWmxSa0xOWFpLX0pJLUJ4QVBvbldnSDV3UmtlMWFMamRtTmpGUGgyQzdKeHB5RThSVkxsUnlzdko1SWhPX2FlczREbE9Sa19jQ21tYU5NQUFvS044a3FlemVWZjNxR0FvZHg?oc=5",
@@ -379,6 +406,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJKdGpOMWEycGZ2bVpYNGVZazhieVF0ZXk0T2Rrb05SZHlnR2I0VEdUVXVXR0RVVEdBa29rdjl3Rjc0NmxRVDJ2alRveWM2a2ozbHg2b2d4X2tZTGlHTEs5eDZjcThpSW9pVHVkLUJzYS1NNzlaMm5Rblgwa18xTktKNGlhSTg4LXRkd1k2WjVJNjk3VVpjRzM1Ty1CdmFDY0hoTllOX2J4dw?oc=5",
+      "pubDate": "2026-12-09T08:00:00+00:00",
+      "source": "Bimakini",
+      "description": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
       "title": "Korban Pencabulan Eks Timnas Indonesia 2 Orang, Siswi SMP-SMA di Medan",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUI3b1BDNmdhV3V6cGR2NXlQQy1mSjFTRlJMdy0zM3RUeHhkaHN5SDdGT01JMmx5bHFObDhueFE4QzZaNzkxUjhoMHdYMVpBelQyYnNkMVNPNmNSWVYtUW0wQXBUS3RBSV9pTW9kSkY0UVlmSlRrZlZtOWFITFNEMW4tNGoySVZBckNOTFlWZ1VxWTQzelRoTzNuMml6MWZfM01tYzlpRXRWR0pqSXRyenJRdEZNRGFrbzQtbWpKcmpjOXls0gHKAUFVX3lxTE1WQWxVeVVLd2N5WVVSVlBxN0ZvcjdicjRuZ0drR1drdmhCaWYyMWJzbU1nVzJOWEJ1NGRBcU9BSmRIRzI3NDZCNUx1Z2s5aklxMXJsQ2V4QWh6RHhNbmc5ekdKeS1yamVDbkNfbjNUdVlEaEd1d2l2eDVVVWVpS3JaRWxJNVd3SFUxXzBXU2NxM1RuM3pEaFJtMzZJejd5RDVZYmRxYlhnWU5xZnFMTzZ4UXdCdnFJS0ppUERvb2xJa0ZrMzFnUDB3U0E?oc=5",
       "pubDate": "2026-12-09T07:40:26+00:00",
@@ -395,15 +431,6 @@
       "description": "Batu Sandungan Penanganan Kasus Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJKdGpOMWEycGZ2bVpYNGVZazhieVF0ZXk0T2Rrb05SZHlnR2I0VEdUVXVXR0RVVEdBa29rdjl3Rjc0NmxRVDJ2alRveWM2a2ozbHg2b2d4X2tZTGlHTEs5eDZjcThpSW9pVHVkLUJzYS1NNzlaMm5Rblgwa18xTktKNGlhSTg4LXRkd1k2WjVJNjk3VVpjRzM1Ty1CdmFDY0hoTllOX2J4dw?oc=5",
-      "pubDate": "2026-12-09T01:55:47+00:00",
-      "source": "Bimakini",
-      "description": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "KY Harap Peradilan Ramah Korban TPKS Jadi Standar Baku",
@@ -451,15 +478,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzRoaVo1ZEwwTDN3SDdRTlh3OEFDT0tlRkh4bkdiM3BxRXZDeVgyOHI5bGJLWUh1V01GUzNVNzdJbWpHTXdGcERqTUlUTjQtcURvR0RkbjVteGtuWEp0dWVCOVNubTRtVFd3SFA2dUpsOEhGdXFnd0dydnFRbWFFLURDeldVb2E4OGRKSjlEVnNWQVZDYjVyb0pHbEo0SGxsT1MzUWd0U1NaOUh1UGd0TWNUcUZxT04zZFFPbnVpak44YVk?oc=5",
-      "pubDate": "2026-12-08T08:00:00+00:00",
-      "source": "The Conversation",
-      "description": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
-    },
-    {
       "title": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmVfRkxBTjEzQ0hOMDdfa0RWVk53TnpIU2M0VTcxYzJjSG9NZkpIX0N4SG01enVWd1QxRVRrdEVaYVlReUNrZFFLcHB1a203ejUwMi03VXkwcjl2bXc5dDdHUUozam5HSFpKUHdzQ1UyX3VVN25PM1ZGV1lINmp5cG9uaW1RWmZGb3ZsRWN3RmdYTTlZbDI4RGpGR1hZOEhwQkVWZjlsOTlCbHNBMnN6aHBGQ0dlTGZ1ZXFLbnlQbGlkM2haSU82NHRIOG1pa3REZkJzVkRlc2ZXYk1IdlQ3ZW9iRQ?oc=5",
       "pubDate": "2026-12-08T08:00:00+00:00",
@@ -467,6 +485,15 @@
       "description": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzRoaVo1ZEwwTDN3SDdRTlh3OEFDT0tlRkh4bkdiM3BxRXZDeVgyOHI5bGJLWUh1V01GUzNVNzdJbWpHTXdGcERqTUlUTjQtcURvR0RkbjVteGtuWEp0dWVCOVNubTRtVFd3SFA2dUpsOEhGdXFnd0dydnFRbWFFLURDeldVb2E4OGRKSjlEVnNWQVZDYjVyb0pHbEo0SGxsT1MzUWd0U1NaOUh1UGd0TWNUcUZxT04zZFFPbnVpak44YVk?oc=5",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "source": "The Conversation",
+      "description": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
     },
     {
       "title": "Jangan Biarkan Korban Kekerasan Seksual Anak Diintimidasi, Penyidik Diminta Libatkan KPAI dan LPSK",
@@ -920,7 +947,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -1270,6 +1297,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSHNXWFFRTWhMbzljMU9jMUhiQkFraFVjUmlNNElOX05LR3p6bi0zaEVubm95TXJHYnpSbXBXbG1Oa3hWb1dacXZQek5pOVp5NTFGUHJ5X2tqZmxfXzZndVlZb3paSXNsNGtMeUdUempyN055QnhmOHdhS0tTV0pkWmV2cnJtVHNzTWVsMFN2cjhtT1ZoRWEyUnp3S3dUUXg2OWJwd0E3eU1IZXR2V2hzTU5wUWc2WUxyS2UwSXVmbW8zWkE0Q1N3ODhIU0tYa3dZWFRGMlVuRHNUbU9wS2ZHLTYxTkFqQ1JabGY2b0U5RFlzYWpZb055cUw5ak5YMGM?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
@@ -1286,15 +1322,6 @@
       "description": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
-      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
-      "pubDate": "2026-11-25T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "Ombudsman soroti penanganan kasus kekerasan seksual di pesantren",
@@ -3376,6 +3403,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "UIN Syarif Hidayatullah Jakarta",
+      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -3392,15 +3428,6 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "uinjkt.ac.id",
-      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
@@ -7656,8 +7683,8 @@
       "pubDate": "2026-06-27T07:00:00+00:00",
       "source": "Komnas Perempuan",
       "description": "Komnas Perempuan Dorong Percepatan Implementasi UU TPKS Melalui Dialog dengan Media Indonesia",
-      "keyword_id": "kekerasan_seksual",
-      "keyword_label": "Kekerasan Seksual"
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Polisi: Ahmad Al Misry Berkewarganegaraan Ganda",
