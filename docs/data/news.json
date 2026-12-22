@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T23:58:54.522707+00:00",
-  "total": 1085,
+  "updated_at": "2026-12-22T06:08:00.772662+00:00",
+  "total": 1086,
   "stats": {
     "tpks": 298,
-    "kekerasan_seksual": 504,
+    "kekerasan_seksual": 505,
     "kbg": 101,
     "kbgo": 182
   },
@@ -28,6 +28,15 @@
   ],
   "articles": [
     {
+      "title": "Viral Siswi Korban Kekerasan Seksual Di-DO, SMA di Demak Membantah",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzFxWTlMN1RudFoxY0tIR25KYTBDb01tMW5pblhyZGRla3FJMHBvbmJsdzhYdFRMTE51X2I4cUQyVWlodTFGdWdPRmU5eUxoUFF2TWlIX1ZwME55MWtjbUt2WWYwekpzbzVhX2hEbHhMcnZOdkoxUEp3Tkd4OUhPTzcyWlBIQ3VJMTd1ME1BQXhoMDgzdC1zTDJIWmU1bTRobmM0QUxjWG_SAa4BQVVfeXFMT044VlF5eWY5a1VTU0xzWTZ3MDY3V0NSeGo3YUxraHNZcFVEUTZNSmNTbmN2RkE0dkkwdTJlUGpsRF9RMC1va2tpaG5NYlY5TUxVeGRJVHFZUmQwYnNjSXpkZ19EUm5TN2VwVkU2aHN2MXl6TzhWX2I3VDRjaXd0NHNmSERaV2g3dnRoR1haN0dZVjZHZDRJMWJvVTQ4a2xmY3NYREZxMHFvWG9rc2Nn?oc=5",
+      "pubDate": "2026-12-21T09:05:15+00:00",
+      "source": "detikNews",
+      "description": "Viral Siswi Korban Kekerasan Seksual Di-DO, SMA di Demak Membantah",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
       "title": "Jalan Berliku Korban Kekerasan Seksual di Tempat Kerja Bandung | Bandung Bergerak",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObi1fNENfQ21Nb0UwNmZSNEtyWEk5UjR6bnhLQWRVNTRvYng2eWQ4NnBPQnBtaDJVVm01dGJHR1hOTVZ5MnJ6NXBkaXROU3Vxc0Zva0xiNnA4bzgwTVpXMkJBdUFneTNrQy1OekpMMnpYb2JLbEJJWTd5eXRzaVM3MWVYdENCNlBtUkJSbXBCTjNFbmE3bnVPNU9mc1lJVkpfM1JRNFdOem9SZVMtME5TNklsZ2FLb1F3S2NKd2ZQS1Rqdw?oc=5",
       "pubDate": "2026-12-21T06:05:44+00:00",
@@ -37,20 +46,20 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
+      "pubDate": "2026-12-21T02:12:24+00:00",
+      "source": "Tribratanews",
+      "description": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Mengapa UU TPKS Belum Jadi Ruang Aman bagi Pekerja",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHBtU0RHd2Fjc1dCMkd1SE1hVzAycDI5dmxlU29iLURlVFhHd0RVVFN6dFJaNlZON3F2QksxbG9YckROTklBUnpJMkNrN2Q2bG5ITy1GUlRubFBISTlTaldHaWxiRnlSdjZaX00tdkpNWlNfUWpuSXI5bTROR3E1aS1UOGJESGp2VW1VVEZIczMyNlBSM2oyU2hGcll0RXJnTFRmeC1aejlsQXdENThBdm53?oc=5",
       "pubDate": "2026-12-21T02:02:52+00:00",
       "source": "Teras.id",
       "description": "Mengapa UU TPKS Belum Jadi Ruang Aman bagi Pekerja",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
-      "pubDate": "2026-12-20T14:30:00+00:00",
-      "source": "Tribratanews",
-      "description": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -947,7 +956,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -4117,7 +4126,7 @@
       "title": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVFGR2Nrd0pvUkd5c0hwYXlxdnBzUEVwUHhxZEg1NWVPM1RNSUF3cFpMdlFLTm9vT1JFUGU2bGJ6cUV4djJqbVNUOUdnNE1jWmFLR2R2bTlfWTR1UWN6Z1FldG44RUNBY19GaGtZemkzSlhCZEJTY0ZpbENsTUxhWEl5dlJBb3liam9HN1hiai13cWZuWEppdERjSlJQTWMy0gGmAUFVX3lxTE1ERFdJNlZWYjhNY1VKTVFkcm5kU2l3QWlpNTFnYzh1UndUanViS21vTXRVYnFLcHRkdTFtWXNjT3Ixa0RSOEZ6QktGTVBXZVMtTzluakN6WnB5dGRHakplT1FreTZpOTNZajdIRGdGME9vd3B1VnljaUItZFE2WXVrNmJ1MHlNSDhkem1JcmhJSHhiS3hJX3h1R3g0MFpBNkxvZGFDT2c?oc=5",
       "pubDate": "2026-09-21T07:00:00+00:00",
-      "source": "ANTARA News",
+      "source": "ANTARA News kalbar",
       "description": "Bengkayang perkuat pencegahan kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
@@ -8776,6 +8785,15 @@
       "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
+      "title": "Bisakah Pelaku Pelecehan Verbal di Group Chat Dipidana?",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3JSTWVVUldFQVZaNE5tTDlCYWhqNFNTMmVuQy1VM053Y2VGQVpabDBVRHlQNVVPT0xscENHTEJSNzlta1AyczVhQXBWSmJiNDhKMkNLZjd5dTVYWGZTWGRNRzdvcWNzYmJodzV3MUxkN1l0UGF0bXpCSUN4TjgtNlJMbGF2SFBJdGFpRTdxajhpMEZvZ0gyTEYyQnJoUU9Cdm5PR2dkSFoxb0M4?oc=5",
+      "pubDate": "2026-04-17T07:00:00+00:00",
+      "source": "Hukumonline",
+      "description": "Bisakah Pelaku Pelecehan Verbal di Group Chat Dipidana?",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Modul Akademi Penghapusan Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYlpiNm01SEJzemppMEdGRm9RcEtHREVVTEJKaC1CLUxNM2c2bTZLbHJESWFvYXlpUXhzUEdtcVRuM3hOa0ZuRlhRb1dCcjBtSVdldTJZRjZDZDZKRzhXNkZjNDNuOXZJWks3VzlCMVNCUmw4XzRqcmRSYUg3SGtwSnNhYUZGd1FOemIwYlJ5T2hhc3RRR0FSRDI5YkgwQWt6Z1ZMSnpHU3Z2TmphQTM0SQ?oc=5",
       "pubDate": "2026-04-17T07:00:00+00:00",
@@ -8810,15 +8828,6 @@
       "description": "Lagu 'Erika' di ITB dan pengakuan penyintas kekerasan seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
-    },
-    {
-      "title": "Bisakah Pelaku Pelecehan Verbal di Group Chat Dipidana?",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3JSTWVVUldFQVZaNE5tTDlCYWhqNFNTMmVuQy1VM053Y2VGQVpabDBVRHlQNVVPT0xscENHTEJSNzlta1AyczVhQXBWSmJiNDhKMkNLZjd5dTVYWGZTWGRNRzdvcWNzYmJodzV3MUxkN1l0UGF0bXpCSUN4TjgtNlJMbGF2SFBJdGFpRTdxajhpMEZvZ0gyTEYyQnJoUU9Cdm5PR2dkSFoxb0M4?oc=5",
-      "pubDate": "2026-04-17T07:00:00+00:00",
-      "source": "Hukumonline",
-      "description": "Bisakah Pelaku Pelecehan Verbal di Group Chat Dipidana?",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "UI Bertemu Kementerian PPPA Terkait Penanganan Kasus Pelecehan Seksual",
