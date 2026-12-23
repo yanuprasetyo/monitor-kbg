@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T04:34:52.918312+00:00",
-  "total": 1089,
+  "updated_at": "2026-12-23T13:00:03.041762+00:00",
+  "total": 1092,
   "stats": {
-    "tpks": 298,
-    "kekerasan_seksual": 505,
+    "tpks": 299,
+    "kekerasan_seksual": 506,
     "kbg": 101,
-    "kbgo": 185
+    "kbgo": 186
   },
   "new_this_fetch": 60,
   "keywords": [
@@ -27,6 +27,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Soal Dugaan Kekerasan Seksual Anak Oleh Oknum Pejabat, Guru Besar Hukum Keluarga Desak Kepastian Penanganan",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3NHc3BSbnVMakVjLXcxUjZFcmVYZC1jVVZndnZiNUlQeVlMUDBLSjhqMk9OV0ZwWDJwTWNrZEVSMTdVRHdRd3o5M1Q0U0V2T1FxMHdya2c2OXF0bkNiTjhyeUZTVmQxZWdoOXBnRm5rTkZteTM0TldlM0FWUGthLUVnLTVGTUhtTGx3SkdicUYwc1E?oc=5",
+      "pubDate": "2026-12-23T08:29:50+00:00",
+      "source": "BALIPOST.com",
+      "description": "Soal Dugaan Kekerasan Seksual Anak Oleh Oknum Pejabat, Guru Besar Hukum Keluarga Desak Kepastian Penanganan",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Vonis Bekas Pelatih Panjat Tebing, Preseden Baik Kasus Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXlrMUJVQ3JFbWJ6RC1ZbzdfLVZsSTNkcmJJT2JaQWJXX01fc19jeFpIcWJyMm4wOXBOSjViY0k2VUc4S3lYWW1fakR2amVqM1E4WG91c3FST2s0Qm5RMUt2bkl0bzVUMDVEckZVOVdOLUVpbEcwZFpTTDJ6WFRzSmJFd2trc1dLTTlYdzgyTW1hS2l1VXBXQ3d1QXpuVmhiSkpUVzZNVVl1eEtkUnMwbDd2d2xXeVVDcFJRWDJvYjdURmFrTHc?oc=5",
+      "pubDate": "2026-12-23T05:00:20+00:00",
+      "source": "Kompas.id",
+      "description": "Vonis Bekas Pelatih Panjat Tebing, Preseden Baik Kasus Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Dari Dialog Nasional ke Rakorwil, FORHATI Sulsel Siapkan Peta Jalan Gerakan Perempuan",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlFIZkJiLVJpLXBLYUQxT1NPcVNoekdwNHBnNWlsWXloeFJ3QWRZYWJncW1ybzRnV01fajJjWnd5S1o0RHJTYlRnODlJREsxdWdvU3cwcldGZzRBNDJhMlBTRmMtQ1ZtbXZUbWp2RXRRQVVNbUJxd2kxX3lrdVFRSE00dkRraWJjejA4UWo1SE9kSFU4Z204cnpFZlk2NWF6eUh6S3JGdGx4bmE3SDV4dUJzQWF0REhPbHkxLXN3?oc=5",
@@ -51,6 +69,15 @@
       "pubDate": "2026-12-22T11:05:23+00:00",
       "source": "Beritabuana.co",
       "description": "GKR Hemas Turun Langsung Bela Perempuan dan Anak, Dorong Aturan Lebih Kuat Lawan KDRT dan Kekerasan Digital",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "GKR Hemas Dorong Penguatan Regulasi Perlindungan Perempuan dan Anak dari KDRT hingga KBGO - Detik Sumsel",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaElCWHY2RFhtU3hrOE5NMF9SN1JoZlFybl9Hdk5PWll6Zjl3MEM3NlpWTUlpWDcxMXA1RXJCX3c1Z0MxVEsyMFJORUVXZnFERjF6c3plcjgzRmU5cE1zV0VMSzN6Q0tKbUdvd3VJVFRvTml1S3RERnBEMHo1UDhic0RpRnFvMzNNU2hjVUxEWTFVNjF2NHl0QnlmYVM4M3VUTU1jQXhSV0pZeF9IVWVuN1g3WTFlSVc5NUl2UGpkOTNMb05LbmkwY1FFSVQ4Rm90M0EwZdIB2gFBVV95cUxQcTloNVB0Y3dIMzJEMURwWkNQVzdqcnkxMkRJUVRkSUtIdTlqd0R5YXBBVXVDdUJrbjVrbXJ1VnZIdUtZMDhuQWdiWGNZYVdCV1V1VUVOa3dpV3dOcXBQYUttYnFUMnFTNHQtY3JadUV0Rk9lT19PendOUi1PY09pNW44dnJGX1A5S1dvMHRUcm5oVEpHTmpuMUJRdk93MDZwZ1FLcFNXeTVDZnRKRHdEc3pUT0tWa1o3aWlmSDFSZVlyanlTVzJjRmduR1NqUlNjbUdKci1GUVpOZw?oc=5",
+      "pubDate": "2026-12-22T09:23:39+00:00",
+      "source": "Detik Sumsel",
+      "description": "GKR Hemas Dorong Penguatan Regulasi Perlindungan Perempuan dan Anak dari KDRT hingga KBGO - Detik Sumsel",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -983,7 +1010,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -2280,7 +2307,7 @@
     {
       "title": "Talkshow DYK Provinsi Riau Soroti Ancaman Kekerasan Seksual di Ruang Digital",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDltQmduV3c1RFFSSXBEckFGNy0xN2F1VVRXOS15eWlFdWNjOGFSMWZzV3JvZEw1UFg5OHlxcnRoYWlCWGw0Ry15MW5nWm05WjZmRDRtUndVUTl1RVZCeUxHYmR1OF95OC1GOHIxUHlBTmVoVGtMcjZRMDlmT1JYOWcyM2I3YURCUDl4Z0luakpnbTVfRGJ3ek1xNUZTR05UTnZvWDZkMTlFOUU1RmZnY1d3QQ?oc=5",
-      "pubDate": "2026-10-24T04:15:00+00:00",
+      "pubDate": "2026-10-24T07:00:00+00:00",
       "source": "Dandapala Digital",
       "description": "Talkshow DYK Provinsi Riau Soroti Ancaman Kekerasan Seksual di Ruang Digital",
       "keyword_id": "tpks",
