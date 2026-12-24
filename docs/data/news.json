@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T04:40:42.936589+00:00",
-  "total": 1093,
+  "updated_at": "2026-12-24T13:07:52.860055+00:00",
+  "total": 1096,
   "stats": {
-    "tpks": 300,
-    "kekerasan_seksual": 506,
+    "tpks": 302,
+    "kekerasan_seksual": 507,
     "kbg": 101,
     "kbgo": 186
   },
@@ -27,6 +27,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "57 Kasus Ditangani di Bulungan, Pemerintah dan Perguruan Tinggi Perkuat Komitmen Melawan Kekerasan S",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjA3QmpDcl9qZ2Job3NPUGgydjVPYU1reEJIeFI0a2VpLUl1Vi05N243SUZEd0tTbXhrdFp6dkFkSllDc1dRMV82YU1IUU1VcXpreU91U01CbEd3LXAyN2R2RUF0MDRjdDlNeWRLMElyajJVVVMtTXhwdldTOHNXb28xb19naFNHREtfdnVTMDhBajh5QWVuUGpXY3ZrWjNSVDd2ZWpOeXZtTVZRV3lyRHlnT3hJUzBRZ3JXRWV4cGZvQWhBMlNfM3Z2U0RRdzBRMDUybUZPUTJ5NVFMUGQyazRYdk45QdIB6wFBVV95cUxPbmNnSW81eFJCeU1YRVFHcEZ3dWlvNFpZYk1BZXNucmU0SFh3MW95ZmM3MVhfR3R3YnowcUNrcG9EdmFWRDFBXzRZY3ZNWjRaZWxkTkdreTR4bE5ObmlkSDYzTXE0TWdPQVhRWTc2NTNGd0ZpdjBXb0YtZ2NvOFdtOTBrRkpEcldwZHdLVlFlLVBMQzBUY21QRmVadU9UMEVfbUIzM0JZbmVzRVMxTERmOEZvc0l4elBkS3FFeWR2dTBCTjVUVndoakJ6ZTkzM1RFQ0hldjRESkptcW1aZWUyMlk0aDlQd3NCT05B?oc=5",
+      "pubDate": "2026-12-24T07:18:11+00:00",
+      "source": "Radar Tarakan",
+      "description": "57 Kasus Ditangani di Bulungan, Pemerintah dan Perguruan Tinggi Perkuat Komitmen Melawan Kekerasan S",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kasus Kekerasan Seksual Sekolah Naik, FIB UI Latih Guru Paham Consent",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPXzdxQ21VVmc1YVBKU25Bc1l0aXhXSU45WTE4N2lSYTVjakR5bWRRZGxaMV9BTmJjaUxkYVdfcWNncDZOMlNrcHZ4SVNNUGhHMHE0UFAyRUFjMVdpdHNHV05ucmV5N1RNTG5BWDAzTkp4UGdzSE9IQzA1cWFpM0VneHNhNUNhTERpUEQ4b2w1ejhkWmhhNEhvTkVQT196TXJ4MklXWGlNNGJnczhNSnAzZWRIanR4NVRHczVFRXNOb0h2NjdE?oc=5",
+      "pubDate": "2026-12-24T06:33:00+00:00",
+      "source": "Medcom.id",
+      "description": "Kasus Kekerasan Seksual Sekolah Naik, FIB UI Latih Guru Paham Consent",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Implementasi UU TPKS, FAMM Indonesia dorong keberanian korban melapor",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0xVczVyRlRSdUR3LUNobHd4TjNOOHF2cERDaW91WWJXU3FJRUFDVTEtdlRFQmM1YzdGZm0yYVpKWHlDUW1ZYXNZS1loVzEyWElaM0V0QnZrcGNzNDN3MVpZTmFJUUN6R25vbm5uUDhCZjE1dWM4NHYtQUxZdjVyRGI2bkp2aEZDU3MzOWZPRGN5ZVIxeW8wNUN3ZnJoeGpRTElUeWw0YUVmdm8yazBaemxhcw?oc=5",
+      "pubDate": "2026-12-23T14:34:01+00:00",
+      "source": "ANTARA News Kaltara",
+      "description": "Implementasi UU TPKS, FAMM Indonesia dorong keberanian korban melapor",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
     {
       "title": "Bulungan Tangani 57 Kasus Kekerasan, Korban Butuh Pendampingan Berkelanjutan",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1p5OUppU3M3SVc1OHlfUzltRUI0UVVqclJfSlJ0MUhkWktEZ0RCcVNiUlE3UEktc0YyZ0t1UWUxTEF6TDY1aWlfQWlGTnc4czgtWFV1cHhjRlNRdVVnZjhvYXJxTkNMMVFsb0p1S3NhbjZuYmtQQlFRQkxUZ0NMRl9GMjl6NVpTUzdNekM1Ym4yWWp5WXNsQ2RLQ1hhRTQ?oc=5",
@@ -649,15 +676,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEpSSlMycXphUUE1SzNPYUFjLTd1YUFjS1pPR0ZFa2pxeVZhbko5bGpZMjRheVRsOEJyRXZnLTkyV0tHeHpaQ2VCVGFjVlpacy12dUd6elI2TkZ4WTdoT0lQQnFzRE0yaURYUi1IejNwYm1QQnJfaVpRR3FCWjJQMnBYZjJacVJxeUliZHBselhtQ1g0dGt4bm56UGJjSEQ5dTFHR0ZwS3BEd0JrOExOSnhB?oc=5",
-      "pubDate": "2026-12-06T08:00:00+00:00",
-      "source": "Riau Online",
-      "description": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd25mTVA3TE96bFlzVlBhYnUwWllOYTd5dnZtRG9ZWUo3M1VxaWUyN0F4QlBfVVdITXVCNHlzRlh2TG1CRzZTQkFtOWxrQ1kwakRwSlpzY2V6X2pLWkVFSElfZy1mdVowVnNKU0xTR19IWkpPM2d0MEJRbkJFWERKSEFQOWFFTlhZTTZIb1RaMld0SjJscEVZd1pEcXJPTVIyZTJHSmhKR2E0ZEJocU9JVXR3?oc=5",
       "pubDate": "2026-12-06T08:00:00+00:00",
@@ -665,6 +683,15 @@
       "description": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEpSSlMycXphUUE1SzNPYUFjLTd1YUFjS1pPR0ZFa2pxeVZhbko5bGpZMjRheVRsOEJyRXZnLTkyV0tHeHpaQ2VCVGFjVlpacy12dUd6elI2TkZ4WTdoT0lQQnFzRE0yaURYUi1IejNwYm1QQnJfaVpRR3FCWjJQMnBYZjJacVJxeUliZHBselhtQ1g0dGt4bm56UGJjSEQ5dTFHR0ZwS3BEd0JrOExOSnhB?oc=5",
+      "pubDate": "2026-12-06T08:00:00+00:00",
+      "source": "Riau Online",
+      "description": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Eks Striker Timnas Indonesia Ditangkap Polisi di Medan Terkait Dugaan Kekerasan Seksual",
@@ -1019,7 +1046,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
