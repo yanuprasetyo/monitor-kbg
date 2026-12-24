@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T13:07:52.860055+00:00",
-  "total": 1096,
+  "updated_at": "2026-12-24T22:26:35.993665+00:00",
+  "total": 1098,
   "stats": {
-    "tpks": 302,
-    "kekerasan_seksual": 507,
+    "tpks": 303,
+    "kekerasan_seksual": 508,
     "kbg": 101,
     "kbgo": 186
   },
@@ -27,6 +27,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Dokumen Kerusuhan Mei 1998 Bukkan Kekerasan Seksual, Data TGPF Jadi Peneguh Sejarah",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZDhRQlExN3pYLWZZbkxfUlZmaHpzbmpIOUFzX2dQMHF1TGtXYi1xalhXdVBvbUVxdUhiejRvNGc0eExXRW5sdWR5a0ExcTdKclM2ZF9JbWY3dWdISXoydmZnT05OXzhEZXlZU0RkbmRRdDVtTVkw?oc=5",
+      "pubDate": "2026-12-24T08:11:42+00:00",
+      "source": "Nahdlatul Wathan Online",
+      "description": "Dokumen Kerusuhan Mei 1998 Bukkan Kekerasan Seksual, Data TGPF Jadi Peneguh Sejarah",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "57 Kasus Ditangani, Pemerintah dan Perguruan Tinggi Perkuat Komitmen Lawan Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNnF2U0FXZ0tNUnU2NWIwWXo1ZEM5VHlCNkNjUHhQT3RhQVJGREtlSFhUVXh3ZmhNekpPc0xHdkU4ZXhfSWdScmRIODVnVXpYVHoyQ0l1eXdkRmZCNU9FWEljUXRjMHlQRXhxYUdmU0p3SThWanFfSVVsVEdIN25FMmZYeGpBLXBjbmlmZm1LV2tMTFpadVZQOFVLeGhIb1llTk1xUmxmZjFiWFAyOXVBeWVOWEttem1qLVNmUFJiaXdEMTB3eG9CYVUyR3U3M05QTm9TOS0zQnJjZWvSAeABQVVfeXFMT0FuTno0YlVmMWJyS2FYS1BxanIteHc1MC1aSW5OTmc2NzgyU0F2UmNlYUlRUjl3dzRzWWdXWkZZel8tN3BMZXFZalU4SC0xVTVaUU1GcnlENDJDeTZnSGYwN21DYWRoWVhTWFZpampSdDBlRnFlY3RYdTJvNnVBOElYaF9WUURvOEhuWldYSF9LejlqSGpGcE41X3h0TWsxYnhNLWh5TlEyQkE5SFFxZGpMMHRqTFB2elFqSmFGTUktUWFqNERNVlBaM243amxNcldqUE1sckN5STRoTEwwX2Y?oc=5",
+      "pubDate": "2026-12-24T07:18:11+00:00",
+      "source": "Radar Tarakan",
+      "description": "57 Kasus Ditangani, Pemerintah dan Perguruan Tinggi Perkuat Komitmen Lawan Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
     {
       "title": "57 Kasus Ditangani di Bulungan, Pemerintah dan Perguruan Tinggi Perkuat Komitmen Melawan Kekerasan S",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjA3QmpDcl9qZ2Job3NPUGgydjVPYU1reEJIeFI0a2VpLUl1Vi05N243SUZEd0tTbXhrdFp6dkFkSllDc1dRMV82YU1IUU1VcXpreU91U01CbEd3LXAyN2R2RUF0MDRjdDlNeWRLMElyajJVVVMtTXhwdldTOHNXb28xb19naFNHREtfdnVTMDhBajh5QWVuUGpXY3ZrWjNSVDd2ZWpOeXZtTVZRV3lyRHlnT3hJUzBRZ3JXRWV4cGZvQWhBMlNfM3Z2U0RRdzBRMDUybUZPUTJ5NVFMUGQyazRYdk45QdIB6wFBVV95cUxPbmNnSW81eFJCeU1YRVFHcEZ3dWlvNFpZYk1BZXNucmU0SFh3MW95ZmM3MVhfR3R3YnowcUNrcG9EdmFWRDFBXzRZY3ZNWjRaZWxkTkdreTR4bE5ObmlkSDYzTXE0TWdPQVhRWTc2NTNGd0ZpdjBXb0YtZ2NvOFdtOTBrRkpEcldwZHdLVlFlLVBMQzBUY21QRmVadU9UMEVfbUIzM0JZbmVzRVMxTERmOEZvc0l4elBkS3FFeWR2dTBCTjVUVndoakJ6ZTkzM1RFQ0hldjRESkptcW1aZWUyMlk0aDlQd3NCT05B?oc=5",
@@ -1046,7 +1064,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
@@ -1396,15 +1414,6 @@
       "keyword_label": "UU TPKS"
     },
     {
-      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
-      "pubDate": "2026-11-25T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSHNXWFFRTWhMbzljMU9jMUhiQkFraFVjUmlNNElOX05LR3p6bi0zaEVubm95TXJHYnpSbXBXbG1Oa3hWb1dacXZQek5pOVp5NTFGUHJ5X2tqZmxfXzZndVlZb3paSXNsNGtMeUdUempyN055QnhmOHdhS0tTV0pkWmV2cnJtVHNzTWVsMFN2cjhtT1ZoRWEyUnp3S3dUUXg2OWJwd0E3eU1IZXR2V2hzTU5wUWc2WUxyS2UwSXVmbW8zWkE0Q1N3ODhIU0tYa3dZWFRGMlVuRHNUbU9wS2ZHLTYxTkFqQ1JabGY2b0U5RFlzYWpZb055cUw5ak5YMGM?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
@@ -1421,6 +1430,15 @@
       "description": "Mahasiswa USM gandeng Karang Taruna Bandarharjo sosialisasi kekerasan berbasis gender",
       "keyword_id": "kbg",
       "keyword_label": "Kekerasan Berbasis Gender"
+    },
+    {
+      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
     },
     {
       "title": "Ombudsman soroti penanganan kasus kekerasan seksual di pesantren",
@@ -7975,6 +7993,15 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeXBfZlFBWlQ5VUIxeFBFZWJ4M0piVGJXd0V1eTN3WkRfSGRRZXZyYlpxdElkclRONE9peTdNYk9wUVp0VEdGa3JLS1dWdEs5enNidEJQLW1MQjFwemFaUS1HTWpfX1hQY2kwWV9LdFNPUS1KanA5cFkyNjRieFJObncxR2pkdlR0Ym1BT1UzM2ZSM2ZNS21UVVYyXzlVeS1NMnU2NzdLdnkzemVoUDRjUFNvUkpGYjByMzUyOU5lZmtpZEZSQS1uMElOZnR3dWdnbUsxZHk2TWxzbUtGVjJwa2ZpVnc4b1hvdWp4Y01fNENXbl93ZU5GYzZRZnl1TGU3Mmt3?oc=5",
+      "pubDate": "2026-06-24T09:56:30+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "DPR: Kasus Penyekapan Wanita di Bandung Tidak Manusiawi, Pelaku Bisa Dijerat UU TPKS",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVudHl1ME82TTRhNG9FVFl6VWotTWtvQ2xac0VUcVpuS044UU5MOXhHdGhKbklHWGJ0RlYwTHN0bWZUVDVKYjdMTzcxcmNiZUdxSlZOcXN3amdYZ1A1bVF3YlJYZmQtNnQwcXo0NE9jVFUxVlM2bkIyaVE3T3pKby1hOEZhTUFVZnpDSVBNYjMyUklWanVsTWtVa0lEZmo1R0lzSFJkSkphSlJBWWFQWFpHR283QlpIdE1WYXVmZ2tpWEpzZUtZVQ?oc=5",
       "pubDate": "2026-06-24T07:59:34+00:00",
@@ -7989,15 +8016,6 @@
       "pubDate": "2026-06-24T07:34:49+00:00",
       "source": "Tempo.co",
       "description": "KemenPPPA Minta Polisi Pakai UU TPKS di Kasus Penyekapan",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeXBfZlFBWlQ5VUIxeFBFZWJ4M0piVGJXd0V1eTN3WkRfSGRRZXZyYlpxdElkclRONE9peTdNYk9wUVp0VEdGa3JLS1dWdEs5enNidEJQLW1MQjFwemFaUS1HTWpfX1hQY2kwWV9LdFNPUS1KanA5cFkyNjRieFJObncxR2pkdlR0Ym1BT1UzM2ZSM2ZNS21UVVYyXzlVeS1NMnU2NzdLdnkzemVoUDRjUFNvUkpGYjByMzUyOU5lZmtpZEZSQS1uMElOZnR3dWdnbUsxZHk2TWxzbUtGVjJwa2ZpVnc4b1hvdWp4Y01fNENXbl93ZU5GYzZRZnl1TGU3Mmt3?oc=5",
-      "pubDate": "2026-06-24T07:00:00+00:00",
-      "source": "Komnas Perempuan",
-      "description": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
