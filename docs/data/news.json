@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T12:57:57.779585+00:00",
-  "total": 1098,
+  "updated_at": "2026-12-25T22:24:59.249086+00:00",
+  "total": 1099,
   "stats": {
     "tpks": 303,
-    "kekerasan_seksual": 508,
+    "kekerasan_seksual": 509,
     "kbg": 101,
     "kbgo": 186
   },
@@ -27,6 +27,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "KPAI: Aduan perundungan dan kekerasan seksual capai 40 persen",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbnh3UG9DYWpOWjFfcVFHdUFPNnFsRmp3ZWdSdWkyeVc2X1lHYjY0OTdPYTdSLVRnOU52NHJGQjRvREZ4WG9UQVZhUDdVRnFhcXpMcURCeGpkbmxVZVMyS3NkaVFMcTNyVXkyLWRmSHRWYk5UVkx2aHBuazBtM2xmT0tTUWszalJqWUw1WThadi15UUNGZkoyRnV0bEJ5UjAtRWo3TWI5a9IBrAFBVV95cUxNVm9raHphWk9iYVhJTEViQ3Y4OC1uVVRLMkpleElaYjlkZ0h3bjEyNzB3bE15T0UzekFTVjZ1cXg4MExKLXVOdzZ1Vk5rTVhvOUZkMWtzblRVa2paem1rdkJjbTJFMVd3TVp4dU1RakltQl9OZk1UbHBvVjJOOWxFLTBmdHBFUnE4NW11WnhJSEV0TFVhX04yV1JETzVHVzFFS0RMbFNSTktVMGhB?oc=5",
+      "pubDate": "2026-12-25T12:53:57+00:00",
+      "source": "Antara News jatim",
+      "description": "KPAI: Aduan perundungan dan kekerasan seksual capai 40 persen",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Dokumen Kerusuhan Mei 1998 Bukkan Kekerasan Seksual, Data TGPF Jadi Peneguh Sejarah",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZDhRQlExN3pYLWZZbkxfUlZmaHpzbmpIOUFzX2dQMHF1TGtXYi1xalhXdVBvbUVxdUhiejRvNGc0eExXRW5sdWR5a0ExcTdKclM2ZF9JbWY3dWdISXoydmZnT05OXzhEZXlZU0RkbmRRdDVtTVkw?oc=5",
@@ -1414,6 +1423,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUs2d3FGRDhia3ZLVi1CYjU1ZkphSlRaTlZWRXUzaUNtOXJLTTZrbjExcGVGVUpfVEY3bm9uTGlGSlZQdFNZVGI0MFFKU25jRGhGVjRhNVFNLUE1SnlBbkRqX3pqQVVKQ01hcTUzTDVZOVcyY0hQU0loYWVnOGw3X1ZUV092c0JjSGdNQ2w5a2tHaEwyWUUyeFJaWjFaWjlhemQyYzdiT1U0enBxLUk2eThuemxhUjFkTFAxNExyZkhtall0VkhrZnhfWWhUMlFDNFZpTk9ubGZVYjB1Q3hTOTc5cHl4Mi1nNU41dzczOTk?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
@@ -1439,15 +1457,6 @@
       "description": "Relasi Kuasa Asimetris di Ruang Digital: Analisis Kriminologis Kejahatan Berbasis Gender Online (KBGO) dan Respons Penegakan Hukum Siber Polri | Tribrata News Polda Jambi",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
-      "pubDate": "2026-11-25T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "Ombudsman soroti penanganan kasus kekerasan seksual di pesantren",
