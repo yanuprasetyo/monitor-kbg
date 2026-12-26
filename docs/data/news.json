@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:19:37.400790+00:00",
+  "updated_at": "2026-12-26T21:18:55.912617+00:00",
   "total": 1099,
   "stats": {
     "tpks": 303,
@@ -27,15 +27,6 @@
     }
   ],
   "articles": [
-    {
-      "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
-      "pubDate": "2026-12-26T10:22:06+00:00",
-      "source": "Tribratanews",
-      "description": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
     {
       "title": "KPAI: Aduan perundungan dan kekerasan seksual capai 40 persen",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbnh3UG9DYWpOWjFfcVFHdUFPNnFsRmp3ZWdSdWkyeVc2X1lHYjY0OTdPYTdSLVRnOU52NHJGQjRvREZ4WG9UQVZhUDdVRnFhcXpMcURCeGpkbmxVZVMyS3NkaVFMcTNyVXkyLWRmSHRWYk5UVkx2aHBuazBtM2xmT0tTUWszalJqWUw1WThadi15UUNGZkoyRnV0bEJ5UjAtRWo3TWI5a9IBrAFBVV95cUxNVm9raHphWk9iYVhJTEViQ3Y4OC1uVVRLMkpleElaYjlkZ0h3bjEyNzB3bE15T0UzekFTVjZ1cXg4MExKLXVOdzZ1Vk5rTVhvOUZkMWtzblRVa2paem1rdkJjbTJFMVd3TVp4dU1RakltQl9OZk1UbHBvVjJOOWxFLTBmdHBFUnE4NW11WnhJSEV0TFVhX04yV1JETzVHVzFFS0RMbFNSTktVMGhB?oc=5",
@@ -168,6 +159,15 @@
       "pubDate": "2026-12-21T06:05:44+00:00",
       "source": "Teras.id",
       "description": "Jalan Berliku Korban Kekerasan Seksual di Tempat Kerja Bandung | Bandung Bergerak",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
+      "pubDate": "2026-12-21T02:12:24+00:00",
+      "source": "Tribratanews",
+      "description": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
@@ -379,11 +379,11 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "title": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHcycWFRMGloZGs0M3lodWVqNTFPSjgwWkRBSDZuYk92T0hEUWY1RllIWlV0d055dHRpZllFdG1IQXlsMDRwclZMbi01RldGRS1Tb1B3TVMzdkJSeU51UGFkYVpDc3lkcDNEb1FiVUpORllhVkxlMXlsdHRhREhtLUtSWkMtNUZ5?oc=5",
-      "pubDate": "2026-12-14T08:00:00+00:00",
+      "pubDate": "2026-12-14T04:08:05+00:00",
       "source": "Magdalene.co",
-      "description": "Potret KBGO di Kepulauan Indonesia: Jarang Tersorot, Minim Akses Penanganan",
+      "description": "Fakta KBGO di Wilayah Kepulauan Indonesia",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
@@ -1073,7 +1073,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
