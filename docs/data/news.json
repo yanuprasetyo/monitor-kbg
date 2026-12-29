@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:26:23.961744+00:00",
+  "updated_at": "2026-12-29T14:27:00.266764+00:00",
   "total": 1099,
   "stats": {
     "tpks": 303,
@@ -7,7 +7,7 @@
     "kbg": 101,
     "kbgo": 186
   },
-  "new_this_fetch": 45,
+  "new_this_fetch": 60,
   "keywords": [
     {
       "id": "tpks",
@@ -523,15 +523,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJKdGpOMWEycGZ2bVpYNGVZazhieVF0ZXk0T2Rrb05SZHlnR2I0VEdUVXVXR0RVVEdBa29rdjl3Rjc0NmxRVDJ2alRveWM2a2ozbHg2b2d4X2tZTGlHTEs5eDZjcThpSW9pVHVkLUJzYS1NNzlaMm5Rblgwa18xTktKNGlhSTg4LXRkd1k2WjVJNjk3VVpjRzM1Ty1CdmFDY0hoTllOX2J4dw?oc=5",
-      "pubDate": "2026-12-09T08:00:00+00:00",
-      "source": "Bimakini",
-      "description": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnREJaSTd3RVZIS3JLRVp2eHlndWF5am5weWhVVzNmcEZSRDZjZEQyQXpTcWJUX0k3VFZZcmZhNlp1X202WnVCYXIzZ3Z1empMeWVmQzBpNU9XMmp1ZDhZNjZRR1I5NEdDQlFyM21KcTJVclFlanJBQi13?oc=5",
       "pubDate": "2026-12-09T08:00:00+00:00",
@@ -539,6 +530,15 @@
       "description": "5 Tahun UU TPKS, Ruang Aman Dimulai dari Keluarga",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJKdGpOMWEycGZ2bVpYNGVZazhieVF0ZXk0T2Rrb05SZHlnR2I0VEdUVXVXR0RVVEdBa29rdjl3Rjc0NmxRVDJ2alRveWM2a2ozbHg2b2d4X2tZTGlHTEs5eDZjcThpSW9pVHVkLUJzYS1NNzlaMm5Rblgwa18xTktKNGlhSTg4LXRkd1k2WjVJNjk3VVpjRzM1Ty1CdmFDY0hoTllOX2J4dw?oc=5",
+      "pubDate": "2026-12-09T08:00:00+00:00",
+      "source": "Bimakini",
+      "description": "Peringatan 16 HAKTP 2026: Dari Sangkep ke Aksi, Semua Pihak Harus Bergerak Bersama",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Korban Pencabulan Eks Timnas Indonesia 2 Orang, Siswi SMP-SMA di Medan",
@@ -1423,6 +1423,15 @@
       "keyword_label": "UU TPKS"
     },
     {
+      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
+      "pubDate": "2026-11-25T08:00:00+00:00",
+      "source": "Kemen PPPA",
+      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Temukan Maladministrasi Pencegahan dan Penanganan Kekerasan Seksual di Pesantren, Ombudsman RI: Negara Wajib Hadir Lindungi Santri",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUs2d3FGRDhia3ZLVi1CYjU1ZkphSlRaTlZWRXUzaUNtOXJLTTZrbjExcGVGVUpfVEY3bm9uTGlGSlZQdFNZVGI0MFFKU25jRGhGVjRhNVFNLUE1SnlBbkRqX3pqQVVKQ01hcTUzTDVZOVcyY0hQU0loYWVnOGw3X1ZUV092c0JjSGdNQ2w5a2tHaEwyWUUyeFJaWjFaWjlhemQyYzdiT1U0enBxLUk2eThuemxhUjFkTFAxNExyZkhtall0VkhrZnhfWWhUMlFDNFZpTk9ubGZVYjB1Q3hTOTc5cHl4Mi1nNU41dzczOTk?oc=5",
       "pubDate": "2026-11-25T08:00:00+00:00",
@@ -1448,15 +1457,6 @@
       "description": "Relasi Kuasa Asimetris di Ruang Digital: Analisis Kriminologis Kejahatan Berbasis Gender Online (KBGO) dan Respons Penegakan Hukum Siber Polri | Tribrata News Polda Jambi",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWE5ybGp2MlBEdUludmJJa2xNVXlwQ0JGbEZoaVBvX1d2TnJoZjQ4eHEwRVRmV0g5UEI0SDBaMVFBc3dBWUtiMDI0M1RYWDFGRFhBSVFMWGJwOG1tU2ZuNElGQWpJZ290b1VScXYzaGFVVmkzS3VkazhVbEh0MU9sMmM2OFZKWjAwSEh5TDRydHJIX2tmaHZkYk1RWE1oQ3VvX3VIdWRYS3AxSUg2ZXVHQmc4R254a1hfbG9z?oc=5",
-      "pubDate": "2026-11-25T08:00:00+00:00",
-      "source": "Kemen PPPA",
-      "description": "Kick-off 16 HAKtP, Kemen PPPA Refleksikan Empat Tahun Implementasi UU TPKS",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "Ombudsman soroti penanganan kasus kekerasan seksual di pesantren",
@@ -1721,7 +1721,7 @@
     },
     {
       "title": "Dua perempuan yang pertemukan korban ke Bupati Kupang jadi tersangka kasus kekerasan seksual – Bagaimana kronologinya?",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQVVFcHBUd0VPTTNobzJVa1oyX0Nnd3pGb3pFTkJibl93VGR6RFU5QXNRTUdPN3ZreEQwSjRyT0lnbktEcjRITmpOR2xsMXBZS3JRMFBTakp5WTNQS0dUbjBB0gFnQVVfeXFMTTRpdDBfV19uSWVRVTJYcEhZenVzRFlwbDd2bU1PWUdYbnRpajdZSGcyblhMU3BiazFIa0lfWjdueGxMbnFrc2dlTG02VzBpTGNkUDZUeGsxUmxqZGFYRWVKRE1GZnE0NA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQVVFcHBUd0VPTTNobzJVa1oyX0Nnd3pGb3pFTkJibl93VGR6RFU5QXNRTUdPN3ZreEQwSjRyT0lnbktEcjRITmpOR2xsMXBZS3JRMFBTakp5WTNQS0dUbjBB?oc=5",
       "pubDate": "2026-11-16T08:00:00+00:00",
       "source": "BBC",
       "description": "Dua perempuan yang pertemukan korban ke Bupati Kupang jadi tersangka kasus kekerasan seksual – Bagaimana kronologinya?",
@@ -3529,6 +3529,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
+      "pubDate": "2026-09-29T07:00:00+00:00",
+      "source": "UIN Syarif Hidayatullah Jakarta",
+      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Belasan orang korban kekerasan seksual di Ponpes Abul Barokat NTB bersuara – 'Sudah sangat lama memendam sendiri sampai hampir bunuh diri'",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR1JwNVVacl9yaEtuRmZDZXVzQUlzb0JCV1RQZ001aWY4RGdKSXMyZ2Y1U2FWN0hqT3M3SzFQWXg5S0JlT2l3MUJwVWFJcG1TZjZnbnJqRVBpV2VIUENsOEN30gFnQVVfeXFMTlRwQVY1WmNDaXg5RllOeG14WUpXYlA1Ymstdm9Sbkdvd3N0OFd0Q2pMTFN3TUgzZ1dlbUh2WVBvS2dxekd5WFN4azNqckphbU1vQTMxajdZQ3hTRnlZc2d2d0N2Ymgyaw?oc=5",
       "pubDate": "2026-09-29T07:00:00+00:00",
@@ -3545,15 +3554,6 @@
       "description": "Tanggapi Laporan KBGO, UGM Pastikan Penanganan Serius dan Transparan",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
-      "title": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjaW1XTDdYQW82ZUJQNXNkenFPMVVUWHFFOHMtcnl4NF8wRG4zTDdpcnVTTlZlcWI5TzNSSkU1c20xdWNtT01Gbmd4ODlaeHE2bnRBMU1mWUVWX2lDNW5INHpWN0tBQVMzbmw3LWIxVUxZT0Ruc0tiRWtzcw?oc=5",
-      "pubDate": "2026-09-29T07:00:00+00:00",
-      "source": "UIN Syarif Hidayatullah Jakarta",
-      "description": "Edukasi dan Penanganan Tindak Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "FT UGM Nonaktifkan 10 Mahasiswa Terlibat Percakapan Cabul Grup Chat",
