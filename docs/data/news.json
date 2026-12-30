@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T23:00:03.010148+00:00",
-  "total": 1099,
+  "updated_at": "2026-12-30T04:43:22.938904+00:00",
+  "total": 1102,
   "stats": {
-    "tpks": 303,
-    "kekerasan_seksual": 509,
+    "tpks": 304,
+    "kekerasan_seksual": 511,
     "kbg": 101,
     "kbgo": 186
   },
-  "new_this_fetch": 45,
+  "new_this_fetch": 60,
   "keywords": [
     {
       "id": "tpks",
@@ -27,6 +27,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "KPAI Tegaskan Tidak Ada Toleransi terhadap Normalisasi Kekerasan Seksual Anak",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzNWRU5NSTZ2b1Y0UnJueVpDalVjQ3RFaXB0aWlhRy1ZODNNRDFfUXFOU3pBdmNmSkthVlVIc1N0cjJITzNTV0JNQzRaSzdaNWZwVnFYaW9XRkRmMmlSQVNaUmZLZmljU1hSSGlsVlhzX3hudndTc25NbUhpMmM4YmdRdEVYaFRobTFYUjRGbG5wSWR0R1dMT0l0OUNjenRjZEZvSldsTG9FLWY4Q1RRNTdkQmJOdGt3WUhuMWx4VQ?oc=5",
+      "pubDate": "2026-12-30T02:24:25+00:00",
+      "source": "TVRI News",
+      "description": "KPAI Tegaskan Tidak Ada Toleransi terhadap Normalisasi Kekerasan Seksual Anak",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Dakwah Melawan Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTGI0VGZtbEFROTFGbFhhLTRTeFoxRWh5bUM5SGxUWEtsTlE3Q2s5dllPSFNxS2RKZGd0a1piTVRRMUJuaHkzR3dOdDBvQkRhZVpBTnFRaGZaOG5zdWhKTXZrRENtNVBiZzZjSGw4Q3FEYVJ2ZnJ3anZxOEY0dmFxYTRTWUN4VnVJWmowMkNzYnlaNDVfNW9Kb2FwQQ?oc=5",
+      "pubDate": "2026-12-30T01:43:00+00:00",
+      "source": "TIMES Indonesia",
+      "description": "Dakwah Melawan Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Editorial Media Indonesia: Jangan Normalisasi Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnFXOHhLNUNHSGVtVE0zYU1MWFluM05pN1YyQ2lIZVQ5MTdoMDdZZUNkZkFXc29BTmF2NGtLTV9pd1JveE95ZnQyZmRBV250bVlhNGZQem5zWFVRWmd1dzBTaUFHeUZQSmtrUV9QVU53T2lBdmVJdW9uQU1jSkdiZzZBUTdKSkdGUW1mNGJFTnhpQnM5bzRMWlhuSXFxNm40TFpiaFJpMA?oc=5",
+      "pubDate": "2026-12-29T22:15:38+00:00",
+      "source": "MetroTVNews.com",
+      "description": "Editorial Media Indonesia: Jangan Normalisasi Kekerasan Seksual",
+      "keyword_id": "kekerasan_seksual",
+      "keyword_label": "Kekerasan Seksual"
+    },
     {
       "title": "Kabareskrim Polri: Pria Korban Kekerasan Seksual Sebaiknya Tidak Malu Melapor",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFpUb2dxU2NHOVNmWjJpeVN2alM2RkVzN2dTOXV6LU1INEc4QnExOEZFa3dtd0F3eUZKR1VwbDhIQU50N2V2dHR4dHBCTlY3eVo5dVVlZ2p1UGQzSVBYM3ZITldOU0NSLXBFV1FGVmNQYmZMa3NxaFluQkduMWZwZWlONTFzejREcjduOWJaQ1BQV0swRXFHQ2lBcHU5TVFTVXdaODJvVWM5MGkzQ1RIcDNlU0sxTnlv?oc=5",
@@ -1073,7 +1100,7 @@
     },
     {
       "title": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1d3ck5JcXM3eVE3aW9HSWVQS0lzYkVHT3BMSXhXR2M3RUxWRTBRekIyMjNtalZLSWg2QWtHQl90MEkzVVV2U2IwWndnSU9kLUJ2RG1mTjdsTDBkZFgzRW8tTXVBUFRSUFMtTHpvX2xPVGVLMUF4akxDZS1IN1ptU0NCczVWMVJneURwSkxOUFp2TnRSNG5qLVhPQUlHYUl6MmJTWU14TXNSdFQ1UlHSAbMBQVVfeXFMTXB3cUxGZ2wwWmU1VzBlc25lQ1FHT0JGbHJfSWo0SFNJT0dCNHVKOF9xeGQxUW1ZWXlVNDI5N3NVNG1YSjZlX1lpSkNqdVk2QS1qWWk4LTQtbDhfMTFkTVVOXzgyTWFDSnpqYmVpNTE4UExnWVNWMjZHNGdpdmo3VXBDSkE5dFNDWEdRNU1JT0h3cmM1VURNMDRDQWgzdGhMMVpmZzBjWWZEdTA3c0NQSnVqaWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3NuTVhWRFVLdndIUFFRRkdoVmlWSXRLQXV4ZUZFdlFQOGtNRjdNZ0RBSm15SFlBQzVGR1hPRklaQ1dlRFhRZGV6T0w4bEtZcDRWdUYtb05kNXVUN0lYaV9iWmlIT0ZhUFV3aDhCakduVGlzNFhQMl9SZkEyWlJiOFNXWElELVBfdlVCU1pWOWV3blRJWXd2MUlhWmh1QUg5SS1waUtfak5XZ2xnRk5EV2twd9IBuAFBVV95cUxPQTlSMkZ2RFRMOWV5cG1lTF9OWFZjTHplWDJDUUhwTFFJanEtY3ZhSmxlNFJZcHZFMXJBcHNwSkt6amlQMTNoanlIUGk1S0k4SGxXR0dFaUdGdVpHaDBqaklWZmNaWGI5bUpEQVhPdmlLbkdpSE5tSWl6b29vMmM4WDVVakxMZjNUcDlyWmwyZHYwMnE3R3g2dXNXVUtBTHBSQ09IX3NNUUJZNWtIdGhuejNlT3U0Qm9B?oc=5",
       "pubDate": "2026-11-28T08:00:00+00:00",
       "source": "NU Online",
       "description": "KBGO di Wilayah Kepulauan, Korban Hadapi Hambatan Pelaporan dan Akses Keadilan",
