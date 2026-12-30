@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T04:43:22.938904+00:00",
-  "total": 1102,
+  "updated_at": "2026-12-30T13:34:22.732444+00:00",
+  "total": 1103,
   "stats": {
-    "tpks": 304,
+    "tpks": 305,
     "kekerasan_seksual": 511,
     "kbg": 101,
     "kbgo": 186
   },
-  "new_this_fetch": 60,
+  "new_this_fetch": 45,
   "keywords": [
     {
       "id": "tpks",
@@ -28,9 +28,18 @@
   ],
   "articles": [
     {
+      "title": "Kemen PPPA: Objektifikasi Seksual Anak Tak Bisa Dianggap Candaan",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVBXWW1aWXduNXlaQ1N2SkNaUU50dy12cjhScFdLRFlZTDNST0w0ZTRUd2ZjZlJNUnFXbEppc0RNd25ScmJEZXY0OWNBRU1iTHNGR2luZHBXazdaUTNzTnlncEphMS1PODNOaXZlaVFPMTdnYUlNMFNwTC1XVXh4eHJCdjZQLXNpY2hCQUNKZkc0dUwtaXdnUVJEbXNRY2R2OHc?oc=5",
+      "pubDate": "2026-12-30T13:15:00+00:00",
+      "source": "jurnas.com",
+      "description": "Kemen PPPA: Objektifikasi Seksual Anak Tak Bisa Dianggap Candaan",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "KPAI Tegaskan Tidak Ada Toleransi terhadap Normalisasi Kekerasan Seksual Anak",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzNWRU5NSTZ2b1Y0UnJueVpDalVjQ3RFaXB0aWlhRy1ZODNNRDFfUXFOU3pBdmNmSkthVlVIc1N0cjJITzNTV0JNQzRaSzdaNWZwVnFYaW9XRkRmMmlSQVNaUmZLZmljU1hSSGlsVlhzX3hudndTc25NbUhpMmM4YmdRdEVYaFRobTFYUjRGbG5wSWR0R1dMT0l0OUNjenRjZEZvSldsTG9FLWY4Q1RRNTdkQmJOdGt3WUhuMWx4VQ?oc=5",
-      "pubDate": "2026-12-30T02:24:25+00:00",
+      "pubDate": "2026-12-30T02:17:00+00:00",
       "source": "TVRI News",
       "description": "KPAI Tegaskan Tidak Ada Toleransi terhadap Normalisasi Kekerasan Seksual Anak",
       "keyword_id": "tpks",
