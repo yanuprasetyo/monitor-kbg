@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:34:22.732444+00:00",
+  "updated_at": "2026-12-30T23:53:38.119711+00:00",
   "total": 1103,
   "stats": {
     "tpks": 305,
@@ -7,7 +7,7 @@
     "kbg": 101,
     "kbgo": 186
   },
-  "new_this_fetch": 45,
+  "new_this_fetch": 60,
   "keywords": [
     {
       "id": "tpks",
@@ -424,6 +424,15 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
+      "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan - ANTARA News Kalimantan Timur",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlBWSlV4UnZqRGhBa0l2UjJDM1BGT3MySllBZ3htT3VhaGhVcm93Q1NnZGsxdlpiNVQ3LTV4WXVwck1JQ1RBRHZveGZHNDlRbVctaGRRMFJPZW9qSGI4bmZjX1BtSGZkbHQxTjRmVGdTTTQ4Zk92RjhqZk9MNmpvRGJ5Y1R3LS0zRU9WRWxpcy04UDJ6T0FTTGdXSE00VGdjcEJHM9IBqgFBVV95cUxNOU4ydXBnNGQwVGZhbTltX2ZLc1l3YXNtSm43dm5HVEZfZFNkUV9nNDFUMURETkNYOHpxWEVGUm5FekV0OHZFZVkzS0FGcE1Tbmplamgwc2FjcXB6YjhrRk1YX1NrTjUyMGU4NlExOTlSVjZteFRuOFNWUVlHZmtUMDFKdHN0Y3ROeWYxalF1dGJCSFFMdHNjMC1SNzRmZFFhbGZDZlV3eFdaZw?oc=5",
+      "pubDate": "2026-12-14T08:00:00+00:00",
+      "source": "Berita Terkini Kalimantan Timur",
+      "description": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan ANTARA News Kalimantan Timur",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
       "title": "85% Jurnalis Perempuan di Indonesia Pernah Alami Kekerasan, Perlindungan di Lingkungan Kerja Masih Lemah",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEx0QkM3QTlpVF9TbGVGS3lRLWZidnZDdnNGVTE3T0JSX09GN0hmWXE3SGZfZ2FIMkI3eld0bDdsQ0o1OFJFYUVxa1I3bTFhbHpibnNoRE1IVUtpZFpySEU5SEs4X094d1lSaWRHcEJhUGZHMng4NzgtNzJqLU96OGxoRlEwOUFzVExSZ0xBVUVfcTF1blk1ZWhDLWl1M0tLeVlmTQ?oc=5",
       "pubDate": "2026-12-14T02:44:29+00:00",
@@ -440,15 +449,6 @@
       "description": "Perkuat UU Pelindungan Ketenagakerjaan 2026, Kemnaker Wajibkan Perusahaan Terapkan Zero Tolerance Kekerasan Seksual",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
-    },
-    {
-      "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan - ANTARA News Kalimantan Timur",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlBWSlV4UnZqRGhBa0l2UjJDM1BGT3MySllBZ3htT3VhaGhVcm93Q1NnZGsxdlpiNVQ3LTV4WXVwck1JQ1RBRHZveGZHNDlRbVctaGRRMFJPZW9qSGI4bmZjX1BtSGZkbHQxTjRmVGdTTTQ4Zk92RjhqZk9MNmpvRGJ5Y1R3LS0zRU9WRWxpcy04UDJ6T0FTTGdXSE00VGdjcEJHM9IBqgFBVV95cUxNOU4ydXBnNGQwVGZhbTltX2ZLc1l3YXNtSm43dm5HVEZfZFNkUV9nNDFUMURETkNYOHpxWEVGUm5FekV0OHZFZVkzS0FGcE1Tbmplamgwc2FjcXB6YjhrRk1YX1NrTjUyMGU4NlExOTlSVjZteFRuOFNWUVlHZmtUMDFKdHN0Y3ROeWYxalF1dGJCSFFMdHNjMC1SNzRmZFFhbGZDZlV3eFdaZw?oc=5",
-      "pubDate": "2026-12-14T00:13:56+00:00",
-      "source": "Berita Terkini Kalimantan Timur",
-      "description": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan ANTARA News Kalimantan Timur",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "PPA: Ancaman KBGO di Kaltim tercatat capai 14 kasus sebulan",
@@ -8038,15 +8038,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeXBfZlFBWlQ5VUIxeFBFZWJ4M0piVGJXd0V1eTN3WkRfSGRRZXZyYlpxdElkclRONE9peTdNYk9wUVp0VEdGa3JLS1dWdEs5enNidEJQLW1MQjFwemFaUS1HTWpfX1hQY2kwWV9LdFNPUS1KanA5cFkyNjRieFJObncxR2pkdlR0Ym1BT1UzM2ZSM2ZNS21UVVYyXzlVeS1NMnU2NzdLdnkzemVoUDRjUFNvUkpGYjByMzUyOU5lZmtpZEZSQS1uMElOZnR3dWdnbUsxZHk2TWxzbUtGVjJwa2ZpVnc4b1hvdWp4Y01fNENXbl93ZU5GYzZRZnl1TGU3Mmt3?oc=5",
-      "pubDate": "2026-06-24T09:56:30+00:00",
-      "source": "Komnas Perempuan",
-      "description": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
-    },
-    {
       "title": "DPR: Kasus Penyekapan Wanita di Bandung Tidak Manusiawi, Pelaku Bisa Dijerat UU TPKS",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVudHl1ME82TTRhNG9FVFl6VWotTWtvQ2xac0VUcVpuS044UU5MOXhHdGhKbklHWGJ0RlYwTHN0bWZUVDVKYjdMTzcxcmNiZUdxSlZOcXN3amdYZ1A1bVF3YlJYZmQtNnQwcXo0NE9jVFUxVlM2bkIyaVE3T3pKby1hOEZhTUFVZnpDSVBNYjMyUklWanVsTWtVa0lEZmo1R0lzSFJkSkphSlJBWWFQWFpHR283QlpIdE1WYXVmZ2tpWEpzZUtZVQ?oc=5",
       "pubDate": "2026-06-24T07:59:34+00:00",
@@ -8061,6 +8052,15 @@
       "pubDate": "2026-06-24T07:34:49+00:00",
       "source": "Tempo.co",
       "description": "KemenPPPA Minta Polisi Pakai UU TPKS di Kasus Penyekapan",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
+      "title": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeXBfZlFBWlQ5VUIxeFBFZWJ4M0piVGJXd0V1eTN3WkRfSGRRZXZyYlpxdElkclRONE9peTdNYk9wUVp0VEdGa3JLS1dWdEs5enNidEJQLW1MQjFwemFaUS1HTWpfX1hQY2kwWV9LdFNPUS1KanA5cFkyNjRieFJObncxR2pkdlR0Ym1BT1UzM2ZSM2ZNS21UVVYyXzlVeS1NMnU2NzdLdnkzemVoUDRjUFNvUkpGYjByMzUyOU5lZmtpZEZSQS1uMElOZnR3dWdnbUsxZHk2TWxzbUtGVjJwa2ZpVnc4b1hvdWp4Y01fNENXbl93ZU5GYzZRZnl1TGU3Mmt3?oc=5",
+      "pubDate": "2026-06-24T07:00:00+00:00",
+      "source": "Komnas Perempuan",
+      "description": "Instrumen Pemantauan Pelaksanaan Pencegahan dan Pemenuhan Hak Korban Tindak Pidana Kekerasan Seksual (TPKS)",
       "keyword_id": "tpks",
       "keyword_label": "UU TPKS"
     },
