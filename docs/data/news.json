@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:38:26.331451+00:00",
+  "updated_at": "2027-01-02T12:56:00.634622+00:00",
   "total": 1105,
   "stats": {
     "tpks": 305,
@@ -66,7 +66,7 @@
     {
       "title": "Dakwah Melawan Kekerasan Seksual",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTGI0VGZtbEFROTFGbFhhLTRTeFoxRWh5bUM5SGxUWEtsTlE3Q2s5dllPSFNxS2RKZGd0a1piTVRRMUJuaHkzR3dOdDBvQkRhZVpBTnFRaGZaOG5zdWhKTXZrRENtNVBiZzZjSGw4Q3FEYVJ2ZnJ3anZxOEY0dmFxYTRTWUN4VnVJWmowMkNzYnlaNDVfNW9Kb2FwQQ?oc=5",
-      "pubDate": "2026-12-30T01:43:00+00:00",
+      "pubDate": "2026-12-30T01:47:03+00:00",
       "source": "TIMES Indonesia",
       "description": "Dakwah Melawan Kekerasan Seksual",
       "keyword_id": "kekerasan_seksual",
@@ -649,6 +649,15 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
+      "title": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2xDS3p1QzBSUnRtakJTMzBxNk0za3pZY0hhZml0R1M4dFZZQjRIN1pLRmN2SHBZTEp1NGozX1lyeU1WdDRoTWQzSzBrTlN6anFaeG5nS1diYUdTSVE3R0tid3Niamt6QzhzUF9tZG9vVFZtUFVPWjRnT3R1ZGQ0YVNZazl4RnUtTHhsNlk0YnpEdEZWenhKdlZsZldpT1E4ay00amw1UzRYemp1NHlGOGpJZTQ2QVhCZ08tWHFBaGM5UURxeHNNS2cxZ0ZxbkFiMlA5RVFwLUJGSXZYVVR3bVhNOUVBRWdj?oc=5",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "source": "Komisi Yudisial",
+      "description": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
+      "keyword_id": "tpks",
+      "keyword_label": "UU TPKS"
+    },
+    {
       "title": "Pemenuhan Hak Korban Kekerasan Seksual Butuh Langkah Progresif",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTENjVlJNdHFqYnUxZGpubU51bkVBZ0xJLXUyYkhYYzZQSEJpb1JWNl9Ja3pFUTlXMVBRZ2VwRkJMbUZzRW1rclJmdHJHX3hvWjRDWkJYdzdjcEJhUHVmV2FhV2hRWUZfR0xBM0xiRm1qcFNJTlV4dkhFVzNBZTlFN3NHQ3BNYVRZNmpfb2ZITVJvalloSS1qcHdMd3FfU0xiRm5FRUpDdXd6SHdIWC1EMWZBZUV0bmRnc2RyX05nMA?oc=5",
       "pubDate": "2026-12-08T08:00:00+00:00",
@@ -665,15 +674,6 @@
       "description": "Riset Indonesia-Australia: Korban kekerasan seksual berani melapor jika percaya pada kampus",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
-    },
-    {
-      "title": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmVfRkxBTjEzQ0hOMDdfa0RWVk53TnpIU2M0VTcxYzJjSG9NZkpIX0N4SG01enVWd1QxRVRrdEVaYVlReUNrZFFLcHB1a203ejUwMi03VXkwcjl2bXc5dDdHUUozam5HSFpKUHdzQ1UyX3VVN25PM1ZGV1lINmp5cG9uaW1RWmZGb3ZsRWN3RmdYTTlZbDI4RGpGR1hZOEhwQkVWZjlsOTlCbHNBMnN6aHBGQ0dlTGZ1ZXFLbnlQbGlkM2haSU82NHRIOG1pa3REZkJzVkRlc2ZXYk1IdlQ3ZW9iRQ?oc=5",
-      "pubDate": "2026-12-08T08:00:00+00:00",
-      "source": "Komisi Yudisial",
-      "description": "KY Dorong Penguatan Peradilan Berperspektif Korban dalam Penanganan Perkara Kekerasan Seksual",
-      "keyword_id": "tpks",
-      "keyword_label": "UU TPKS"
     },
     {
       "title": "Jangan Biarkan Korban Kekerasan Seksual Anak Diintimidasi, Penyidik Diminta Libatkan KPAI dan LPSK",
@@ -757,15 +757,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEpSSlMycXphUUE1SzNPYUFjLTd1YUFjS1pPR0ZFa2pxeVZhbko5bGpZMjRheVRsOEJyRXZnLTkyV0tHeHpaQ2VCVGFjVlpacy12dUd6elI2TkZ4WTdoT0lQQnFzRE0yaURYUi1IejNwYm1QQnJfaVpRR3FCWjJQMnBYZjJacVJxeUliZHBselhtQ1g0dGt4bm56UGJjSEQ5dTFHR0ZwS3BEd0JrOExOSnhB?oc=5",
-      "pubDate": "2026-12-06T08:00:00+00:00",
-      "source": "Riau Online",
-      "description": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seks",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd25mTVA3TE96bFlzVlBhYnUwWllOYTd5dnZtRG9ZWUo3M1VxaWUyN0F4QlBfVVdITXVCNHlzRlh2TG1CRzZTQkFtOWxrQ1kwakRwSlpzY2V6X2pLWkVFSElfZy1mdVowVnNKU0xTR19IWkpPM2d0MEJRbkJFWERKSEFQOWFFTlhZTTZIb1RaMld0SjJscEVZd1pEcXJPTVIyZTJHSmhKR2E0ZEJocU9JVXR3?oc=5",
       "pubDate": "2026-12-06T08:00:00+00:00",
@@ -773,6 +764,15 @@
       "description": "Edan Sepur Kampanyekan Transportasi Umum Aman dan Bebas Kekerasan Seks",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEpSSlMycXphUUE1SzNPYUFjLTd1YUFjS1pPR0ZFa2pxeVZhbko5bGpZMjRheVRsOEJyRXZnLTkyV0tHeHpaQ2VCVGFjVlpacy12dUd6elI2TkZ4WTdoT0lQQnFzRE0yaURYUi1IejNwYm1QQnJfaVpRR3FCWjJQMnBYZjJacVJxeUliZHBselhtQ1g0dGt4bm56UGJjSEQ5dTFHR0ZwS3BEd0JrOExOSnhB?oc=5",
+      "pubDate": "2026-12-06T08:00:00+00:00",
+      "source": "Riau Online",
+      "description": "Komnas Perempuan Catat 376.529 Kasus Kekerasan hingga 2026",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Eks Striker Timnas Indonesia Ditangkap Polisi di Medan Terkait Dugaan Kekerasan Seksual",
@@ -3097,15 +3097,6 @@
       "keyword_label": "Kekerasan Seksual"
     },
     {
-      "title": "5 bentuk kekerasan gender online, dari doxxing hingga sextortion",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGQta3lVQXM4UUhQLWhXSkZvQVdXbWNLWmZ2QnFrSXBocW56SzRXX1dWal9LdkoxMW9ONmYyc0FqVXBCNEtGbElRNkRUY1hodjVYYnFtbkZPdGlxMTF5U2tCcUpjd1FLaTFZNzNCYzFoWmhSUXBnSTIzSWtpMk5vR3V4Tzh4eGE3RGpBX0wzOFVMbWUxeEFPV2dab1JJUVB3NGJTQWhoR2XSAasBQVVfeXFMTUVMNTVpZXBpaTVOU2xjaWZCM1VHZjdfUERYeUNXSTBZSEtXSEo5M2J6dmpkdmU5XzlXbHZiQmhxSUVwLTBrR1VVVXBGSWZVVHpCcFgwQU0zY1J5bTh0aFZXWlkwSTloSHVjUzZmUFI5Q3M1MUh6b2tlU2o5b04zY0ljeW9jMmtvOVBrWVp3d2tJTzhtWkdWSFBDZUFjMFRmSTdJRW1LTGxlWkxV?oc=5",
-      "pubDate": "2026-10-05T07:00:00+00:00",
-      "source": "ANTARA News",
-      "description": "5 bentuk kekerasan gender online, dari doxxing hingga sextortion",
-      "keyword_id": "kbgo",
-      "keyword_label": "Kekerasan Berbasis Gender Online"
-    },
-    {
       "title": "Berita",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTZCOEZZRnAtSk4zLW5rZlJ3aE1icl94N0pEUVNDUi1QQ0ppMnRCSzRaUG53a3lDeUhoYWhNSVNvTzdVcFJPOTR0d1NReU1MR21jNF95bW5obmF5STA2NzhuMVFlcXljS0NQTU9nUHhibjBCeEFGRmdFOWc5R21nalotWlgwSUY0Yk9GaXF6Mi0yMGtpZmE4?oc=5",
       "pubDate": "2026-10-05T07:00:00+00:00",
@@ -3113,6 +3104,15 @@
       "description": "Berita",
       "keyword_id": "kekerasan_seksual",
       "keyword_label": "Kekerasan Seksual"
+    },
+    {
+      "title": "5 bentuk kekerasan gender online, dari doxxing hingga sextortion",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGQta3lVQXM4UUhQLWhXSkZvQVdXbWNLWmZ2QnFrSXBocW56SzRXX1dWal9LdkoxMW9ONmYyc0FqVXBCNEtGbElRNkRUY1hodjVYYnFtbkZPdGlxMTF5U2tCcUpjd1FLaTFZNzNCYzFoWmhSUXBnSTIzSWtpMk5vR3V4Tzh4eGE3RGpBX0wzOFVMbWUxeEFPV2dab1JJUVB3NGJTQWhoR2XSAasBQVVfeXFMTUVMNTVpZXBpaTVOU2xjaWZCM1VHZjdfUERYeUNXSTBZSEtXSEo5M2J6dmpkdmU5XzlXbHZiQmhxSUVwLTBrR1VVVXBGSWZVVHpCcFgwQU0zY1J5bTh0aFZXWlkwSTloSHVjUzZmUFI5Q3M1MUh6b2tlU2o5b04zY0ljeW9jMmtvOVBrWVp3d2tJTzhtWkdWSFBDZUFjMFRmSTdJRW1LTGxlWkxV?oc=5",
+      "pubDate": "2026-10-05T07:00:00+00:00",
+      "source": "ANTARA News",
+      "description": "5 bentuk kekerasan gender online, dari doxxing hingga sextortion",
+      "keyword_id": "kbgo",
+      "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
       "title": "Mendambakan Indonesia Tanpa Kekerasan, Mungkinkah?",
@@ -3304,15 +3304,6 @@
       "keyword_label": "Kekerasan Berbasis Gender Online"
     },
     {
-      "title": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender, OPSI Buka Link Pengaduan",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWItTENBSlVPS3FQbjVyRDY5czhfbFpYN1pKei1EZmZScTZMSTNNeURGd1JubkZhYVB5bmEzbl83WXNUUk1JRmxFV1I3OEhhNlltVWlNTjNJeVRyUFA4Q1VxU3BPVmFBdC1vN2ZYekJEcjl6ajZmbm5QZjNpYXBuSC1pZUVHZE42UHJONTNFQzBnSVo5ZXc4bWZpa1l0eWVlWXh6Q0I0UHNoZXA5UzQwSmNqcnY1TmpJbEViWExEQ184cGN0Q2RvMGN1bHZfTzA4UF9vYV92RlFoNlNxX1E?oc=5",
-      "pubDate": "2026-10-01T07:00:00+00:00",
-      "source": "jatengpos.co.id",
-      "description": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender, OPSI Buka Link Pengaduan",
-      "keyword_id": "kbg",
-      "keyword_label": "Kekerasan Berbasis Gender"
-    },
-    {
       "title": "Chat Pribadi Bisa Jadi Ruang KBGO, Kenali Bentuk Kekerasan Berbasis Gender Online",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX25Fa0MxUWpjekJhX3dCQXM0S1VJTk9WcWZtSGNTUnhzaU1ieExYam9McmRaMmpoMEd6X2RCelZxV1FkemRMYUFFM0lDdkVEcFFJMlRzcVpiTWdyLUl1bzZHSlRZMGdaRXBGMmJhZmlJN1JlUlh6ZlpRTm5ScXRVM1NTaFBlR29ORGZKU1NtanYwNFQyX25RV1lqQWxmNGtJRVhsX2Q3aDVsQm5YTnFZcEtMLTIwSTlJUndubDhSdXJGY0hMNGFkUktKUXNUU1VfcVJwNzNGaWHSAd4BQVVfeXFMTklabVhoRk42UmFPZHZQVkpLTTRPYUhjOG1ySS1vQ05VaFhXZ2Jkak5sN0x0cEFBcVJGcHloZVptNV9uaG5XMkhUeFdCQ3dTc0RfTnpJRHo4SFlYZkpoMzBTRWhwbmxlSTBGQ0tqbVM3elpfSWFfZlgzWHVCNUlHUFRVY3I3cjZvb0lrVHYyN1pEM1VMTDR4S09pUDV3ckNxOXNoVkdfcHFkN0thUVFOUmFjemJ1UktxYWJfUDhZeUdvWFhLX3Z3cmdmOE1XdDlnbkRkRW92SzJiMUdib1JR?oc=5",
       "pubDate": "2026-10-01T07:00:00+00:00",
@@ -3320,6 +3311,15 @@
       "description": "Chat Pribadi Bisa Jadi Ruang KBGO, Kenali Bentuk Kekerasan Berbasis Gender Online",
       "keyword_id": "kbgo",
       "keyword_label": "Kekerasan Berbasis Gender Online"
+    },
+    {
+      "title": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender, OPSI Buka Link Pengaduan",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWItTENBSlVPS3FQbjVyRDY5czhfbFpYN1pKei1EZmZScTZMSTNNeURGd1JubkZhYVB5bmEzbl83WXNUUk1JRmxFV1I3OEhhNlltVWlNTjNJeVRyUFA4Q1VxU3BPVmFBdC1vN2ZYekJEcjl6ajZmbm5QZjNpYXBuSC1pZUVHZE42UHJONTNFQzBnSVo5ZXc4bWZpa1l0eWVlWXh6Q0I0UHNoZXA5UzQwSmNqcnY1TmpJbEViWExEQ184cGN0Q2RvMGN1bHZfTzA4UF9vYV92RlFoNlNxX1E?oc=5",
+      "pubDate": "2026-10-01T07:00:00+00:00",
+      "source": "jatengpos.co.id",
+      "description": "Relasi Kuasa dan Orang Terdekat Jadi Faktor Dominan Kekerasan Berbasis Gender, OPSI Buka Link Pengaduan",
+      "keyword_id": "kbg",
+      "keyword_label": "Kekerasan Berbasis Gender"
     },
     {
       "title": "Dekan FH UTB: Dugaan TPKS Di Lapas Gunung Sugih Tidak Bisa Selesai Hanya Dengan Perdamaian",
